@@ -1,0 +1,25 @@
+schema: spec-driven
+
+# Constraints that guide OpenSpec artifacts and workflows in this repository.
+# Keep only what an agent cannot infer from the code; the README covers the rest.
+context: |
+  Static bilingual site for quackoslavsoft.ru: Russian at / (index.html), English at /en/ (en/index.html).
+  No build step, no JavaScript, no checkout or contact form. License prices may appear here; checkout and
+  delivery belong to the individual product sites.
+  Every user-visible change lands in both language pages. canonical, hreflang (ru, en, x-default = /en/)
+  and sitemap.xml stay consistent with each other.
+  scripts/deploy.sh publishes a fixed file list (index.html, en/index.html, styles.css, robots.txt,
+  sitemap.xml, assets) to the production server over SSH. A new page or top-level file joins that list
+  and its verification step. Deployment is a manual step the owner requests explicitly.
+
+rules:
+  proposal:
+    - State whether both language pages, sitemap.xml, hreflang links, and the deploy file list are affected
+  tasks:
+    - Add one task per language page for every copy or layout change
+    - End with a check of both pages at mobile and desktop width, plus a consistency check of links, hreflang, and sitemap.xml
+
+operations:
+  apply:
+    guidance:
+      - Leave scripts/deploy.sh to the owner; publishing to production is a separate, explicit step
