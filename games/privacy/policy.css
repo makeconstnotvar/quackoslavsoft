@@ -1,0 +1,8 @@
+.policy-header { flex-wrap: wrap; padding-block: 16px; }
+.policy { max-width: 720px; padding-block: clamp(32px, 8vw, 88px); }
+.policy h1 { margin: 0 0 16px; font-size: clamp(30px, 7vw, 54px); letter-spacing: -.035em; overflow-wrap: anywhere; }
+.policy h2 { margin: 36px 0 14px; font-size: clamp(21px, 4vw, 30px); }
+.policy p { font-size: 17px; line-height: 1.65; }
+.policy .policy-date { color: var(--muted); font-size: 14px; }
+.policy a { color: var(--olive-dark); overflow-wrap: anywhere; }
+.policy-footer { max-width: 720px; padding-block: 0 32px; color: var(--muted); font-size: 14px; }

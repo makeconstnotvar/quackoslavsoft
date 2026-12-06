@@ -35,7 +35,7 @@ for command in ssh tar curl cmp mktemp; do
   command -v "$command" >/dev/null || { printf 'Missing command: %s\n' "$command" >&2; exit 1; }
 done
 
-files=(index.html en/index.html styles.css robots.txt sitemap.xml assets)
+files=(index.html en/index.html styles.css robots.txt sitemap.xml assets games)
 tmp_dir=$(mktemp -d /tmp/quackoslav-deploy.XXXXXXXX)
 control_socket=$tmp_dir/ssh.sock
 cleanup() {
@@ -75,4 +75,7 @@ verify() {
 verify index.html https://quackoslavsoft.ru/
 verify en/index.html https://quackoslavsoft.ru/en/
 verify styles.css https://quackoslavsoft.ru/styles.css
+verify games/privacy/index.html https://quackoslavsoft.ru/games/privacy/
+verify games/en/privacy/index.html https://quackoslavsoft.ru/games/en/privacy/
+verify games/privacy/licenses.txt https://quackoslavsoft.ru/games/privacy/licenses.txt
 printf 'Deployment complete. Previous versions of changed files: %s\n' "$backup_dir"
