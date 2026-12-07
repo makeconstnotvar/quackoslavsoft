@@ -1,0 +1,237 @@
+{
+  "ui": {
+    "skip": "Pular para o conteúdo",
+    "nav": "Todos os jogos",
+    "language": "Idioma da página",
+    "rules": "Como jogar",
+    "tip": "Dica de jogo",
+    "privacy": "Política de privacidade",
+    "brand": "Quackoslav Software, página inicial",
+    "rules_suffix": "regras do jogo",
+    "solitaire": "Jogo de paciência",
+    "card_game": "Jogo de cartas",
+    "related": "Mais jogos de cartas",
+    "questions": "Dúvida frequente",
+    "catalog_title": "Jogos de cartas e paciências",
+    "catalog_intro": "Escolha entre 15 jogos de paciência, do clássico Klondike ao Pôquer Quadrado, ou enfrente o computador em uma partida de Durak.",
+    "catalog_description": "Conheça os jogos de cartas da Quack Games. Veja as regras e aprenda a jogar Durak, Paciência Spider e outros 14 jogos de paciência.",
+    "solitaires": "Jogos de paciência",
+    "interface": "Idiomas do jogo",
+    "russian": "Russo",
+    "eight": "Oito idiomas"
+  },
+  "games": {
+    "spider": {
+      "name": "Quack Paciência Spider",
+      "keyword": "paciência Spider",
+      "card": "Monte sequências do rei ao ás com um, dois ou quatro naipes.",
+      "intro": "Quack Paciência Spider traz a paciência clássica de dois baralhos, com partidas de um, dois ou quatro naipes. O jogo salva a partida automaticamente para você continuar de onde parou.",
+      "rules": [
+        "Mova uma carta livre virada para cima ou uma sequência decrescente do mesmo naipe. Coloque a carta ou a sequência em uma coluna vazia ou sobre uma carta de qualquer naipe que esteja um valor acima.",
+        "Complete uma sequência do rei ao ás com cartas do mesmo naipe para que ela saia da mesa. Você vence ao completar oito sequências.",
+        "Quando precisar de mais cartas, use o monte para distribuir uma carta em cada uma das dez colunas."
+      ],
+      "example": "Se você puder encaixar um sete em dois oitos diferentes, escolha o do mesmo naipe. Assim, você poderá mover as duas cartas juntas em outra jogada.",
+      "question": "Dá para distribuir cartas com colunas vazias na Paciência Spider?",
+      "answer": "Pela regra padrão, é preciso preencher as colunas vazias antes de distribuir. Você pode liberar a distribuição com colunas vazias nas configurações. Se houver menos de dez cartas na mesa, você pode distribuir sem preencher as colunas vazias, desde que o monte ainda tenha cartas para uma fileira completa.",
+      "screen": "Mesa do Quack Paciência Spider durante uma partida."
+    },
+    "durak": {
+      "name": "Quack Durak",
+      "keyword": "Durak, jogo de cartas russo",
+      "card": "Use os trunfos para se defender e tente esvaziar a mão em um duelo contra o computador.",
+      "intro": "Quack Durak adapta o jogo de cartas russo Durak para partidas contra o computador, com cinco níveis de dificuldade. Jogue sem internet e tente ficar sem cartas depois que o monte acabar.",
+      "rules": [
+        "A partida usa 36 cartas, do seis ao ás, e cada jogador recebe seis. A carta virada para cima sob o monte indica o naipe de trunfo.",
+        "Para se defender, cubra cada carta de ataque com outra mais alta do mesmo naipe. Um trunfo vence qualquer carta de outro naipe. Para vencer um trunfo, use outro de valor mais alto.",
+        "Quem ataca pode acrescentar cartas do mesmo valor que qualquer carta já baixada na mesa. Se quem se defende optar por recolher as cartas, leva todas as que estiverem na mesa."
+      ],
+      "example": "Se o adversário atacar com um oito de paus e você tiver um nove e uma dama de paus, use o nove. Guarde a dama para se defender de uma carta mais alta.",
+      "question": "Quem ataca na rodada seguinte de Durak?",
+      "answer": "Se o defensor cobrir todas as cartas, elas vão para o descarte e ele passa a atacar. Se recolher as cartas, o adversário ataca de novo. Antes da próxima rodada, quem acabou de atacar compra primeiro, seguido de quem se defendeu. Cada um compra até completar seis cartas na mão ou até o monte acabar.",
+      "screen": "Mesa do Quack Durak durante uma partida contra o computador."
+    },
+    "klondike": {
+      "name": "Quack Klondike",
+      "keyword": "paciência Klondike",
+      "card": "Alterne cartas vermelhas e pretas e organize os quatro naipes do ás ao rei.",
+      "intro": "Quack Klondike é a paciência clássica de sete colunas. Você escolhe se quer virar as cartas do monte de uma em uma ou de três em três.",
+      "example": "Se dois setes vermelhos couberem em um oito preto, mova o que vai revelar uma carta fechada.",
+      "question": "Que carta pode ocupar uma coluna vazia no Klondike?",
+      "answer": "Apenas um rei ou uma sequência que comece com um rei. Antes de esvaziar uma coluna, veja se vale a pena mover algum dos reis disponíveis.",
+      "rules": [
+        "Mova cartas e sequências em ordem decrescente, alternando vermelho e preto. Quando uma carta fechada fica livre, ela é virada para cima.",
+        "Leve as 52 cartas para as quatro bases. Comece cada base com um ás e siga em ordem crescente até o rei, sempre com cartas do mesmo naipe."
+      ]
+    },
+    "freecell": {
+      "name": "Quack FreeCell",
+      "keyword": "paciência FreeCell",
+      "card": "Use as quatro células livres para resolver uma partida com todas as cartas à vista.",
+      "intro": "No Quack FreeCell, as 52 cartas já começam abertas em oito colunas. As quatro células livres dão espaço para reorganizar a mesa e montar cada naipe do ás ao rei.",
+      "example": "Antes de ocupar a última célula, veja se vai precisar dela para mover uma sequência inteira.",
+      "question": "Quantas cartas dá para mover juntas no FreeCell?",
+      "answer": "Com uma célula livre e nenhuma coluna vazia de apoio, você pode mover até duas cartas em sequência. Com duas células, até três. Cada coluna vazia que não seja o destino dobra esse limite.",
+      "rules": [
+        "Monte as colunas em ordem decrescente, alternando cartas vermelhas e pretas. Uma coluna vazia pode começar com qualquer carta.",
+        "Cada célula livre guarda uma carta. Depois você pode mover essa carta para uma coluna ou para a base do naipe. Complete as quatro bases para vencer."
+      ]
+    },
+    "yukon": {
+      "name": "Quack Yukon",
+      "keyword": "paciência Yukon",
+      "card": "Mova grupos de cartas mesmo fora de ordem para descobrir o que há por baixo.",
+      "intro": "No Quack Yukon, o baralho inteiro fica na mesa desde a primeira jogada. Ao mover uma carta virada para cima, você leva junto todas as cartas abaixo dela na coluna.",
+      "example": "Um sete vermelho pode levar uma dama e um três. Se houver um oito preto livre, mova as três cartas juntas.",
+      "question": "O que posso colocar em uma coluna vazia no Yukon?",
+      "answer": "Você pode colocar um rei sozinho ou com todas as cartas abaixo dele. Abrir espaço para um rei pode liberar várias cartas de uma vez.",
+      "rules": [
+        "Coloque a primeira carta do grupo sobre outra de valor imediatamente superior e de cor diferente. As demais cartas do grupo podem estar em qualquer ordem.",
+        "Complete as quatro bases por naipe, do ás ao rei. Quando uma carta fechada fica livre, ela é virada para cima."
+      ]
+    },
+    "forty-thieves": {
+      "name": "Quack Quarenta Ladrões",
+      "keyword": "paciência Quarenta Ladrões",
+      "card": "Organize dois baralhos em oito bases com uma única passada pelo monte.",
+      "intro": "Quack Quarenta Ladrões coloca 104 cartas em jogo. Monte duas sequências completas de cada naipe, do ás ao rei.",
+      "example": "Antes de comprar outra carta, veja se pode jogar a que está no descarte. Assim, a carta que estava logo abaixo volta a ficar disponível.",
+      "question": "Quantas bases o Quarenta Ladrões tem?",
+      "answer": "São oito bases, duas para cada naipe. Assim você pode colocar as duas cópias de cada carta em sequências diferentes.",
+      "rules": [
+        "Entre colunas, mova uma carta por vez. Coloque-a sobre a carta do mesmo naipe de valor imediatamente superior. Uma coluna vazia aceita qualquer carta.",
+        "Vire uma carta do monte por vez. A carta do topo do descarte pode ser jogada. Você só pode percorrer o monte uma vez."
+      ]
+    },
+    "canfield": {
+      "name": "Quack Canfield",
+      "keyword": "paciência Canfield",
+      "card": "Comece os quatro naipes no valor da primeira carta que sair.",
+      "intro": "No Quack Canfield, a primeira carta das bases determina o valor inicial dos quatro naipes. Cada base precisa de 13 cartas em ordem crescente.",
+      "example": "Se um nove vermelho do descarte e outro da reserva couberem no mesmo dez, jogue o da reserva para descobrir a próxima carta.",
+      "question": "Qual é a próxima carta depois do rei no Canfield?",
+      "answer": "Na base, depois do rei vem o ás do mesmo naipe. Se a primeira carta foi uma dama, a última será um valete.",
+      "rules": [
+        "Em cada coluna, desça um valor por carta e alterne vermelho e preto. O rei pode ficar sobre um ás de outra cor. Mova uma carta livre ou uma coluna inteira.",
+        "Ao esvaziar uma coluna, ela recebe a carta do topo da reserva, enquanto houver cartas ali. Vire as cartas do monte de três em três e jogue a que estiver no topo do descarte."
+      ]
+    },
+    "tripeaks": {
+      "name": "Quack Três Picos",
+      "keyword": "paciência Três Picos",
+      "card": "Limpe os três picos ligando cartas que estejam a um valor de distância.",
+      "intro": "Quack Três Picos distribui 28 cartas em três picos. Para vencer, leve todas elas para o descarte.",
+      "example": "Se o descarte mostra um sete e há um seis, um oito e um nove livres na mesa, comece pelo oito. Assim você pode retirar o nove logo depois.",
+      "question": "Posso jogar um rei sobre um ás no Três Picos?",
+      "answer": "Sim. Um ás pode entrar depois de um rei ou de um dois. Da mesma forma, você pode jogar tanto um rei quanto um dois sobre um ás.",
+      "rules": [
+        "Retire uma carta visível que esteja um valor acima ou abaixo da carta do topo do descarte. O naipe pode ser qualquer um.",
+        "Quando os movimentos acabarem, vire outra carta do monte. Como só dá para passar pelo monte uma vez, aproveite as sequências longas antes de comprar."
+      ]
+    },
+    "pyramid": {
+      "name": "Quack Pirâmide",
+      "keyword": "paciência Pirâmide",
+      "card": "Retire pares que somem treze até limpar a pirâmide e o monte.",
+      "intro": "Quack Pirâmide distribui 28 cartas na pirâmide e deixa outras 24 no monte. Você vence quando retira as 52 cartas.",
+      "example": "Se a dama está livre na pirâmide e há um ás no topo do descarte, junte os dois. Assim você abre espaço nos dois lugares.",
+      "question": "Por que o rei sai sozinho na Paciência Pirâmide?",
+      "answer": "O rei já vale treze. Basta tocar nele quando estiver livre na pirâmide ou no topo do descarte.",
+      "rules": [
+        "Escolha duas cartas livres que somem treze. O ás vale um, o valete onze e a dama doze. Uma carta da pirâmide pode formar par com a do topo do descarte.",
+        "Para liberar uma carta da pirâmide, retire as duas que estão sobre ela. Quando o monte acabar, você pode virar o descarte para passar por ele de novo. Dá para fazer isso duas vezes."
+      ]
+    },
+    "montana": {
+      "name": "Quack Montana",
+      "keyword": "paciência Montana",
+      "card": "Use os espaços deixados pelos ases para ordenar os quatro naipes.",
+      "intro": "Quack Montana distribui as cartas em quatro fileiras e retira os ases. Use os quatro espaços vazios para organizar cada naipe do dois ao rei.",
+      "example": "Se o espaço vem logo depois do sete de copas, coloque ali o oito de copas. O lugar que o oito deixou livre abre outra possibilidade de movimento.",
+      "question": "O que fica no lugar quando as cartas são redistribuídas no Montana?",
+      "answer": "As sequências corretas que já começam com um dois ficam onde estão. As demais cartas são embaralhadas. Você pode redistribuir duas vezes por partida.",
+      "rules": [
+        "Preencha um espaço com a carta do mesmo naipe que a anterior e de valor imediatamente superior. O início de uma fileira aceita qualquer dois.",
+        "Para vencer, deixe cada fileira em ordem do dois ao rei, com a última posição vazia."
+      ]
+    },
+    "monte-carlo": {
+      "name": "Quack Monte Carlo",
+      "keyword": "paciência Monte Carlo",
+      "card": "Retire pares de cartas vizinhas e aproxime as que sobrarem para achar novos pares.",
+      "intro": "No Quack Monte Carlo, você procura cartas de mesmo valor em um tabuleiro de cinco por cinco. Você vence ao retirar as 52 cartas.",
+      "example": "Se houver quatro noves seguidos, retire os dois de uma das pontas. Os outros dois continuam juntos e podem sair na próxima jogada.",
+      "question": "Posso formar pares na diagonal no Monte Carlo?",
+      "answer": "Sim. Duas cartas de mesmo valor em casas que compartilham um canto formam um par válido, mesmo que sejam de naipes diferentes.",
+      "rules": [
+        "As casas de cada par devem se tocar pelo lado ou pelo canto. Ao retirar as cartas, você deixa espaços vazios. As demais ficam no lugar.",
+        "Quando acabarem os pares, aproxime as cartas sem mudar a ordem. As que ainda estiverem no monte preenchem os espaços livres do fim."
+      ]
+    },
+    "poker-square": {
+      "name": "Quack Pôquer Quadrado",
+      "keyword": "paciência Pôquer Quadrado",
+      "card": "Coloque 25 cartas para pontuar em cinco linhas e cinco colunas de pôquer.",
+      "intro": "No Quack Pôquer Quadrado, cada carta conta para duas mãos. Preencha um tabuleiro de cinco por cinco e some pelo menos cem pontos.",
+      "example": "Se você já junta copas em uma linha e tem um nove em uma coluna, coloque o nove de copas no cruzamento, se a casa estiver livre.",
+      "question": "O ás pode entrar em uma sequência no Pôquer Quadrado?",
+      "answer": "Sim. O ás pode aparecer antes do dois ou depois do rei. Uma sequência vale quinze pontos. Uma sequência do mesmo naipe vale setenta e cinco.",
+      "rules": [
+        "Ponha a carta aberta em qualquer casa vazia. Cada linha e cada coluna formam uma mão de pôquer de cinco cartas.",
+        "Só vale a melhor combinação de cada linha ou coluna. Uma trinca vale dez pontos, um flush vale vinte e um full house vale vinte e cinco."
+      ]
+    },
+    "accordion": {
+      "name": "Quack Acordeão",
+      "keyword": "paciência Acordeão",
+      "card": "Encurte uma fila de 52 cartas até sobrar uma única pilha.",
+      "intro": "Quack Acordeão distribui o baralho inteiro com as cartas abertas em uma fila contínua. Mova pilhas inteiras para a esquerda até juntar todas em uma só.",
+      "example": "Se tiver duas opções de destino, veja quais cartas vão ficar vizinhas em cada caso. Escolha a que deixar outra jogada preparada.",
+      "question": "Posso pular de uma linha para outra no Acordeão?",
+      "answer": "Sim. A última pilha de uma linha é vizinha da primeira da linha seguinte. Todas fazem parte da mesma fila.",
+      "rules": [
+        "Mova uma pilha para a vizinha à esquerda ou para a terceira à esquerda, pulando exatamente duas pilhas. As cartas do topo da origem e do destino precisam ter o mesmo naipe ou valor.",
+        "Depois da jogada, as cartas da direita ocupam o espaço livre. A carta que você moveu fica no topo da pilha resultante."
+      ]
+    },
+    "la-belle-lucie": {
+      "name": "Quack La Belle Lucie",
+      "keyword": "paciência La Belle Lucie",
+      "card": "Abra caminho para os ases movendo as cartas do topo dos leques.",
+      "intro": "Quack La Belle Lucie distribui as cartas abertas em leques. Use a carta do topo de cada leque para completar os quatro naipes do ás ao rei.",
+      "example": "Antes de pôr um cinco de copas sobre um seis, veja qual carta está embaixo dele. Se for o quatro de copas, vale a pena manter o caminho aberto.",
+      "question": "Quantas vezes posso redistribuir as cartas no La Belle Lucie?",
+      "answer": "Você pode embaralhar e redistribuir duas vezes as cartas que ainda estão nos leques. O que você juntou nas bases continua no lugar.",
+      "rules": [
+        "Mova uma carta por vez entre os leques. Só vale colocá-la sobre a carta do mesmo naipe que esteja um valor acima. O lugar de um leque vazio fica livre até a próxima distribuição.",
+        "Passe os ases para as bases e continue com o dois, o três e as demais cartas do mesmo naipe até o rei."
+      ]
+    },
+    "calculation": {
+      "name": "Quack Cálculo",
+      "keyword": "paciência Cálculo",
+      "card": "Monte quatro sequências que avançam de um em um, de dois em dois, de três em três e de quatro em quatro.",
+      "intro": "Quack Cálculo começa com um ás, um dois, um três e um quatro em quatro bases diferentes. O valor inicial de cada base indica de quanto em quanto a sequência avança.",
+      "example": "Para uma base que avança de um em um, guarde um seis em cima de um sete. Assim, dá para jogar os dois na ordem certa quando chegar a vez deles.",
+      "question": "Qual é a próxima carta depois da dama quando a base do Cálculo avança de dois em dois?",
+      "answer": "É o ás. A dama vale doze. Some dois, subtraia treze e você volta ao valor um.",
+      "rules": [
+        "Complete 13 cartas em cada base, de qualquer naipe. Se a soma passar de treze, subtraia treze para voltar ao início da contagem.",
+        "Você pode guardar uma carta do monte em uma das quatro colunas de apoio. Mais tarde, só a carta do topo de cada coluna pode seguir para uma base."
+      ]
+    },
+    "osmosis": {
+      "name": "Quack Osmose",
+      "keyword": "paciência Osmose",
+      "card": "Para completar um naipe, acompanhe os valores que já apareceram na base anterior.",
+      "intro": "No Quack Osmose, você tem quatro bases. Todas começam com cartas de mesmo valor, e cada uma recebe as 13 cartas de um naipe.",
+      "example": "Se a base de paus começa no sete e a base anterior já tem um cinco, você pode acrescentar o cinco de paus.",
+      "question": "A carta de referência precisa estar no topo da base anterior no Osmose?",
+      "answer": "Ela pode estar em qualquer posição. Basta haver uma carta daquele valor na base anterior.",
+      "rules": [
+        "A primeira base aceita qualquer carta de seu naipe. Abra as outras bases da esquerda para a direita. Uma carta pode entrar quando a base anterior já tem uma carta daquele valor e o naipe é o da base de destino.",
+        "Jogue as cartas livres das quatro colunas ou a do topo do descarte. Vire as cartas do monte de três em três. Depois que o monte acabar, você pode passar pelo descarte de novo."
+      ]
+    }
+  }
+}

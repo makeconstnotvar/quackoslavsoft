@@ -1,0 +1,44 @@
+# Quackoslav Software
+
+> Quackoslav Software develops macOS utilities and publishes the Quack Games card-game catalog.
+
+## Games catalogs and localized rules
+
+- [Карточные игры и пасьянсы (Русский)](https://quackoslavsoft.ru/games/)
+- [Card games and solitaire (English)](https://quackoslavsoft.ru/games/en/)
+- [Juegos de cartas y solitarios (Español)](https://quackoslavsoft.ru/games/es/)
+- [Jogos de cartas e paciências (Português (Brasil))](https://quackoslavsoft.ru/games/pt-br/)
+- [Jeux de cartes et solitaires (Français)](https://quackoslavsoft.ru/games/fr/)
+- [Quack Games – Kartenspiele (Deutsch)](https://quackoslavsoft.ru/games/de/)
+- [纸牌游戏 (简体中文)](https://quackoslavsoft.ru/games/zh-cn/)
+- [カードゲームとソリティア (日本語)](https://quackoslavsoft.ru/games/ja/)
+
+## Quack Games reference
+
+- [Quack Spider Solitaire](https://quackoslavsoft.ru/games/en/spider/) — Build eight runs from king to ace with one, two, or four suits.
+- [Quack Durak](https://quackoslavsoft.ru/games/en/durak/) — Play two-player Durak with a 36-card deck and five computer difficulty levels.
+- [Quack Klondike Solitaire](https://quackoslavsoft.ru/games/en/klondike/) — Build four suits from ace to king, drawing one card at a time or three.
+- [Quack FreeCell](https://quackoslavsoft.ru/games/en/freecell/) — Sort an open deal using four temporary spaces for single cards.
+- [Quack Yukon Solitaire](https://quackoslavsoft.ru/games/en/yukon/) — Move groups of face-up cards to uncover the cards below them.
+- [Quack TriPeaks Solitaire](https://quackoslavsoft.ru/games/en/tripeaks/) — Clear three peaks by playing cards one rank above or below the top of the waste.
+- [Quack Pyramid Solitaire](https://quackoslavsoft.ru/games/en/pyramid/) — Match cards that add up to 13 and remove kings on their own.
+- [Quack Montana Solitaire](https://quackoslavsoft.ru/games/en/montana/) — Use four gaps to put each suit into a row from two to king.
+- [Quack Forty Thieves](https://quackoslavsoft.ru/games/en/forty-thieves/) — Work through two decks, moving one card at a time and using a single pass through the stock.
+- [Quack Canfield Solitaire](https://quackoslavsoft.ru/games/en/canfield/) — Build four suits from a shared starting rank while working through a separate reserve.
+- [Quack Monte Carlo Solitaire](https://quackoslavsoft.ru/games/en/monte-carlo/) — Clear matching neighbors from a five-by-five grid.
+- [Quack Poker Square](https://quackoslavsoft.ru/games/en/poker-square/) — Fill a five-by-five grid to make strong poker hands across rows and columns.
+- [Quack Accordion Solitaire](https://quackoslavsoft.ru/games/en/accordion/) — Compress a line of 52 cards into one pile by matching ranks or suits.
+- [Quack La Belle Lucie](https://quackoslavsoft.ru/games/en/la-belle-lucie/) — Build four suits from ace to king by rearranging the top cards of open fans.
+- [Quack Calculation Solitaire](https://quackoslavsoft.ru/games/en/calculation/) — Build four sequences using steps of one, two, three, and four.
+- [Quack Osmosis Solitaire](https://quackoslavsoft.ru/games/en/osmosis/) — Build four suits by letting each rank pass from one foundation to the next.
+
+## macOS apps and support
+
+- [Quack Shift](https://quackoslavsoft.ru/quack-shift/en/) — keyboard layout switcher for macOS.
+- [Quack Shift support](https://quackoslavsoft.ru/quack-shift/en/support/) — setup, compatibility, and troubleshooting.
+- [Press Hotkeys](https://presshotkeys.com/) — keyboard shortcuts and layout switching for Mac.
+
+## Policies
+
+- [Quack Spider and Quack Durak privacy policy](https://quackoslavsoft.ru/games/en/privacy/)
+- [Quack Shift privacy policy](https://quackoslavsoft.ru/quack-shift/en/privacy/)

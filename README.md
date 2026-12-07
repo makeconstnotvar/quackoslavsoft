@@ -1,27 +1,17 @@
 # Quackoslav Software site
 
-Static bilingual site for `quackoslavsoft.ru`. The Russian page is at `/`; the English page is at `/en/`. There is no build step or JavaScript.
+Static site for `quackoslavsoft.ru` in Russian, English, Spanish, Brazilian Portuguese, French, German, Simplified Chinese, and Japanese. Russian routes omit the language segment. English routes use `en/`, and Brazilian Portuguese and Simplified Chinese use `pt-br/` and `zh-cn/`.
 
-## Files
+## Edit and verify
 
-- `index.html` — Russian page
-- `en/index.html` — English page
-- `styles.css` — shared design
-- `assets/quackoslav-logo.png` — original transparent mascot artwork
-- `assets/quackoslav-hero.webp`, `assets/quackoslav-icon.webp`, `assets/quackoslav-favicon.png`, `assets/quackoslav-social.png` — optimized page and social images
-- `robots.txt`, `sitemap.xml` — indexing metadata
+- Game and catalog copy lives in `content/games/`. Run `python3 scripts/build-games.py` after editing it. This also updates `sitemap.xml` and `llms.txt`.
+- The Russian and English homepages, Quack Shift pages, and game policy pages are the source for `scripts/build-site-locales.py`. The other six languages use translation files in `content/site/`.
+- When the English source changes, extract the new strings with `python3 scripts/build-site-locales.py --extract /tmp/quack-site-en.json`. Compare them with `content/site/source.json`, update the six translations in the corresponding order, replace the reference JSON, and run the generator.
+- Commit the generated HTML alongside the source edits. Run both generators with `--check`, then run `python3 scripts/check-site.py`.
+- Game WebP images under `games/media/` come from app icons and iPhone table captures in the Cards repository. The public IndexNow verification key is the 32-character text file at the site root.
 
 ## Deployment
 
-The production files are served by Caddy from `/var/www/quackoslavsoft.ru/current` on the Hermes server. The site block is in `/etc/caddy/Caddyfile`. DNS is managed in Timeweb: the apex A record points to the server; `www` is a CNAME to the apex. Caddy manages HTTPS certificates automatically when DNS resolves publicly.
+Caddy serves the static files from `/var/www/quackoslavsoft.ru/current` on the Quackoslavsoft server. The apex DNS record points to that server.
 
-Run `./scripts/deploy.sh` to publish the static files to Hermes. It defaults to
-`root@82.26.193.46`; pass another `user@host` as the argument if server access
-changes. SSH asks for a password if no authorized key is available. The script
-copies the site with `tar`, keeps a backup of the previous site outside the
-public directory, and verifies the Russian and English pages and stylesheet
-over HTTPS. Use `./scripts/deploy.sh --dry-run` to list the files it would copy.
-
-The website contains no checkout or contact form. License prices appear here;
-checkout and delivery details belong on the individual product sites.
-Static-file updates do not require a Caddy reload.
+Run `./scripts/deploy.sh` to publish. It defaults to `root@185.149.146.59` and accepts another `user@host` when needed. It requires a trusted SSH host key, keeps a backup outside the public directory, and verifies representative production pages and indexing files over HTTPS. Use `--dry-run` to check the destination and see the upload manifest. After publishing, `python3 scripts/check-site.py --published` compares every page in the sitemap and its linked files over HTTPS.

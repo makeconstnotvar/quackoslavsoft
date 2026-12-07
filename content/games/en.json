@@ -1,0 +1,234 @@
+{
+  "ui": {
+    "skip": "Skip to content",
+    "nav": "All games",
+    "language": "Page language",
+    "rules": "How to play",
+    "tip": "Playing tip",
+    "privacy": "Privacy policy",
+    "brand": "Quackoslav Software home",
+    "rules_suffix": "game rules",
+    "solitaire": "Solitaire",
+    "card_game": "Card game",
+    "related": "More card games",
+    "catalog_title": "Card games and solitaire",
+    "catalog_intro": "Explore fifteen solitaire games and play classic Durak against the computer. Pick a game to see its rules and an example move.",
+    "catalog_description": "The Quack Games catalog covers Spider, Klondike, Durak, and more. Learn the rules of each card game, with example moves and playing tips.",
+    "solitaires": "More solitaire games",
+    "interface": "App languages",
+    "russian": "Russian",
+    "eight": "Eight languages"
+  },
+  "games": {
+    "spider": {
+      "name": "Quack Spider Solitaire",
+      "card": "Build eight runs from king to ace with one, two, or four suits.",
+      "intro": "Quack Spider Solitaire uses two decks. Start with one suit to learn how the columns work, then try two or four suits for a more demanding game.",
+      "rules": [
+        "Move an exposed card or a descending run of one suit onto a card one rank higher or into an empty column.",
+        "A complete run from king to ace comes off the board when all its cards are the same suit. Complete eight runs to win.",
+        "Deal from the stock to add one card to each of the ten columns."
+      ],
+      "example": "If a seven fits on two eights, choose the eight of the same suit. You will be able to move those two cards together later.",
+      "question": "Can you deal when a column is empty in Spider Solitaire?",
+      "answer": "By default, fill empty columns before dealing. You can change that in the settings. If fewer than ten cards remain on the board, you can leave empty columns as they are. The stock still needs enough cards for a full row.",
+      "screen": "Spider Solitaire table with cards in ten columns"
+    },
+    "durak": {
+      "name": "Quack Durak",
+      "card": "Play two-player Durak with a 36-card deck and five computer difficulty levels.",
+      "intro": "Quack Durak is the throw-in version of the Russian card game Durak. You play against the computer, and the app saves your current game so you can come back to it later.",
+      "rules": [
+        "Deal six cards to each player. The face-up card beneath the stock sets the trump suit.",
+        "Beat an attacking card with a higher card of the same suit or with a trump. Only a higher trump can beat a trump.",
+        "Throw in cards whose rank matches any card already on the table. Once the stock is gone, try to be the first player with an empty hand."
+      ],
+      "example": "If an eight of clubs comes your way and you hold the nine and queen of clubs, use the nine. Save the queen for a higher attack.",
+      "question": "Who attacks next in Durak?",
+      "answer": "If the defender has beaten every card when the attacker ends the round, the defender attacks next. If the defender picks up the cards, the same attacker goes again. The previous attacker draws first, then the defender, until each has six cards or the stock runs out.",
+      "screen": "Durak table during a game against the computer"
+    },
+    "klondike": {
+      "name": "Quack Klondike Solitaire",
+      "card": "Build four suits from ace to king, drawing one card at a time or three.",
+      "intro": "The Klondike deal starts with seven columns and a stock. Win by moving all 52 cards to four foundation piles, one for each suit.",
+      "rules": [
+        "Build each foundation up by suit, starting with the ace.",
+        "Build the columns down by alternating red and black. You can move a correctly ordered run together.",
+        "Fill an empty column with a king or a run headed by a king."
+      ],
+      "example": "If two sevens fit on the same eight, look underneath them. Moving the seven that covers a face-down card reveals a new option.",
+      "question": "How does draw three work in Klondike?",
+      "answer": "You turn three stock cards onto the waste, but only the top card is playable. Play it to reach the card underneath, or cycle through the stock to get another chance."
+    },
+    "freecell": {
+      "name": "Quack FreeCell",
+      "card": "Sort an open deal using four temporary spaces for single cards.",
+      "intro": "All 52 cards in FreeCell are visible in eight columns. Move them to four foundations, building each suit from ace to king, while keeping space for rearranging the tableau.",
+      "rules": [
+        "Build down by alternating red and black within the columns.",
+        "Each free cell holds one card. An empty column can start with any card.",
+        "You can move a run together when enough free cells and empty columns are available."
+      ],
+      "example": "Before using the last free cell, check whether you still need it to move a run that is covering an ace.",
+      "question": "How many cards can I move together in FreeCell?",
+      "answer": "With no empty columns, one free cell lets you move two cards and two free cells let you move three. Each empty column other than the destination doubles that limit."
+    },
+    "yukon": {
+      "name": "Quack Yukon Solitaire",
+      "card": "Move groups of face-up cards to uncover the cards below them.",
+      "intro": "All the cards in Yukon start on the table. Pick up a face-up card with everything below it, even when the cards in the group are out of order.",
+      "rules": [
+        "Build the four foundations from ace to king, one for each suit.",
+        "The leading card of a group goes onto a card one rank higher and of the opposite color.",
+        "Start an empty column with a king, with or without a group attached."
+      ],
+      "example": "A red seven can carry a queen and a three onto a black eight. Look for moves like this to reach buried cards.",
+      "question": "Does Yukon have a draw pile?",
+      "answer": "The whole deck is dealt to the columns at the start. Find a move for the group above a face-down card to turn that card over."
+    },
+    "tripeaks": {
+      "name": "Quack TriPeaks Solitaire",
+      "card": "Clear three peaks by playing cards one rank above or below the top of the waste.",
+      "intro": "TriPeaks starts with 28 cards on the board. Each card you clear becomes the next rank to play against and may open a path to the cards above it.",
+      "rules": [
+        "Only cards with nothing covering them are available.",
+        "Play a card one rank higher or lower than the top of the waste. The suit does not matter.",
+        "Draw a new card from the stock when you need one. You get one pass through it."
+      ],
+      "example": "If the waste shows a seven and a six, an eight, and a nine are exposed, start with the eight. Then you can play the nine.",
+      "question": "Can I play a king on an ace in TriPeaks?",
+      "answer": "Yes. Aces connect kings and twos. After a king, you can also play a queen."
+    },
+    "pyramid": {
+      "name": "Quack Pyramid Solitaire",
+      "card": "Match cards that add up to 13 and remove kings on their own.",
+      "intro": "The Pyramid deal has 28 cards on the board and 24 in the stock. To win, remove all 52 cards, including the ones outside the pyramid.",
+      "rules": [
+        "Use cards that are free of any cards overlapping them.",
+        "Remove pairs that add up to 13. An ace counts as 1, a jack as 11, a queen as 12, and a king as 13.",
+        "Turn over one stock card at a time. The top card of the waste can pair with an available card in the pyramid."
+      ],
+      "example": "If the waste shows an ace and both a queen and an ace are free in the pyramid, pair the queen with the ace from the waste to expose the card underneath.",
+      "question": "What pairs with a king in Pyramid Solitaire?",
+      "answer": "A king is already worth 13. Remove it on its own as soon as it is available."
+    },
+    "montana": {
+      "name": "Quack Montana Solitaire",
+      "card": "Use four gaps to put each suit into a row from two to king.",
+      "intro": "Montana removes the aces at the start, leaving four gaps. Moving a card fills one gap and creates another where the card came from.",
+      "rules": [
+        "Start a row by placing any two in its first gap.",
+        "For other gaps, play the next higher card of the same suit as the one immediately before the gap.",
+        "Finish with one row per suit, in order from two to king."
+      ],
+      "example": "If a gap follows the seven of hearts, move the eight of hearts into it. Before moving, check which card will be next to the new gap.",
+      "question": "What stays in place during a Montana redeal?",
+      "answer": "Correct runs at the start of each row stay in place, with a gap immediately after each run. The remaining cards are shuffled. You can redeal twice."
+    },
+    "forty-thieves": {
+      "name": "Quack Forty Thieves",
+      "card": "Work through two decks, moving one card at a time and using a single pass through the stock.",
+      "intro": "Forty Thieves uses 104 cards and eight foundations. There are two foundations per suit, each built from ace to king.",
+      "rules": [
+        "Build the columns down in the same suit.",
+        "Move one exposed card at a time. Any single card can start an empty column.",
+        "Turn stock cards over one at a time. Playing the top card of the waste gives you access to the card underneath."
+      ],
+      "example": "If two copies of a jack fit on a foundation, pick the one that uncovers a useful card or clears a column.",
+      "question": "Can you go through the stock twice in Forty Thieves?",
+      "answer": "You get one pass through the stock. After the last card, you can still play from the columns and the top of the waste."
+    },
+    "canfield": {
+      "name": "Quack Canfield Solitaire",
+      "card": "Build four suits from a shared starting rank while working through a separate reserve.",
+      "intro": "The first foundation card sets the starting rank for all four suits. Build each suit upward, wrapping from king back to ace.",
+      "rules": [
+        "Build the columns down by alternating colors. Move an exposed card or an entire column.",
+        "An empty column immediately takes the top reserve card while the reserve lasts.",
+        "Draw three cards at a time from the stock and play the top card of the waste."
+      ],
+      "example": "If the reserve and the waste both offer a nine for a black ten, play the reserve card to find out what is under it.",
+      "question": "If the first foundation starts with a queen, what finishes it?",
+      "answer": "A queen is followed by a king, then an ace. Keep building through the ranks of that suit until you reach the jack."
+    },
+    "monte-carlo": {
+      "name": "Quack Monte Carlo Solitaire",
+      "card": "Clear matching neighbors from a five-by-five grid.",
+      "intro": "In Monte Carlo, you remove the whole deck in pairs. Matching ranks have to touch, so the gaps left behind can shape your next move.",
+      "rules": [
+        "Remove two cards of the same rank when their cells share an edge or a corner.",
+        "Compact the grid to move cards to the start of the layout and fill the open cells at the end from the stock.",
+        "Remove all 52 cards to win."
+      ],
+      "example": "If four nines are in a row, remove the pair at one end first. The other two stay adjacent.",
+      "question": "Do diagonal cards count as neighbors in Monte Carlo?",
+      "answer": "Yes. Two cards of the same rank can be removed if their cells touch at a corner."
+    },
+    "poker-square": {
+      "name": "Quack Poker Square",
+      "card": "Fill a five-by-five grid to make strong poker hands across rows and columns.",
+      "intro": "A single card affects two hands in Poker Square. Fill all 25 spaces and score at least 100 points across the five rows and five columns.",
+      "rules": [
+        "Put the current card in any empty cell.",
+        "Only the strongest hand counts in each line.",
+        "Look at both lines before placing a card. It could complete a flush in one and make a pair in the other."
+      ],
+      "example": "If you draw the nine of hearts, find a row built around hearts and a column that already has a nine. Their intersection could help both hands.",
+      "question": "How much are the strongest hands worth in Poker Square?",
+      "answer": "A flush earns 20 points, a full house 25, four of a kind 50, a straight flush 75, and a royal flush 100."
+    },
+    "accordion": {
+      "name": "Quack Accordion Solitaire",
+      "card": "Compress a line of 52 cards into one pile by matching ranks or suits.",
+      "intro": "Accordion deals the whole deck face up in one continuous line, even when the display wraps it into rows. Each move changes the spacing and the available matches.",
+      "rules": [
+        "Move a whole pile onto its neighbor to the left or onto the pile three places to the left.",
+        "The two top cards must match in rank or suit.",
+        "The piles to the right slide together after every move."
+      ],
+      "example": "If two fours have exactly two piles between them, you can move the right-hand four onto the left-hand four.",
+      "question": "Can a move cross from one row to another in Accordion?",
+      "answer": "Yes. The last pile in one row and the first pile in the next are neighbors in the same continuous line."
+    },
+    "la-belle-lucie": {
+      "name": "Quack La Belle Lucie",
+      "card": "Build four suits from ace to king by rearranging the top cards of open fans.",
+      "intro": "La Belle Lucie deals the whole deck into face-up fans. Only the top card of each fan is playable, so uncovering the cards you need is part of the puzzle.",
+      "rules": [
+        "Move aces to the foundations and build each suit up to the king.",
+        "Move a single card between fans onto the next higher card of the same suit.",
+        "An empty fan stays empty until a redeal."
+      ],
+      "example": "Before moving the five of hearts onto the six of hearts, look for a four underneath the six. You will need that four on the foundation first.",
+      "question": "What happens when I redeal in La Belle Lucie?",
+      "answer": "The foundations stay in place. Cards still in the fans are shuffled and dealt again in groups of up to three. You can redeal twice."
+    },
+    "calculation": {
+      "name": "Quack Calculation Solitaire",
+      "card": "Build four sequences using steps of one, two, three, and four.",
+      "intro": "In Calculation, ranks follow arithmetic steps. Each foundation has its own step and accepts cards of any suit.",
+      "rules": [
+        "The foundations start with an ace, a two, a three, and a four. Build them in steps of one, two, three, and four respectively.",
+        "When the result goes past 13, subtract 13. Build each foundation to 13 cards.",
+        "You can set the drawn card aside in one of four holding columns. Only the top card of a holding column can move to a foundation."
+      ],
+      "example": "If the first foundation shows a four and a holding column ends in a seven, put a six on that seven. When the five appears, all three can follow in order.",
+      "question": "What follows a queen on the foundation that goes up by two?",
+      "answer": "An ace. The queen is 12, and adding two makes 14. Subtract 13 to get 1."
+    },
+    "osmosis": {
+      "name": "Quack Osmosis Solitaire",
+      "card": "Build four suits by letting each rank pass from one foundation to the next.",
+      "intro": "The first Osmosis foundation accepts its suit in any order. Every later foundation has to wait for the rank it needs to appear in the foundation just before it.",
+      "rules": [
+        "Open each foundation with the same rank that started the first one.",
+        "Add a card of the correct suit when the previous foundation already contains that rank.",
+        "Use the exposed cards in four columns or the top card of the waste."
+      ],
+      "example": "If a seven starts the first foundation, look for the other three sevens. Each opens a foundation for its suit.",
+      "question": "Can a buried rank still unlock a move in Osmosis?",
+      "answer": "Yes. If the second foundation is clubs, you can add the five of clubs whenever the first one already contains a five, even if other cards cover it."
+    }
+  }
+}

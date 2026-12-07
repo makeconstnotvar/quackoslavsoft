@@ -1,0 +1,237 @@
+{
+  "ui": {
+    "skip": "Saltar al contenido",
+    "nav": "Todos los juegos",
+    "language": "Idioma de la página",
+    "rules": "Cómo se juega",
+    "tip": "Un consejo para la partida",
+    "privacy": "Política de privacidad",
+    "brand": "Quackoslav Software, inicio",
+    "rules_suffix": "reglas del juego",
+    "solitaire": "Solitario de cartas",
+    "card_game": "Juego de cartas",
+    "related": "Más juegos de cartas",
+    "questions": "Una duda frecuente",
+    "catalog_title": "Juegos de cartas y solitarios",
+    "catalog_intro": "Elige entre quince solitarios, del clásico Klondike al Cuadrado de Póker, o enfréntate a la máquina en una partida de Durak.",
+    "catalog_description": "Descubre los juegos de cartas de Quack Games. Consulta las reglas y aprende a jugar al Spider, al Durak y a otros catorce solitarios.",
+    "solitaires": "Solitarios",
+    "interface": "Idiomas del juego",
+    "russian": "Ruso",
+    "eight": "Ocho idiomas"
+  },
+  "games": {
+    "spider": {
+      "name": "Quack Spider",
+      "keyword": "solitario Spider",
+      "card": "Ordena las cartas del rey al as en un solitario de uno, dos o cuatro palos.",
+      "intro": "Quack Spider es el solitario clásico de dos barajas, con partidas de uno, dos o cuatro palos. La partida se guarda automáticamente para que puedas retomarla más tarde.",
+      "rules": [
+        "Mueve una carta boca arriba que esté libre o una secuencia descendente del mismo palo. Colócala sobre una carta de valor inmediatamente superior, sea del palo que sea, o en una columna vacía.",
+        "Completa una secuencia del rey al as con cartas de un mismo palo para retirarla del tablero. La partida se gana al completar ocho secuencias.",
+        "Cuando necesites más cartas, reparte desde el mazo de reserva. Se coloca una carta sobre cada una de las diez columnas."
+      ],
+      "example": "Si puedes mover un siete a dos ochos distintos, elige el del mismo palo. Así podrás mover juntos el ocho y el siete en una jugada posterior.",
+      "question": "¿Se puede repartir si hay columnas vacías en el solitario Spider?",
+      "answer": "Por defecto, tienes que llenar las columnas vacías antes de repartir. En los ajustes puedes permitir el reparto con columnas vacías. Si quedan menos de diez cartas en el tablero, puedes repartir sin llenar las columnas vacías, siempre que quede una fila completa en el mazo.",
+      "screen": "Tablero de Quack Spider durante una partida."
+    },
+    "durak": {
+      "name": "Quack Durak",
+      "keyword": "Durak, juego de cartas ruso",
+      "card": "Ataca, defiéndete con triunfos e intenta quedarte sin cartas antes que la máquina.",
+      "intro": "Quack Durak adapta el juego de cartas ruso Durak a partidas contra la máquina, con cinco niveles de dificultad. Juega sin conexión e intenta quedarte sin cartas una vez agotado el mazo.",
+      "rules": [
+        "Se juega con 36 cartas, del seis al as. Cada jugador recibe seis cartas. La carta que queda boca arriba bajo el mazo marca el palo de triunfo.",
+        "Para defenderte, cubre cada carta de ataque con una más alta del mismo palo. Un triunfo vence a cualquier carta de otro palo. Para vencer a un triunfo hace falta otro más alto.",
+        "El atacante puede añadir cartas del mismo valor que cualquiera de las que ya están en la mesa. Si quien se defiende decide recoger, se lleva todas las cartas de la mesa."
+      ],
+      "example": "Si te atacan con un ocho de tréboles y tienes un nueve y una reina de ese palo, defiéndete con el nueve. Guarda la reina para una carta más alta.",
+      "question": "¿Quién ataca en la siguiente ronda de Durak?",
+      "answer": "Si el defensor cubre todas las cartas, se descartan y él pasa a atacar. Si se las lleva, su rival vuelve a atacar. Antes de la siguiente ronda, roba primero quien acaba de atacar y luego quien se ha defendido. Cada uno roba hasta volver a tener seis cartas o hasta que se acabe el mazo.",
+      "screen": "Mesa de Quack Durak durante una partida contra la máquina."
+    },
+    "klondike": {
+      "name": "Quack Klondike",
+      "keyword": "solitario Klondike",
+      "card": "Alterna cartas rojas y negras y reúne los cuatro palos del as al rey.",
+      "intro": "Quack Klondike es el solitario clásico de siete columnas. Elige si quieres voltear las cartas del mazo de una en una o de tres en tres.",
+      "example": "Si tienes dos sietes rojos para un ocho negro, mueve el que deje al descubierto una carta boca abajo.",
+      "question": "¿Qué carta se puede mover a una columna vacía en el Klondike?",
+      "answer": "Solo un rey o una secuencia que empiece con un rey. Antes de vaciar una columna, fíjate en si hay un rey que te convenga mover.",
+      "rules": [
+        "Mueve cartas y secuencias en orden descendente, alternando rojo y negro. Cuando se libera una carta boca abajo, se da la vuelta.",
+        "Lleva las 52 cartas a las cuatro bases. Empieza cada base con un as y sigue en orden ascendente hasta el rey, siempre con cartas del mismo palo."
+      ]
+    },
+    "freecell": {
+      "name": "Quack FreeCell",
+      "keyword": "solitario FreeCell",
+      "card": "Resuelve un reparto con todas las cartas a la vista y cuatro celdas de apoyo.",
+      "intro": "Quack FreeCell reparte las 52 cartas boca arriba en ocho columnas. Las cuatro celdas libres te dan espacio para reorganizarlas y reunir cada palo del as al rey.",
+      "example": "Antes de ocupar la última celda, comprueba si vas a necesitarla para mover una secuencia entera.",
+      "question": "¿Cuántas cartas puedo mover juntas en FreeCell?",
+      "answer": "Con una sola celda libre y sin columnas vacías de apoyo, puedes mover hasta dos cartas en secuencia. Con dos celdas, hasta tres. Cada columna vacía que no sea el destino duplica el límite.",
+      "rules": [
+        "Coloca las cartas de las columnas en orden descendente y alterna cartas rojas y negras. Puedes empezar una columna vacía con cualquier carta.",
+        "Cada celda libre admite una carta. Puedes moverla más tarde a una columna o a su base. Para ganar, completa las cuatro bases por palo."
+      ]
+    },
+    "yukon": {
+      "name": "Quack Yukon",
+      "keyword": "solitario Yukon",
+      "card": "Mueve grupos aunque estén desordenados y descubre las cartas que esconden.",
+      "intro": "En Quack Yukon, toda la baraja está en la mesa desde el principio. Puedes levantar cualquier carta boca arriba con todas las que quedan debajo de ella en la columna.",
+      "example": "Un siete rojo puede llevarse consigo una reina y un tres. Si tienes un ocho negro libre, puedes mover las tres cartas juntas.",
+      "question": "¿Qué se puede mover a una columna vacía en Yukon?",
+      "answer": "Puedes colocar un rey, solo o con todas las cartas que lleve debajo. Vaciar una columna te permite mover un rey que esté tapando varias cartas.",
+      "rules": [
+        "Coloca la primera carta del grupo sobre otra de color distinto y un valor más alto. Las demás cartas del grupo pueden estar en cualquier orden.",
+        "Llena las cuatro bases por palo, del as al rey. Cada vez que dejes libre una carta boca abajo, podrás darle la vuelta."
+      ]
+    },
+    "forty-thieves": {
+      "name": "Quack Cuarenta Ladrones",
+      "keyword": "solitario Cuarenta Ladrones",
+      "card": "Ordena dos barajas en ocho bases con una sola pasada por el mazo.",
+      "intro": "Quack Cuarenta Ladrones pone en juego 104 cartas. Reúne dos series completas de cada palo, del as al rey.",
+      "example": "Antes de sacar otra carta, mira si puedes jugar la que ya está en el descarte. Al retirarla, podrás volver a usar la que queda debajo.",
+      "question": "¿Cuántas bases hay en el solitario Cuarenta Ladrones?",
+      "answer": "Hay ocho bases, dos por cada palo. Así puedes colocar las dos copias de cada carta en series distintas.",
+      "rules": [
+        "Entre columnas, mueve una sola carta por jugada. Colócala sobre la carta del mismo palo que tenga justo un valor más. En una columna vacía cabe cualquier carta.",
+        "Voltea una carta del mazo cada vez. Puedes jugar la carta que esté arriba del descarte. El mazo se recorre una sola vez."
+      ]
+    },
+    "canfield": {
+      "name": "Quack Canfield",
+      "keyword": "solitario Canfield",
+      "card": "Empieza los cuatro palos en el valor de la primera carta que salga.",
+      "intro": "En Quack Canfield, la primera carta que aparece en las bases fija el valor de partida para los cuatro palos. Cada base necesita trece cartas en orden ascendente.",
+      "example": "Si un nueve rojo del descarte y otro de la reserva encajan en el mismo diez, juega el de la reserva para descubrir la siguiente carta.",
+      "question": "¿Qué pasa después del rey en el solitario Canfield?",
+      "answer": "En las bases, después del rey se coloca el as del mismo palo y se sigue contando. Si la primera carta de la base fue una reina, la última será una jota.",
+      "rules": [
+        "En las columnas, baja un valor por carta y alterna rojo y negro. Puedes poner un rey sobre un as de color distinto y mover una carta libre o una columna entera.",
+        "Si vacías una columna, se llena con la primera carta de la reserva mientras queden cartas allí. El mazo se voltea de tres en tres y puedes jugar la carta de arriba del descarte."
+      ]
+    },
+    "tripeaks": {
+      "name": "Quack Tres Picos",
+      "keyword": "solitario Tres Picos",
+      "card": "Despeja tres picos enlazando cartas que difieren en un valor.",
+      "intro": "Quack Tres Picos reparte 28 cartas en tres montículos. Para ganar, pasa todas esas cartas al descarte.",
+      "example": "Si el descarte muestra un siete y en la mesa hay un seis, un ocho y un nueve libres, empieza por el ocho. Podrás retirar el nueve justo después.",
+      "question": "¿Se puede poner un rey sobre un as en Tres Picos?",
+      "answer": "Sí. El as enlaza con el rey y con el dos. Eso permite seguir una serie que pase por el extremo de la baraja.",
+      "rules": [
+        "Retira una carta descubierta que tenga un valor más o un valor menos que la de arriba del descarte. El palo es indiferente.",
+        "Cuando se acaben los movimientos, voltea otra carta del mazo. Solo hay una pasada, así que aprovecha las cadenas largas antes de robar."
+      ]
+    },
+    "pyramid": {
+      "name": "Quack Pirámide",
+      "keyword": "solitario Pirámide",
+      "card": "Retira parejas que sumen trece hasta despejar la pirámide y agotar el mazo.",
+      "intro": "Quack Pirámide reparte 28 cartas en la pirámide y deja otras 24 en el mazo. Ganas al retirar las 52 cartas.",
+      "example": "Si hay una reina libre en la pirámide y un as arriba del descarte, júntalos. Retirarás una carta de cada sitio.",
+      "question": "¿Por qué se retira el rey solo en el solitario Pirámide?",
+      "answer": "El rey ya vale trece. Basta con tocarlo cuando quede libre en la pirámide o esté arriba del descarte.",
+      "rules": [
+        "Elige dos cartas libres que sumen trece. El as vale uno, la jota once y la reina doce. Puedes unir una carta de la pirámide con la de arriba del descarte.",
+        "Para liberar una carta de la pirámide, retira las dos que la cubren. Cuando se acabe el mazo, puedes volver a pasar el descarte al mazo hasta dos veces."
+      ]
+    },
+    "montana": {
+      "name": "Quack Montana",
+      "keyword": "solitario Montana",
+      "card": "Usa los huecos que dejan los ases para ordenar los cuatro palos.",
+      "intro": "Quack Montana coloca las cartas en cuatro filas y retira los ases. Usa los cuatro huecos para ordenar cada palo del dos al rey.",
+      "example": "Si un hueco sigue al siete de corazones, coloca ahí el ocho de corazones. El espacio que deje el ocho te dará otro posible movimiento.",
+      "question": "¿Qué se conserva al volver a repartir en Montana?",
+      "answer": "Se conservan las secuencias que ya empiezan con un dos y siguen en orden y en el mismo palo. El resto se mezcla. Puedes volver a repartir dos veces por partida.",
+      "rules": [
+        "En un hueco puedes poner la carta del mismo palo que la anterior y un valor más alto. En la primera casilla de una fila cabe cualquier dos.",
+        "Para ganar, deja cada fila ordenada del dos al rey y la última casilla vacía."
+      ]
+    },
+    "monte-carlo": {
+      "name": "Quack Montecarlo",
+      "keyword": "solitario Montecarlo",
+      "card": "Retira parejas vecinas de una cuadrícula y junta las cartas para encontrar otras.",
+      "intro": "En Quack Montecarlo, buscas parejas del mismo valor en una cuadrícula de cinco por cinco. La partida se gana cuando has retirado las 52 cartas.",
+      "example": "Si hay cuatro nueves seguidos, retira los dos de un extremo. Los otros dos seguirán juntos y podrás quitarlos en el siguiente movimiento.",
+      "question": "¿Cuentan las parejas en diagonal en el solitario Montecarlo?",
+      "answer": "Sí. Dos cartas del mismo valor en casillas que comparten una esquina forman una pareja válida, aunque sean de palos distintos.",
+      "rules": [
+        "Las cartas de la pareja tienen que tocarse por un lado o por una esquina. Retirarlas deja huecos y las demás cartas siguen donde estaban.",
+        "Cuando se agoten las parejas, junta las cartas en el orden en que aparecen. Las cartas que quedan en el mazo rellenan las casillas libres al final."
+      ]
+    },
+    "poker-square": {
+      "name": "Quack Cuadrado de Póker",
+      "keyword": "solitario de póker en cuadrícula",
+      "card": "Coloca 25 cartas para puntuar con cinco filas y cinco columnas de póker.",
+      "intro": "En Quack Cuadrado de Póker, cada carta cuenta para dos manos. Llena la cuadrícula de cinco por cinco y suma al menos cien puntos.",
+      "example": "Si tienes una fila que reúne corazones y una columna que contiene un nueve, coloca un nueve de corazones en su cruce si está libre.",
+      "question": "¿Puede el as servir para una escalera en el Cuadrado de Póker?",
+      "answer": "Sí. El as puede ir antes del dos o después del rey. Una escalera vale quince puntos y una escalera de color vale setenta y cinco.",
+      "rules": [
+        "Coloca la carta que aparece en cualquier casilla vacía. Cada fila y cada columna se evalúan como una mano de póker de cinco cartas.",
+        "Solo puntúa la mejor combinación de cada línea. Un trío vale diez puntos, un color veinte y un full veinticinco."
+      ]
+    },
+    "accordion": {
+      "name": "Quack Acordeón",
+      "keyword": "solitario Acordeón",
+      "card": "Comprime una fila de 52 cartas hasta dejar una sola pila.",
+      "intro": "Quack Acordeón reparte toda la baraja boca arriba en una fila continua. Mueve pilas enteras hacia la izquierda hasta que quede una sola.",
+      "example": "Si puedes mover una pila a dos sitios, fíjate en qué carta quedará a la vista junto a ella en cada caso. Elige el movimiento que te deje otro salto.",
+      "question": "¿Se puede saltar entre dos líneas de la pantalla en Acordeón?",
+      "answer": "Sí. La última pila de una línea y la primera de la siguiente están una junto a la otra. Todas las cartas pertenecen a la misma fila.",
+      "rules": [
+        "Puedes saltar a la pila inmediata de la izquierda o a la tercera, dejando exactamente dos pilas entre ambas. Las dos cartas de arriba deben coincidir en palo o valor.",
+        "Tras el movimiento, las cartas de la derecha se desplazan para cubrir el hueco. La carta que hayas movido queda arriba de la pila combinada."
+      ]
+    },
+    "la-belle-lucie": {
+      "name": "Quack La Belle Lucie",
+      "keyword": "solitario La Belle Lucie",
+      "card": "Abre paso a los ases moviendo las cartas de arriba de los abanicos.",
+      "intro": "Quack La Belle Lucie reparte las cartas boca arriba en abanicos. Usa la carta de arriba de cada abanico para completar los cuatro palos del as al rey.",
+      "example": "Antes de colocar un cinco de corazones sobre un seis, comprueba qué oculta el seis. Si debajo está el cuatro, te interesa mantenerlo accesible.",
+      "question": "¿Cuántas veces se puede volver a repartir en La Belle Lucie?",
+      "answer": "Puedes mezclar y volver a repartir dos veces las cartas que aún estén en los abanicos. Lo que ya hayas reunido en las bases se conserva.",
+      "rules": [
+        "Puedes mover una sola carta entre abanicos. Colócala sobre la del mismo palo y un valor más alto. El lugar de un abanico vacío queda libre hasta que vuelvas a repartir.",
+        "Pasa los ases a las bases y sigue con dos, tres y las demás cartas de ese palo hasta el rey."
+      ]
+    },
+    "calculation": {
+      "name": "Quack Cálculo",
+      "keyword": "solitario Cálculo",
+      "card": "Completa cuatro secuencias que avanzan de uno en uno, de dos en dos, de tres en tres y de cuatro en cuatro.",
+      "intro": "Quack Cálculo empieza con un as, un dos, un tres y un cuatro en cuatro bases distintas. El número inicial de cada base indica de cuánto en cuánto sube la secuencia.",
+      "example": "Para la base que avanza de uno en uno, coloca un seis encima de un siete en una columna de apoyo. Así podrás jugarlos en orden cuando llegue su turno.",
+      "question": "¿Qué va después de una reina cuando la base del Cálculo avanza de dos en dos?",
+      "answer": "Va un as. La reina vale doce: al sumarle dos y restarle trece, queda uno.",
+      "rules": [
+        "Completa trece cartas en cada base, sin importar el palo. Si la suma supera trece, resta trece y sigue contando desde el as.",
+        "Puedes dejar la carta del mazo en una de las cuatro columnas de apoyo. Más adelante solo podrás jugar la última carta de cada columna."
+      ]
+    },
+    "osmosis": {
+      "name": "Quack Ósmosis",
+      "keyword": "solitario Ósmosis",
+      "card": "Reúne cada palo guiándote por los valores de la base anterior.",
+      "intro": "Quack Ósmosis se juega con cuatro bases. Cada una empieza con una carta del mismo valor y reúne las trece cartas de un palo.",
+      "example": "Si una base empieza con un siete de tréboles y la anterior ya tiene un cinco, puedes añadirle el cinco de tréboles.",
+      "question": "¿Tiene que estar arriba la carta de referencia en Ósmosis?",
+      "answer": "Puede estar en cualquier lugar de la base anterior. Basta con que ese valor ya esté entre sus cartas.",
+      "rules": [
+        "La primera base admite cualquier carta de su palo. Abre las demás de izquierda a derecha. Cada base admite un valor en cuanto la anterior ya lo tenga, siempre que el palo corresponda.",
+        "Juega las cartas libres de las cuatro columnas y la de arriba del descarte. El mazo se reparte de tres en tres y puedes volver a recorrer el descarte."
+      ]
+    }
+  }
+}

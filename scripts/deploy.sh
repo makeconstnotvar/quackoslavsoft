@@ -5,7 +5,7 @@ usage() {
   cat <<'EOF'
 Usage: ./scripts/deploy.sh [--dry-run] [user@host]
 
-Publishes the static site to Hermes. The default target is root@82.26.193.46.
+Publishes the static site to the Quackoslavsoft server. The default target is root@185.149.146.59.
 SSH may ask for the server password; the script does not store credentials.
 EOF
 }
@@ -24,7 +24,7 @@ if (( $# > 1 )); then
   exit 2
 fi
 
-target=${1:-root@82.26.193.46}
+target=${1:-root@185.149.146.59}
 remote_root=/var/www/quackoslavsoft.ru
 remote_site=$remote_root/current
 backup_dir=$remote_root/backups/$(date -u +%Y%m%dT%H%M%SZ)-$$
@@ -35,7 +35,11 @@ for command in ssh tar curl cmp mktemp; do
   command -v "$command" >/dev/null || { printf 'Missing command: %s\n' "$command" >&2; exit 1; }
 done
 
-files=(index.html en/index.html styles.css robots.txt sitemap.xml assets games)
+files=(index.html en es pt-br fr de zh-cn ja styles.css assets games quack-shift robots.txt sitemap.xml llms.txt)
+for key_file in ./*.txt; do
+  name=${key_file#./}
+  if [[ $name =~ ^[a-f0-9]{32}\.txt$ ]]; then files+=("$name"); fi
+done
 tmp_dir=$(mktemp -d /tmp/quackoslav-deploy.XXXXXXXX)
 control_socket=$tmp_dir/ssh.sock
 cleanup() {
@@ -43,7 +47,7 @@ cleanup() {
   rm -rf -- "$tmp_dir"
 }
 trap cleanup EXIT
-ssh_options=(-o ConnectTimeout=10 -o ControlMaster=auto -o ControlPersist=120 -o "ControlPath=$control_socket")
+ssh_options=(-o StrictHostKeyChecking=yes -o UpdateHostKeys=no -o ConnectTimeout=10 -o ControlMaster=auto -o ControlPersist=120 -o "ControlPath=$control_socket")
 
 printf 'Target: %s:%s\n' "$target" "$remote_site"
 ssh "${ssh_options[@]}" "$target" \
@@ -58,7 +62,7 @@ fi
 
 ssh "${ssh_options[@]}" "$target" \
   "mkdir -p '$backup_dir' && cp -a '$remote_site/.' '$backup_dir/'"
-COPYFILE_DISABLE=1 tar --no-xattrs -cf - "${files[@]}" | \
+COPYFILE_DISABLE=1 tar --no-xattrs --exclude=.DS_Store -cf - "${files[@]}" | \
   ssh "${ssh_options[@]}" "$target" "tar -xf - -C '$remote_site'"
 
 verify() {
@@ -75,6 +79,12 @@ verify() {
 verify index.html https://quackoslavsoft.ru/
 verify en/index.html https://quackoslavsoft.ru/en/
 verify styles.css https://quackoslavsoft.ru/styles.css
+verify ja/index.html https://quackoslavsoft.ru/ja/
+verify quack-shift/de/support/index.html https://quackoslavsoft.ru/quack-shift/de/support/
+verify games/index.html https://quackoslavsoft.ru/games/
+verify games/pt-br/spider/index.html https://quackoslavsoft.ru/games/pt-br/spider/
+verify sitemap.xml https://quackoslavsoft.ru/sitemap.xml
+verify llms.txt https://quackoslavsoft.ru/llms.txt
 verify games/privacy/index.html https://quackoslavsoft.ru/games/privacy/
 verify games/en/privacy/index.html https://quackoslavsoft.ru/games/en/privacy/
 verify games/privacy/licenses.txt https://quackoslavsoft.ru/games/privacy/licenses.txt

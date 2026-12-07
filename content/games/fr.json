@@ -1,0 +1,237 @@
+{
+  "ui": {
+    "skip": "Aller au contenu",
+    "nav": "Tous les jeux",
+    "language": "Langue de la page",
+    "rules": "Comment jouer",
+    "tip": "Conseil de jeu",
+    "privacy": "Politique de confidentialité",
+    "brand": "Quackoslav Software, accueil",
+    "rules_suffix": "règles du jeu",
+    "solitaire": "Solitaire",
+    "card_game": "Jeu de cartes",
+    "related": "D’autres jeux de cartes",
+    "questions": "Une question fréquente",
+    "catalog_title": "Jeux de cartes et solitaires",
+    "catalog_intro": "Découvrez quinze solitaires et jouez au Dourak contre l’ordinateur. Chaque jeu a ses règles, un exemple de coup et un conseil pour bien démarrer.",
+    "catalog_description": "Le catalogue Quack Games réunit le Spider, le Klondike, le Dourak et d’autres jeux de cartes. Découvrez les règles et des exemples de coups.",
+    "solitaires": "D’autres solitaires",
+    "interface": "Langues du jeu",
+    "russian": "Russe",
+    "eight": "Huit langues"
+  },
+  "games": {
+    "spider": {
+      "name": "Quack Spider",
+      "keyword": "solitaire Spider",
+      "card": "Formez des suites du roi à l’as dans un solitaire à une, deux ou quatre couleurs.",
+      "intro": "Quack Spider propose le solitaire classique à deux jeux de cartes, avec des parties à une, deux ou quatre couleurs. La partie est sauvegardée automatiquement pour que vous puissiez la reprendre plus tard.",
+      "rules": [
+        "Déplacez une carte libre ou une suite décroissante de même couleur. Posez-la sur une carte de valeur immédiatement supérieure, quelle que soit sa couleur, ou dans une colonne vide.",
+        "Une suite complète du roi à l’as, composée de cartes de même couleur, est retirée du tableau. Pour gagner, formez huit suites.",
+        "Quand vous avez besoin de nouvelles cartes, utilisez la pioche pour distribuer une carte dans chacune des dix colonnes."
+      ],
+      "example": "Vous hésitez entre deux huit pour déplacer un sept ? Choisissez le huit de la même couleur. Vous pourrez déplacer les deux cartes ensemble plus tard.",
+      "question": "Peut-on distribuer des cartes quand une colonne est vide au solitaire Spider ?",
+      "answer": "Par défaut, il faut remplir les colonnes vides avant de distribuer. L’option « Distribution avec colonnes vides » permet de s’en passer. S’il reste moins de dix cartes sur la table, vous pouvez laisser les colonnes vides, à condition que le talon contienne encore de quoi distribuer une rangée complète.",
+      "screen": "Plateau de Quack Spider avec dix colonnes de cartes"
+    },
+    "durak": {
+      "name": "Quack Dourak",
+      "keyword": "Dourak (Durak), jeu de cartes russe",
+      "card": "Défendez-vous avec vos atouts et débarrassez-vous de vos cartes avant l’ordinateur.",
+      "intro": "Quack Dourak reprend le jeu de cartes russe Dourak, aussi appelé Durak, avec cinq niveaux de difficulté contre l’ordinateur. Jouez hors connexion et tentez de vous débarrasser de vos cartes une fois la pioche épuisée.",
+      "rules": [
+        "La partie se joue avec 36 cartes, du six à l’as. Chaque joueur en reçoit six. La carte visible sous la pioche indique la couleur de l’atout.",
+        "Pour vous défendre, couvrez chaque carte d’attaque avec une carte plus forte de même couleur. Un atout bat toute carte d’une autre couleur. Pour battre un atout, jouez un atout plus fort.",
+        "L’attaquant peut ajouter une carte de même valeur que toute carte déjà posée sur la table. Si le défenseur décide de ramasser, il prend toutes les cartes posées."
+      ],
+      "example": "On vous attaque avec un huit de trèfle et vous avez le neuf et la dame de trèfle ? Jouez le neuf et gardez la dame pour une carte plus forte.",
+      "question": "Qui attaque au tour suivant dans une partie de Dourak ?",
+      "answer": "Si le défenseur a battu toutes les cartes quand l’attaquant met fin au tour, il attaque au tour suivant. S’il les ramasse, son adversaire attaque de nouveau. Avant le tour suivant, celui qui vient d’attaquer pioche en premier, puis l’autre joueur. Chacun complète sa main jusqu’à six cartes, tant qu’il en reste dans la pioche.",
+      "screen": "Table de Quack Dourak pendant une partie contre l’ordinateur"
+    },
+    "klondike": {
+      "name": "Quack Solitaire classique",
+      "card": "Reconstituez les quatre couleurs de l’as au roi, en piochant une ou trois cartes à la fois.",
+      "intro": "Le solitaire classique, aussi appelé Klondike, commence avec sept colonnes et une pioche. Déplacez les 52 cartes vers quatre piles, une par couleur.",
+      "rules": [
+        "Sur chaque as, empilez les cartes de sa couleur jusqu’au roi.",
+        "Dans les colonnes, descendez d’un rang en alternant rouge et noir. Une suite bien ordonnée se déplace d’un bloc.",
+        "Une colonne vide accueille un roi, seul ou en tête d’une suite."
+      ],
+      "example": "Si deux sept peuvent aller sur le même huit, jouez celui qui libère une carte retournée.",
+      "question": "Comment fonctionne la pioche par trois ?",
+      "answer": "Vous retournez trois cartes, mais seule celle du dessus est jouable. Dès que vous la jouez, la suivante devient accessible."
+    },
+    "freecell": {
+      "name": "Quack FreeCell",
+      "card": "Triez les cartes à découvert en utilisant quatre cases pour les mettre de côté.",
+      "intro": "Au FreeCell, les 52 cartes sont visibles dès le départ. Formez quatre piles de l’as au roi, en gardant de la place pour déplacer les cartes qui bloquent vos suites.",
+      "rules": [
+        "Dans les colonnes, placez une carte sur la carte de rang immédiatement supérieur en alternant rouge et noir.",
+        "Une case libre accueille une carte. Vous pouvez commencer une colonne vide avec n’importe quelle carte.",
+        "Pour déplacer une suite d’un bloc, il faut assez de cases libres et de colonnes vides."
+      ],
+      "example": "Avant d’occuper la dernière case libre, vérifiez si elle vous aiderait à dégager un as.",
+      "question": "Combien de cartes peut-on déplacer ensemble ?",
+      "answer": "Sans colonne vide, une case libre permet de déplacer deux cartes, et deux cases libres en permettent trois. Chaque colonne vide autre que la destination double cette limite."
+    },
+    "yukon": {
+      "name": "Quack Yukon",
+      "card": "Déplacez des groupes de cartes visibles pour retourner celles qu’ils recouvrent.",
+      "intro": "Au Yukon, toutes les cartes sont sur la table dès le départ. Vous pouvez déplacer une carte visible avec toutes celles qui la suivent, même si elles sont dans le désordre.",
+      "rules": [
+        "Formez quatre piles de l’as au roi, une par couleur.",
+        "Placez la première carte du groupe sur une carte de rang immédiatement supérieur et de couleur opposée.",
+        "Pour remplir une colonne vide, choisissez un roi, seul ou avec son groupe."
+      ],
+      "example": "Un sept rouge peut entraîner avec lui une dame et un trois si vous le posez sur un huit noir.",
+      "question": "Y a-t-il une pioche au Yukon ?",
+      "answer": "Toutes les cartes sont déjà dans les colonnes. Pour retourner une carte cachée, déplacez le groupe qui la recouvre."
+    },
+    "tripeaks": {
+      "name": "Quack TriPeaks",
+      "card": "Videz les trois sommets en jouant au rang juste au-dessus ou au-dessous de la défausse.",
+      "intro": "Dans TriPeaks, 28 cartes forment trois sommets. Chaque carte jouée devient le point de départ du coup suivant et peut en dégager une autre.",
+      "rules": [
+        "Prenez les cartes que rien ne recouvre.",
+        "Jouez une carte immédiatement supérieure ou inférieure à celle du dessus de la défausse.",
+        "Au besoin, retournez une carte de la pioche. Vous ne pouvez la parcourir qu’une fois."
+      ],
+      "example": "La défausse montre un sept. Si un six, un huit et un neuf sont libres, jouez le huit pour pouvoir enchaîner avec le neuf.",
+      "question": "Peut-on jouer un roi sur un as ?",
+      "answer": "Oui. L’as peut être suivi d’un roi ou d’un deux. Sur un roi, on peut aussi poser une dame."
+    },
+    "pyramid": {
+      "name": "Quack Pyramide",
+      "card": "Retirez les paires qui valent 13 et jouez les rois seuls.",
+      "intro": "Dans Pyramide, 28 cartes sont sur la table et 24 dans la pioche. Pour gagner, retirez les 52 cartes.",
+      "rules": [
+        "Choisissez des cartes de la pyramide qui sont entièrement dégagées.",
+        "Associez deux cartes dont la somme est 13. L’as vaut 1, le valet 11, la dame 12 et le roi 13.",
+        "Retournez une carte de la pioche à la fois. La carte visible de la défausse peut faire paire avec une carte de la pyramide."
+      ],
+      "example": "Si la défausse montre un as et que la dame est libre, utilisez l’as de la défausse pour accéder à la carte suivante.",
+      "question": "Quelle carte faut-il associer au roi ?",
+      "answer": "Le roi vaut déjà 13. Vous pouvez le retirer seul dès qu’il est accessible."
+    },
+    "montana": {
+      "name": "Quack Montana",
+      "card": "Comblez les trous pour ranger les quatre couleurs du deux au roi.",
+      "intro": "Au Montana, les as sont retirés au début de la partie. Chaque carte déplacée remplit une case vide et libère celle qu’elle occupait.",
+      "rules": [
+        "Placez un deux en tête de chaque rangée.",
+        "Dans les autres cases, prolongez la rangée avec la carte de même couleur et de rang immédiatement supérieur.",
+        "Terminez avec une rangée du deux au roi par couleur."
+      ],
+      "example": "Si un trou suit le sept de cœur, vous pouvez y poser le huit de cœur. Regardez d’abord quelle carte précédera le nouveau trou.",
+      "question": "Quelles cartes restent en place après une redistribution ?",
+      "answer": "Les suites correctes qui commencent par un deux restent en place, avec un trou juste après chacune. Le reste est mélangé. Vous pouvez redistribuer deux fois."
+    },
+    "forty-thieves": {
+      "name": "Quack Les Quarante Voleurs",
+      "card": "Répartissez deux jeux de cartes en huit piles avec un seul passage dans la pioche.",
+      "intro": "Les Quarante Voleurs se jouent avec 104 cartes. Chacune des quatre couleurs remplit deux piles, de l’as au roi.",
+      "rules": [
+        "Dans les colonnes, empilez les cartes en ordre décroissant et dans la même couleur.",
+        "Déplacez une seule carte à la fois. Une colonne vide accueille n’importe quelle carte.",
+        "Piochez une carte à la fois. Jouez la carte du dessus de la défausse pour accéder à la précédente."
+      ],
+      "example": "Si les deux valets identiques peuvent rejoindre leur pile, choisissez celui qui dégage une carte utile ou libère une colonne.",
+      "question": "Peut-on reprendre la pioche depuis le début ?",
+      "answer": "Vous disposez d’un seul passage. Une fois la pioche épuisée, il reste possible de jouer depuis les colonnes et le dessus de la défausse."
+    },
+    "canfield": {
+      "name": "Quack Canfield",
+      "card": "Reconstituez les quatre couleurs en partant du rang indiqué par la première carte.",
+      "intro": "Au Canfield, la première carte détermine le rang de départ des quatre piles. On monte dans la même couleur, en passant du roi à l’as.",
+      "rules": [
+        "Dans les colonnes, construisez des suites décroissantes en alternant rouge et noir. Déplacez une carte accessible ou une colonne entière.",
+        "Une colonne vide prend la carte du dessus de la réserve tant qu’il en reste.",
+        "Retournez trois cartes de la pioche à la fois et jouez celle du dessus de la défausse."
+      ],
+      "example": "Si la réserve et la défausse proposent chacune un neuf rouge pour un dix noir, jouez celui de la réserve pour voir ce qu’il cache.",
+      "question": "Quelle carte termine une pile qui commence par une dame ?",
+      "answer": "Après la dame viennent le roi, l’as, puis le reste de la couleur dans l’ordre. La dernière carte est le valet."
+    },
+    "monte-carlo": {
+      "name": "Quack Monte-Carlo",
+      "card": "Retirez des cartes de même rang qui se touchent sur une grille de cinq cases sur cinq.",
+      "intro": "Au Monte-Carlo, vous devez faire disparaître le jeu entier par paires. Les cases libérées ne se remplissent qu’au moment de resserrer la grille.",
+      "rules": [
+        "Retirez ensemble deux cartes de même rang dont les cases se touchent par un côté ou un coin.",
+        "Resserrez la grille pour rapprocher les cartes restantes et remplir les cases de fin avec la pioche.",
+        "Retirez les 52 cartes pour gagner."
+      ],
+      "example": "Avec quatre neuf à la suite, enlevez d’abord les deux d’une extrémité. Les deux autres resteront voisins.",
+      "question": "Peut-on former une paire en diagonale ?",
+      "answer": "Oui. Deux cartes de même rang forment une paire si leurs cases se touchent par un coin."
+    },
+    "poker-square": {
+      "name": "Quack Carré de poker",
+      "card": "Remplissez une grille de cinq cases sur cinq pour former des mains de poker en ligne et en colonne.",
+      "intro": "Au Carré de poker, chaque carte compte dans deux mains. Une fois les 25 cases remplies, le total des cinq lignes et des cinq colonnes doit atteindre 100 points.",
+      "rules": [
+        "Posez la carte visible dans une case vide.",
+        "Pour chaque ligne et colonne, seule la meilleure combinaison compte.",
+        "Avant de jouer, vérifiez les deux mains auxquelles la carte va contribuer."
+      ],
+      "example": "Un neuf de cœur peut compléter une couleur en ligne et créer une paire dans une colonne qui contient déjà un neuf. Cherchez leur point de croisement.",
+      "question": "Combien valent les meilleures combinaisons ?",
+      "answer": "Une couleur vaut 20 points, un full 25, un carré 50, une quinte flush 75 et une quinte flush royale 100."
+    },
+    "accordion": {
+      "name": "Quack Accordéon",
+      "card": "Réunissez une ligne de 52 cartes en une seule pile en faisant coïncider les rangs ou les couleurs.",
+      "intro": "Dans Accordéon, toutes les cartes forment une seule ligne, même si l’affichage les répartit sur plusieurs rangées.",
+      "rules": [
+        "Déplacez une pile sur sa voisine de gauche ou sur la troisième pile à sa gauche.",
+        "Les cartes du dessus doivent avoir le même rang ou la même couleur.",
+        "Les piles de droite se rapprochent après chaque déplacement."
+      ],
+      "example": "Si deux quatre sont séparés par exactement deux piles, posez le quatre de droite sur celui de gauche.",
+      "question": "Peut-on faire un saut d’une rangée à l’autre ?",
+      "answer": "Oui. La fin d’une rangée et le début de la suivante se touchent dans la ligne de jeu."
+    },
+    "la-belle-lucie": {
+      "name": "Quack La Belle Lucie",
+      "card": "Reconstituez chaque couleur de l’as au roi à partir de cartes disposées en éventail.",
+      "intro": "Dans La Belle Lucie, tous les éventails sont visibles. Pour accéder à une carte, commencez par déplacer celles qui la recouvrent.",
+      "rules": [
+        "Montez quatre piles de l’as au roi, une par couleur.",
+        "Déplacez la carte du dessus d’un éventail sur la carte de rang immédiatement supérieur de même couleur.",
+        "Un éventail vide reste vide jusqu’à la prochaine redistribution."
+      ],
+      "example": "Avant de poser le cinq de cœur sur le six, vérifiez que le six ne cache pas le quatre dont vous aurez besoin en premier.",
+      "question": "Que se passe-t-il quand on redistribue ?",
+      "answer": "Les piles déjà commencées sur les as restent en place. Les autres cartes sont mélangées et réparties par groupes de trois au maximum. Vous pouvez redistribuer deux fois."
+    },
+    "calculation": {
+      "name": "Quack Calcul",
+      "card": "Formez quatre suites dont le rang augmente de un, deux, trois ou quatre.",
+      "intro": "Au Calcul, le rang de chaque carte dépend du pas de la pile. Vous pouvez mélanger les couleurs.",
+      "rules": [
+        "Les quatre piles commencent par un as, un deux, un trois et un quatre. Ajoutez respectivement 1, 2, 3 ou 4 au rang de la carte du dessus.",
+        "Si le résultat dépasse 13, retranchez 13. Placez 13 cartes dans chaque pile.",
+        "Vous pouvez mettre la carte piochée de côté dans l’une des quatre colonnes d’attente. Seule la carte du dessus peut rejoindre une pile."
+      ],
+      "example": "Si la première pile montre un quatre et qu’une colonne se termine par un sept, posez un six sur ce sept. Dès que le cinq sort, vous pourrez enchaîner les trois cartes.",
+      "question": "Que joue-t-on après une dame dans la pile qui avance de deux ?",
+      "answer": "Un as. La dame vaut 12 et 12 plus 2 donne 14. En retranchant 13, il reste 1."
+    },
+    "osmosis": {
+      "name": "Quack Osmose",
+      "card": "Construisez quatre piles de couleur en faisant passer les rangs d’une pile à l’autre.",
+      "intro": "Dans Osmose, la première pile reçoit les cartes de sa couleur dans n’importe quel ordre. Les suivantes avancent à mesure que les rangs apparaissent dans la pile précédente.",
+      "rules": [
+        "Ouvrez chaque pile avec une carte du même rang que la carte de départ.",
+        "Pour compléter une pile, il faut une carte de sa couleur dont le rang figure déjà dans la pile précédente.",
+        "Jouez les cartes visibles des quatre colonnes ou la carte du dessus de la défausse."
+      ],
+      "example": "Si la première pile commence par un sept, cherchez les trois autres sept pour ouvrir les piles de leurs couleurs.",
+      "question": "La carte du même rang doit-elle être visible dans la pile précédente ?",
+      "answer": "Oui. Vous pouvez ajouter le cinq de trèfle à la deuxième pile, si c’est celle des trèfles, dès que la première contient un cinq. Sa position dans la pile ne compte pas."
+    }
+  }
+}
