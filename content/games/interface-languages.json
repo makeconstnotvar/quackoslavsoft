@@ -1,0 +1,18 @@
+{
+  "spider": ["ru", "en", "es", "pt-BR", "fr", "de", "zh-Hans", "ja"],
+  "durak": ["ru", "en", "es", "pt-BR", "fr", "de", "zh-Hans", "ja"],
+  "klondike": ["ru", "en", "es", "pt-BR", "fr", "de", "it", "zh-Hans", "ja", "uk"],
+  "freecell": ["ru", "en", "es", "pt-BR", "fr", "de", "it", "zh-Hans", "ja", "uk"],
+  "yukon": ["ru", "en", "es", "pt-BR", "fr", "de", "it", "zh-Hans", "ja", "uk"],
+  "montana": ["ru", "en", "es", "pt-BR", "fr", "de", "it", "zh-Hans", "ja", "uk"],
+  "tripeaks": ["ru", "en", "es", "pt-BR", "fr", "de", "it", "zh-Hans", "ja", "uk"],
+  "pyramid": ["ru", "en", "es", "pt-BR", "fr", "de", "it", "zh-Hans", "ja", "uk"],
+  "forty-thieves": ["ru", "en", "es", "pt-BR", "fr", "de", "it", "zh-Hans", "ja"],
+  "poker-square": ["ru", "en", "es", "pt-BR", "fr", "de", "it", "zh-Hans", "ja", "uk"],
+  "accordion": ["ru", "en", "es", "pt-BR", "fr", "de", "it", "zh-Hans", "ja", "uk"],
+  "calculation": ["ru", "en", "es", "pt-BR", "fr", "de", "it", "zh-Hans", "ja", "uk"],
+  "monte-carlo": ["ru", "en", "es", "pt-BR", "fr", "de", "it", "zh-Hans", "ja", "uk"],
+  "la-belle-lucie": ["ru", "en", "es", "pt-BR", "fr", "de", "it", "zh-Hans", "ja", "uk"],
+  "canfield": ["ru", "en", "es", "pt-BR", "fr", "de", "it", "zh-Hans", "ja", "uk"],
+  "osmosis": ["ru", "en", "es", "pt-BR", "fr", "de", "it", "zh-Hans", "ja", "uk"]
+}

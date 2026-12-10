@@ -17,8 +17,7 @@
     "catalog_description": "15 Patiencen und Durak gegen den Computer. Entdecke Spider, Klondike, FreeCell und weitere Kartenspiele mit Spielregeln und Tipps.",
     "solitaires": "Weitere Patiencen",
     "interface": "Sprache der Spieloberfläche",
-    "russian": "Russisch",
-    "eight": "Acht Sprachen, darunter Deutsch"
+    "language_count": "{count} Sprachen"
   },
   "games": {
     "spider": {

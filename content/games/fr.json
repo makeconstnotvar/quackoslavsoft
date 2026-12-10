@@ -17,8 +17,7 @@
     "catalog_description": "Le catalogue Quack Games réunit le Spider, le Klondike, le Dourak et d’autres jeux de cartes. Découvrez les règles et des exemples de coups.",
     "solitaires": "D’autres solitaires",
     "interface": "Langues du jeu",
-    "russian": "Russe",
-    "eight": "Huit langues"
+    "language_count": "{count} langues"
   },
   "games": {
     "spider": {

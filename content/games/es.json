@@ -17,8 +17,7 @@
     "catalog_description": "Descubre los juegos de cartas de Quack Games. Consulta las reglas y aprende a jugar al Spider, al Durak y a otros catorce solitarios.",
     "solitaires": "Solitarios",
     "interface": "Idiomas del juego",
-    "russian": "Ruso",
-    "eight": "Ocho idiomas"
+    "language_count": "{count} idiomas"
   },
   "games": {
     "spider": {

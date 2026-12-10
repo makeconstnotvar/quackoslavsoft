@@ -16,8 +16,7 @@
     "catalog_description": "The Quack Games catalog covers Spider, Klondike, Durak, and more. Learn the rules of each card game, with example moves and playing tips.",
     "solitaires": "More solitaire games",
     "interface": "App languages",
-    "russian": "Russian",
-    "eight": "Eight languages"
+    "language_count": "{count} languages"
   },
   "games": {
     "spider": {

@@ -159,12 +159,13 @@ def catalog_page(locale, ui, games):
     return page(locale, '', ui, f'{title} · Quackoslav Software', description, '/assets/quackoslav-social.png', data, body, privacy=True)
 
 
-def detail_page(locale, slug, ui, games, english):
+def detail_page(locale, slug, ui, games, english, interface_languages):
     game = games[slug]
     name = game['name']
     url = ORIGIN + game_path(locale, slug)
     kind = ui['card_game'] if slug == 'durak' else ui['solitaire']
-    languages = list(LANGUAGES) if slug in FEATURED else ['ru']
+    languages = interface_languages[slug]
+    language_count = ui['language_count'].format(count=len(languages))
     description = game['intro']
     app = {
         '@type': 'VideoGame', '@id': f'{ORIGIN}{game_path("en", slug)}#game', 'name': name,
@@ -193,7 +194,7 @@ def detail_page(locale, slug, ui, games, english):
         <div>
           <h1>{escape(name)}</h1>
           <p class="hero-lead">{escape(description)}</p>
-          <dl class="game-facts"><dt>{escape(ui['interface'])}</dt><dd>{escape(ui['eight'] if slug in FEATURED else ui['russian'])}</dd></dl>
+          <dl class="game-facts"><dt>{escape(ui['interface'])}</dt><dd>{escape(language_count)}</dd></dl>
         </div>
         <img class="game-cover" src="{icon(slug)}" alt="" width="320" height="320">
       </header>
@@ -262,6 +263,9 @@ def main():
     parser.add_argument('--check', action='store_true', help='fail when checked-in output is stale')
     args = parser.parse_args()
     catalog = {locale: json.loads((ROOT / f'content/games/{locale}.json').read_text(encoding='utf-8')) for locale in LANGUAGES}
+    interface_languages = json.loads((ROOT / 'content/games/interface-languages.json').read_text(encoding='utf-8'))
+    if set(interface_languages) != set(GAMES):
+        parser.error('Set the interface languages for each published game page')
     outputs = {'sitemap.xml': sitemap(), 'llms.txt': llms(catalog)}
     for locale, content in catalog.items():
         ui, games = content['ui'], content['games']
@@ -269,7 +273,8 @@ def main():
             parser.error(f'{locale}: expected all games, missing {sorted(set(GAMES) - set(games))}, extra {sorted(set(games) - set(GAMES))}')
         outputs[f'{game_path(locale).strip("/")}/index.html'] = catalog_page(locale, ui, games)
         for slug in games:
-            outputs[f'{game_path(locale, slug).strip("/")}/index.html'] = detail_page(locale, slug, ui, games, catalog['en']['games'][slug])
+            outputs[f'{game_path(locale, slug).strip("/")}/index.html'] = detail_page(
+                locale, slug, ui, games, catalog['en']['games'][slug], interface_languages)
     stale = []
     for relative, expected in outputs.items():
         path = ROOT / relative

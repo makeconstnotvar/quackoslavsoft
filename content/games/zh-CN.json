@@ -17,8 +17,7 @@
     "catalog_description": "浏览 Quack Games 的单人和双人纸牌游戏。了解蜘蛛纸牌、经典接龙、空当接龙等 15 款单人游戏，以及人机对战游戏《杜拉克》的规则和实用技巧。",
     "solitaires": "单人纸牌游戏",
     "interface": "应用支持的语言",
-    "russian": "俄语",
-    "eight": "8 种语言"
+    "language_count": "{count} 种语言"
   },
   "games": {
     "spider": {

@@ -17,8 +17,7 @@
     "catalog_description": "Conheça os jogos de cartas da Quack Games. Veja as regras e aprenda a jogar Durak, Paciência Spider e outros 14 jogos de paciência.",
     "solitaires": "Jogos de paciência",
     "interface": "Idiomas do jogo",
-    "russian": "Russo",
-    "eight": "Oito idiomas"
+    "language_count": "{count} idiomas"
   },
   "games": {
     "spider": {

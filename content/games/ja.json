@@ -17,8 +17,7 @@
     "catalog_description": "Quack Gamesのカードゲーム一覧。スパイダーソリティア、クロンダイク、フリーセルなど15種類のソリティアと、コンピューターと対戦するドゥラークのルールや攻略のヒントを紹介します。",
     "solitaires": "ソリティア一覧",
     "interface": "アプリの対応言語",
-    "russian": "ロシア語",
-    "eight": "8言語"
+    "language_count": "{count}言語"
   },
   "games": {
     "spider": {
