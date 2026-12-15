@@ -12,7 +12,7 @@ Static site for `quackoslavsoft.ru` in Russian, English, Spanish, Brazilian Port
 
 ## Deployment
 
-Caddy serves `/var/www/quackoslavsoft.ru/current` over HTTPS on two servers. The public A record still points to Russia as of 2026-12-15. The Netherlands mirror is ready for a DNS cutover.
+Caddy serves `/var/www/quackoslavsoft.ru/current` over HTTPS on two servers. Both accept `quackoslavsoft.ru` and redirect `www` to the apex.
 
 | Site | IP | Caddy site blocks | Profile API |
 | --- | --- | --- | --- |
@@ -27,15 +27,28 @@ Each server swaps directories atomically, saves the previous site in `/var/www/q
 
 The Caddy files above contain only this site's blocks. Other sites share each server. Preserve their blocks, back up the active configuration, validate the complete Caddyfile and reload Caddy after changes. The static deployment script leaves Caddy configuration alone. Both servers use independent domain certificates. Each answers local HTTP-01 challenges and forwards unrecognized challenge tokens to the other server once. Keep port 80 reachable on both. The [direct catalog](https://82.25.60.78/games/) uses a separate IP certificate and serves static pages with `X-Robots-Tag: noindex`.
 
-Before changing delegation, copy and compare the entire existing zone, including mail and verification records. Keep `www` as a CNAME to the apex. The intended apex policy returns one healthy address per query, preferring Russia for RU and the Netherlands elsewhere. Check each IP with the domain as the TLS server name and HTTP Host, requesting `GET /games/` and expecting 200. Verify the provider's answers for both regions and both single-server failure cases before switching NS. Retain the old zone for rollback.
+On 2026-12-16 the NS settings at Timeweb were changed to `ns1.gcorelabs.net` and `ns2.gcdn.services`. Gcore hosts a dynamic A record with TTL 120 seconds. The picker order is Healthcheck → Country → Default → First N (1). The Russian address has country RU. The Dutch address has fallback enabled. Both records are active. Gcore checks each IP every five minutes with HTTPS on port 443, Host `quackoslavsoft.ru`, `GET /games/`, a 10-second timeout and expected status 200. Check **Health check logs** in the record menu. A resolver's location or client subnet can differ from a visitor's actual location. Cached responses can outlive a change in server health.
+
+Keep `www` as a CNAME to the apex. Timeweb handles mail. Preserve both MX records, the SPF TXT record and the TXT record at `dkim._domainkey`. Before any future delegation change, compare the complete zones, check the parent DS record, and verify both servers and the single-address cases on the proposed DNS service. For rollback during migration, first verify the previous Timeweb zone on `ns1.timeweb.ru`, `ns2.timeweb.ru`, `ns3.timeweb.org` and `ns4.timeweb.org`. Keep both zones serving valid responses during cache expiry.
+
+Check the delegation at the parent, then query each Gcore nameserver directly with sample Russian and Dutch network prefixes.
+
+```sh
+dig @a.dns.ripn.net quackoslavsoft.ru NS +norecurse +noall +authority
+for ns in ns1.gcorelabs.net ns2.gcdn.services; do
+  for prefix in 77.88.8.0/24 82.25.60.0/24; do
+    dig "@$ns" quackoslavsoft.ru A +norecurse "+subnet=$prefix" +noall +answer
+  done
+done
+```
 
 Monitor `/card-profile/health` separately. Both frontends use the same profile service and database in the Netherlands. Its outage affects profile sync on both paths. The catalog remains available on the Russian server.
 
 ```sh
 for ip in 82.25.60.78 185.149.146.59; do
-  for path in /games/ /games/durak/ /games/privacy/ /card-profile/health; do
+  for uri in /games/ /games/durak/ /games/privacy/ /card-profile/health; do
     curl -fsS --resolve "quackoslavsoft.ru:443:$ip" --max-time 12 \
-      -o /dev/null -w "$ip $path %{http_code}\n" "https://quackoslavsoft.ru$path"
+      -o /dev/null -w "$ip $uri %{http_code}\n" "https://quackoslavsoft.ru$uri"
   done
 done
 ```
