@@ -1,0 +1,56 @@
+# Let Caddy answer its own HTTP-01 challenges first. Forward to the peer at most once.
+http://quackoslavsoft.ru, http://www.quackoslavsoft.ru {
+	@challenge {
+		method GET
+		path_regexp token ^/[.]well-known/acme-challenge/[A-Za-z0-9_-]+$
+		not header X-Quack-ACME-Peer 1
+	}
+	handle @challenge {
+		reverse_proxy 185.149.146.59:80 {
+			header_up X-Quack-ACME-Peer 1
+			transport http {
+				dial_timeout 4s
+				response_header_timeout 8s
+			}
+		}
+	}
+	handle /.well-known/acme-challenge/* {
+		respond 404
+	}
+	handle {
+		redir https://{host}{uri} 308
+	}
+}
+
+quackoslavsoft.ru, www.quackoslavsoft.ru {
+	tls {
+		issuer acme {
+			dir https://acme-v02.api.letsencrypt.org/directory
+			disable_tlsalpn_challenge
+		}
+	}
+
+	handle_path /card-profile/* {
+		request_body {
+			max_size 16384
+		}
+		reverse_proxy 127.0.0.1:18765 {
+			header_up Host 82.25.60.78
+			header_up X-Forwarded-Proto https
+			header_up X-Forwarded-For {http.request.remote.host}
+			transport http {
+				dial_timeout 5s
+				response_header_timeout 20s
+			}
+		}
+	}
+	handle {
+		@www host www.quackoslavsoft.ru
+		redir @www https://quackoslavsoft.ru{uri} permanent
+		encode zstd gzip
+		root * /var/www/quackoslavsoft.ru/current
+		header X-Content-Type-Options nosniff
+		try_files {path} {path}/index.html =404
+		file_server
+	}
+}

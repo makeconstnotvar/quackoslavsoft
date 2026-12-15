@@ -1,0 +1,28 @@
+https://82.25.60.78 {
+	tls {
+		issuer acme {
+			dir https://acme-v02.api.letsencrypt.org/directory
+			profile shortlived
+		}
+	}
+	handle_path /card-profile/* {
+		reverse_proxy 127.0.0.1:18765 {
+			trusted_proxies 185.149.146.59/32
+		}
+	}
+	@mirror {
+		method GET HEAD
+		path / /index.html /en/* /es/* /pt-br/* /fr/* /de/* /zh-cn/* /ja/* /styles.css /assets/* /games/* /quack-shift/*
+	}
+	handle @mirror {
+		root * /var/www/quackoslavsoft.ru/current
+		header X-Robots-Tag noindex
+		header X-Content-Type-Options nosniff
+		encode zstd gzip
+		try_files {path} {path}/index.html =404
+		file_server
+	}
+	handle {
+		respond 404
+	}
+}
