@@ -1,0 +1,258 @@
+{
+  "ui": {
+    "skip": "Vai al contenuto",
+    "nav": "Tutti i giochi",
+    "language": "Lingua della pagina",
+    "rules": "Come si gioca",
+    "tip": "Consiglio di gioco",
+    "privacy": "Informativa sulla privacy",
+    "brand": "Pagina iniziale di Quackoslav Software",
+    "rules_suffix": "regole del gioco",
+    "solitaire": "Solitario",
+    "card_game": "Gioco di carte",
+    "related": "Altri giochi di carte",
+    "catalog_title": "Giochi di carte e solitari",
+    "catalog_intro": "Scopri quindici solitari e sfida il computer al classico Durak. Scegli un gioco per leggere le regole e vedere un esempio di mossa.",
+    "catalog_description": "Scopri Spider, Klondike, Durak e gli altri giochi di carte di Quack Games. Per ogni gioco trovi le regole, esempi di mosse e consigli di strategia.",
+    "solitaires": "Altri solitari",
+    "interface": "Lingue dell’app",
+    "language_count": "{count} lingue"
+  },
+  "games": {
+    "spider": {
+      "name": "Quack Spider",
+      "card": "Gioca con uno, due o quattro semi e completa otto sequenze dal re all’asso.",
+      "intro": "Gioca al classico solitario Spider con due mazzi, offline e senza pubblicità. Scegli uno, due o quattro semi e uno dei tre livelli di difficoltà. Ogni distribuzione ha una soluzione.",
+      "rules": [
+        "Sposta una carta libera o una sequenza decrescente dello stesso seme su una carta di valore immediatamente superiore o in una colonna vuota.",
+        "Quando completi una sequenza dal re all’asso con carte dello stesso seme, la sequenza viene rimossa dal tavolo. Per vincere, completane otto.",
+        "Tocca il mazzo per distribuire una carta su ciascuna delle dieci colonne."
+      ],
+      "example": "Nella prima immagine, la settima colonna contiene già tutti i quadri dal re al due. Sposta l’asso di quadri dalla prima colonna sul due. L’intera sequenza esce dal gioco e si scopre la carta sotto l’asso.",
+      "question": "A Spider posso distribuire le carte se c’è una colonna vuota?",
+      "answer": "Di norma devi prima riempire le colonne vuote. Puoi cambiare questa regola nelle impostazioni. Se sul tavolo restano meno di dieci carte, puoi comunque lasciare vuote le colonne. Nel mazzo devono sempre esserci abbastanza carte per una fila completa.",
+      "title": "Solitario Spider a 1, 2 o 4 semi – regole e consigli | Quack Games",
+      "feature_title": "Punteggio e record",
+      "features": [
+        "Guadagni punti quando scopri le carte, formi le sequenze e completi un seme dal re all’asso. Il moltiplicatore aumenta se ottieni punti per più mosse di fila. Puoi ottenere bonus anche per la velocità, per le mosse risparmiate e per l’ordine in cui completi i semi.",
+        "Ogni vittoria aumenta di 0,1 il moltiplicatore della partita successiva, fino a un massimo di 2×. In ogni serie puoi ricominciare con la stessa distribuzione per un totale di tre volte. Il primo tentativo costa il 10% dei punti accumulati, il secondo il 20% e il terzo il 35%.",
+        "Se vinci dopo aver ripetuto la stessa distribuzione una, due o tre volte, ricevi rispettivamente l’80%, il 60% o il 40% della ricompensa normale."
+      ],
+      "screens": [
+        "Quattro semi dopo 52 mosse",
+        "Semi e difficoltà",
+        "Due semi e combo ×2",
+        "Sei mazzi illustrati"
+      ],
+      "preview": "Anteprima del gioco"
+    },
+    "durak": {
+      "name": "Quack Durak",
+      "card": "Sfida il computer a Durak con un mazzo da 36 carte e cinque livelli di difficoltà.",
+      "intro": "Gioca a Durak offline contro il computer con un mazzo di 36 carte. Puoi scegliere fra cinque livelli di difficoltà. Al livello più alto l’avversario ricorda gli scarti e le carte che hai raccolto dal tavolo.",
+      "rules": [
+        "Ogni giocatore riceve sei carte. La carta scoperta sotto il mazzo indica il seme di briscola.",
+        "Per battere una carta, gioca una carta più alta dello stesso seme o una briscola. Per battere una briscola serve una briscola più alta.",
+        "Puoi aggiungere all’attacco altre carte dello stesso valore di una qualsiasi carta sul tavolo. Una volta esaurito il mazzo, cerca di finire le carte prima dell’avversario."
+      ],
+      "example": "Nella prima immagine l’avversario ha coperto il fante di cuori con un re. Ora puoi aggiungere uno dei due re che hai in mano. La briscola è quadri, quindi gioca il re di picche e tieni quello di quadri per difenderti.",
+      "question": "A chi tocca attaccare nel turno successivo a Durak?",
+      "answer": "Se il difensore ha battuto tutte le carte, nel turno successivo tocca a lui attaccare. Se invece ha raccolto le carte, attacca di nuovo lo stesso giocatore. Pesca prima chi ha attaccato, poi chi si è difeso, fino a tornare a sei carte a testa o a esaurire il mazzo.",
+      "title": "Durak contro il computer – regole e strategia | Quack Games",
+      "feature_title": "Comandi e aspetto delle carte",
+      "features": [
+        "Tocca una carta, falla scorrere verso l’alto o trascinala sul tavolo. Le regole illustrate ti mostrano quando puoi continuare l’attacco e come tenere da parte le briscole.",
+        "Abbina sei mazzi illustrati a nove dorsi. Puoi giocare offline e riprendere da dove avevi lasciato. La partita si salva automaticamente sul dispositivo."
+      ],
+      "screens": [
+        "Turno di attacco",
+        "Cinque livelli di difficoltà",
+        "Difesa contro tre carte",
+        "Scelta del mazzo"
+      ],
+      "preview": "Le immagini mostrano la versione 1.1.0. La versione disponibile sull’App Store può essere diversa."
+    },
+    "klondike": {
+      "name": "Quack Klondike",
+      "card": "Completa i quattro semi dall’asso al re, pescando una o tre carte alla volta.",
+      "intro": "A Klondike inizi con sette colonne di carte e un mazzo da cui pescare. Per vincere, sposta tutte le 52 carte sulle quattro basi, una per seme.",
+      "rules": [
+        "Su ogni base disponi le carte di un seme in ordine crescente a partire dall’asso.",
+        "Nelle colonne disponi le carte in ordine decrescente alternando rosso e nero. Puoi spostare in blocco una sequenza ordinata in questo modo.",
+        "In una colonna vuota puoi mettere un re o una sequenza che inizia con un re."
+      ],
+      "example": "Se due sette possono andare sullo stesso otto, guarda che cosa c’è sotto ciascuno. Spostando il sette che nasconde una carta coperta, potresti aprirti nuove possibilità.",
+      "question": "Come funziona la pesca di tre carte a Klondike?",
+      "answer": "Giri tre carte del mazzo sugli scarti, ma puoi giocare solo quella in cima. Giocala per accedere alla carta sotto, oppure continua a pescare e riprova al giro successivo."
+    },
+    "freecell": {
+      "name": "Quack FreeCell",
+      "card": "Riordina tutte le carte scoperte usando quattro celle libere, una carta per cella.",
+      "intro": "A FreeCell le 52 carte sono tutte scoperte, disposte in otto colonne. Spostale sulle quattro basi, una per seme, dall’asso al re, lasciandoti spazio per le manovre tra le colonne.",
+      "rules": [
+        "Nelle colonne disponi le carte in ordine decrescente alternando rosso e nero.",
+        "Ogni cella libera può contenere una sola carta. In una colonna vuota puoi mettere qualsiasi carta.",
+        "Se hai abbastanza celle libere e colonne vuote, puoi spostare un’intera sequenza in una volta sola."
+      ],
+      "example": "Prima di occupare l’ultima cella libera, controlla se ti servirà per spostare una sequenza che copre un asso.",
+      "question": "Quante carte posso spostare insieme a FreeCell?",
+      "answer": "Se tutte le colonne sono occupate, con una cella libera puoi spostare due carte, con due celle libere ne puoi spostare tre. Ogni colonna vuota, esclusa quella di destinazione, raddoppia il limite."
+    },
+    "yukon": {
+      "name": "Quack Yukon",
+      "card": "Sposta gruppi di carte scoperte per liberare le carte che nascondono.",
+      "intro": "A Yukon tutte le carte sono sul tavolo fin dall’inizio. Puoi sollevare una carta scoperta insieme a tutte quelle che la seguono nella colonna, anche se sono in disordine.",
+      "rules": [
+        "Completa le quattro basi dall’asso al re, una per seme.",
+        "Posa la prima carta del gruppo su una carta di colore opposto e di valore immediatamente superiore.",
+        "In una colonna vuota puoi mettere un re, da solo o insieme alle carte che lo seguono."
+      ],
+      "example": "Puoi posare un sette rosso su un otto nero portando con te anche una donna e un tre. Cerca mosse di questo tipo per raggiungere le carte bloccate.",
+      "question": "A Yukon c’è un mazzo da cui pescare?",
+      "answer": "All’inizio della partita l’intero mazzo viene distribuito nelle colonne. Per girare una carta coperta, trova una nuova posizione per il gruppo che la nasconde."
+    },
+    "tripeaks": {
+      "name": "Quack Tre picchi",
+      "card": "Libera i tre picchi giocando carte di un punto più alte o più basse di quella in cima agli scarti.",
+      "intro": "A Tre picchi (TriPeaks) si parte con 28 carte sul tavolo. Ogni carta che togli diventa il riferimento per la mossa successiva e può liberare altre carte più in alto.",
+      "rules": [
+        "Puoi usare solo le carte completamente libere.",
+        "Gioca una carta di un punto più alta o più bassa di quella in cima agli scarti, di qualsiasi seme.",
+        "Quando serve, pesca una carta dal mazzo. Puoi scorrere il mazzo una volta sola."
+      ],
+      "example": "In cima agli scarti c’è un sette. Se sul tavolo sono liberi un sei, un otto e un nove, parti dall’otto. Così potrai giocare anche il nove.",
+      "question": "A Tre picchi posso giocare un re su un asso?",
+      "answer": "Sì. Sull’asso puoi giocare un re o un due. Dopo il re puoi giocare anche una donna."
+    },
+    "pyramid": {
+      "name": "Quack Piramide",
+      "card": "Abbina le carte che sommate danno 13 e rimuovi i re da soli.",
+      "intro": "A Piramide si parte con 28 carte sul tavolo e 24 nel mazzo. Per vincere devi rimuoverle tutte e 52, comprese quelle fuori dalla piramide.",
+      "rules": [
+        "Puoi usare una carta solo quando è del tutto libera.",
+        "Rimuovi le coppie la cui somma è 13. L’asso vale 1, il fante 11, la donna 12 e il re 13.",
+        "Gira una carta del mazzo alla volta. Puoi abbinare la carta in cima agli scarti a una carta libera della piramide."
+      ],
+      "example": "Se in cima agli scarti c’è un asso e nella piramide sono liberi una donna e un asso, abbina la donna all’asso degli scarti. Così scopri la carta sottostante.",
+      "question": "A quale carta si abbina il re a Piramide?",
+      "answer": "Il re vale già 13. Appena è libero, puoi rimuoverlo da solo."
+    },
+    "montana": {
+      "name": "Quack Montana",
+      "card": "Usa i quattro spazi vuoti per disporre ogni seme in una fila dal due al re.",
+      "intro": "A Montana si tolgono i quattro assi all’inizio della partita. Restano quattro spazi vuoti. Ogni volta che sposti una carta, riempi uno spazio e ne liberi un altro.",
+      "rules": [
+        "Se la prima casella di una fila è vuota, puoi metterci un due di qualsiasi seme.",
+        "Negli altri spazi vuoti va la carta dello stesso seme e di valore immediatamente superiore a quella che precede lo spazio.",
+        "Per vincere, completa una fila per ciascun seme, in ordine dal due al re."
+      ],
+      "example": "Se c’è uno spazio vuoto dopo il sette di cuori, puoi metterci l’otto di cuori. Prima di spostarlo, controlla quale carta precederà lo spazio che stai per liberare.",
+      "question": "Quali carte restano al loro posto quando si ridistribuisce a Montana?",
+      "answer": "Le sequenze corrette all’inizio di ogni fila restano al loro posto, con uno spazio vuoto subito dopo. Le altre carte vengono mescolate e ridistribuite. Puoi ridistribuire due volte."
+    },
+    "forty-thieves": {
+      "name": "Quack Quaranta ladroni",
+      "card": "Usa due mazzi e sposta una carta alla volta. Puoi scorrere il mazzo di pesca una sola volta.",
+      "intro": "A Quaranta ladroni si usano 104 carte e otto basi. Per ciascun seme ci sono due basi da completare dall’asso al re.",
+      "rules": [
+        "Nelle colonne disponi le carte in ordine decrescente rispettando il seme.",
+        "Sposta una sola carta libera alla volta. Puoi iniziare una colonna vuota con qualsiasi carta.",
+        "Gira una carta del mazzo alla volta. Quando giochi la carta in cima agli scarti, liberi quella sotto."
+      ],
+      "example": "Se hai due fanti identici da mandare su una base, scegli quello che libera una carta utile o svuota una colonna.",
+      "question": "A Quaranta ladroni posso scorrere il mazzo due volte?",
+      "answer": "Puoi scorrere il mazzo una volta sola. Dopo l’ultima pesca puoi ancora giocare le carte delle colonne e quella in cima agli scarti."
+    },
+    "canfield": {
+      "name": "Quack Canfield",
+      "card": "Fai partire i quattro semi dallo stesso valore e libera le carte della riserva.",
+      "intro": "A Canfield la carta sulla prima base determina il valore di partenza per tutti e quattro i semi. Procedi in ordine crescente, passando dal re all’asso.",
+      "rules": [
+        "Nelle colonne disponi le carte in ordine decrescente alternando i colori. Puoi spostare una carta libera o un’intera colonna.",
+        "Finché ci sono carte nella riserva, la prima va subito a riempire ogni colonna che si svuota.",
+        "Pesca tre carte alla volta dal mazzo e gioca la carta in cima agli scarti."
+      ],
+      "example": "Se puoi posare su un dieci nero sia il nove della riserva sia quello degli scarti, gioca il nove della riserva per scoprire la carta sotto.",
+      "question": "Se una base comincia con una donna, con quale carta finisce?",
+      "answer": "Dopo la donna vengono il re e poi l’asso. Prosegui con le carte dello stesso seme fino al fante."
+    },
+    "monte-carlo": {
+      "name": "Quack Monte Carlo",
+      "card": "Elimina le coppie di carte adiacenti dello stesso valore da una griglia di 5 × 5 caselle.",
+      "intro": "A Monte Carlo devi eliminare l’intero mazzo a coppie. Le carte dello stesso valore devono essere vicine, quindi gli spazi che si creano possono cambiare le mosse a tua disposizione.",
+      "rules": [
+        "Rimuovi due carte dello stesso valore se le loro caselle hanno un lato o un angolo in comune.",
+        "Tocca «Chiudi gli spazi» per far scorrere le carte verso l’inizio della griglia e riempire le ultime caselle vuote con le carte del mazzo.",
+        "Per vincere, elimina tutte le 52 carte."
+      ],
+      "example": "Se hai quattro nove in fila, comincia dalla coppia a una delle due estremità. Gli altri due nove resteranno vicini.",
+      "question": "A Monte Carlo valgono anche le coppie in diagonale?",
+      "answer": "Sì. Puoi rimuovere due carte dello stesso valore anche se le loro caselle si toccano solo in un angolo."
+    },
+    "poker-square": {
+      "name": "Quack Solitario di poker",
+      "card": "Disponi le carte su una griglia di 5 × 5 caselle per formare le migliori mani di poker in orizzontale e in verticale.",
+      "intro": "Nel Solitario di poker ogni carta contribuisce a due mani. Riempi tutte le 25 caselle e totalizza almeno 100 punti sommando i punteggi delle cinque righe e delle cinque colonne.",
+      "rules": [
+        "Metti la carta che hai in mano in una casella vuota a scelta.",
+        "Per ogni riga e colonna conta solo la combinazione di maggior valore.",
+        "Prima di posare la carta, controlla sia la riga sia la colonna. Potresti completare un colore nell’una e formare una coppia nell’altra."
+      ],
+      "example": "Se peschi il nove di cuori, cerca una riga con più carte di cuori e una colonna in cui c’è già un nove. La casella all’incrocio potrebbe migliorare entrambe le mani.",
+      "question": "Quanto valgono le mani migliori nel Solitario di poker?",
+      "answer": "Il colore vale 20 punti, il full 25, il poker 50, la scala colore 75 e la scala reale 100."
+    },
+    "accordion": {
+      "name": "Quack Fisarmonica",
+      "card": "Riunisci 52 carte in un solo mazzetto abbinandole per valore o per seme.",
+      "intro": "A Fisarmonica tutte le carte sono scoperte e formano un’unica fila, anche quando sullo schermo vanno a capo. Ogni mossa cambia le distanze tra le carte e gli abbinamenti possibili.",
+      "rules": [
+        "Sposta un intero mazzetto su quello subito a sinistra o sul terzo mazzetto a sinistra.",
+        "Le due carte in cima ai mazzetti devono avere lo stesso valore o lo stesso seme.",
+        "Dopo ogni mossa i mazzetti a destra scorrono per chiudere lo spazio rimasto vuoto."
+      ],
+      "example": "Se fra due quattro ci sono esattamente due mazzetti, puoi spostare il quattro di destra su quello di sinistra.",
+      "question": "A Fisarmonica posso passare da una riga all’altra?",
+      "answer": "Sì. L’ultimo mazzetto di una riga e il primo della successiva sono vicini perché fanno parte di un’unica fila."
+    },
+    "la-belle-lucie": {
+      "name": "Quack La Belle Lucie",
+      "card": "Completa i quattro semi dall’asso al re spostando le carte in cima ai ventagli.",
+      "intro": "Nel solitario La Belle Lucie tutte le carte sono disposte a ventaglio e a faccia in su. Puoi giocare solo la carta in cima a ciascun ventaglio. La difficoltà sta nel liberare le carte che ti servono.",
+      "rules": [
+        "Metti gli assi sulle basi e completa ciascun seme fino al re.",
+        "Tra i ventagli puoi spostare una carta alla volta, posandola su quella dello stesso seme e di valore immediatamente superiore.",
+        "Un ventaglio vuoto resta tale fino alla prossima distribuzione."
+      ],
+      "example": "Prima di mettere il cinque di cuori sul sei di cuori, controlla se sotto il sei c’è il quattro di cuori. Per portare il cinque sulla base ti servirà prima quel quattro.",
+      "question": "Che cosa succede quando ridistribuisco le carte nel solitario La Belle Lucie?",
+      "answer": "Le carte sulle basi restano al loro posto. Quelle rimaste nei ventagli vengono mescolate e ridistribuite in gruppi di tre al massimo. Puoi ridistribuire due volte."
+    },
+    "calculation": {
+      "name": "Quack Calcolo",
+      "card": "Forma quattro sequenze procedendo di uno, due, tre e quattro punti alla volta.",
+      "intro": "A Calcolo il valore della carta da giocare si ottiene con una somma. Su ogni base aggiungi sempre lo stesso numero e puoi giocare carte di qualsiasi seme.",
+      "rules": [
+        "Le quattro basi iniziano con un asso, un due, un tre e un quattro. Sulla prima aumenta il valore di uno, sulla seconda di due, sulla terza di tre e sulla quarta di quattro.",
+        "Se il risultato supera 13, sottrai 13. Completa ogni base con 13 carte.",
+        "Puoi mettere la carta pescata in una delle quattro colonne di riserva. Da ciascuna colonna puoi spostare su una base solo la carta in cima."
+      ],
+      "example": "Se sulla prima base c’è un quattro e in cima a una colonna di riserva c’è un sette, metti un sei su quel sette. Quando arriva il cinque, puoi giocare sulla base il cinque, il sei e il sette in ordine.",
+      "question": "Che cosa viene dopo la donna sulla base che procede di due in due?",
+      "answer": "L’asso. La donna vale 12 e aggiungendo 2 ottieni 14. Sottrai 13 e resta 1."
+    },
+    "osmosis": {
+      "name": "Quack Osmosi",
+      "card": "Completa i quattro semi sbloccando i valori delle carte da una base all’altra.",
+      "intro": "A Osmosi puoi disporre sulla prima base le carte del suo seme in qualsiasi ordine. Per aggiungere una carta alle basi successive devi aspettare che sulla base precedente ci sia già una carta dello stesso valore.",
+      "rules": [
+        "Inizia ogni base con una carta dello stesso valore di quella che ha aperto la prima.",
+        "Aggiungi una carta del seme giusto se la base precedente contiene già quel valore.",
+        "Usa le carte scoperte delle quattro colonne o quella in cima agli scarti."
+      ],
+      "example": "Se la prima base comincia con un sette, cerca gli altri tre sette. Ognuno apre una base per il suo seme.",
+      "question": "A Osmosi una carta può sbloccare una mossa anche se è coperta da altre carte?",
+      "answer": "Sì. Se la seconda base è quella di fiori, puoi aggiungerci il cinque di fiori appena sulla prima base c’è un cinque, anche se altre carte lo coprono."
+    }
+  }
+}

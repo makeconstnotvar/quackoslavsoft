@@ -24,31 +24,56 @@
       "name": "Quack Spider",
       "keyword": "solitaire Spider",
       "card": "Formez des suites du roi à l’as dans un solitaire à une, deux ou quatre couleurs.",
-      "intro": "Quack Spider propose le solitaire classique à deux jeux de cartes, avec des parties à une, deux ou quatre couleurs. La partie est sauvegardée automatiquement pour que vous puissiez la reprendre plus tard.",
+      "intro": "Jouez au Spider classique avec deux jeux de cartes, hors ligne et sans publicité. Choisissez une, deux ou quatre couleurs et l’un des trois niveaux de difficulté. Chaque donne a une solution.",
       "rules": [
         "Déplacez une carte libre ou une suite décroissante de même couleur. Posez-la sur une carte de valeur immédiatement supérieure, quelle que soit sa couleur, ou dans une colonne vide.",
         "Une suite complète du roi à l’as, composée de cartes de même couleur, est retirée du tableau. Pour gagner, formez huit suites.",
         "Quand vous avez besoin de nouvelles cartes, utilisez la pioche pour distribuer une carte dans chacune des dix colonnes."
       ],
-      "example": "Vous hésitez entre deux huit pour déplacer un sept ? Choisissez le huit de la même couleur. Vous pourrez déplacer les deux cartes ensemble plus tard.",
+      "example": "Sur la première image, la septième colonne contient tous les carreaux du roi au deux. Déplacez l’as de carreau de la première colonne sur ce deux. La suite entière disparaît et la carte sous l’as se retourne.",
       "question": "Peut-on distribuer des cartes quand une colonne est vide au solitaire Spider ?",
       "answer": "Par défaut, il faut remplir les colonnes vides avant de distribuer. L’option « Distribution avec colonnes vides » permet de s’en passer. S’il reste moins de dix cartes sur la table, vous pouvez laisser les colonnes vides, à condition que le talon contienne encore de quoi distribuer une rangée complète.",
-      "screen": "Plateau de Quack Spider avec dix colonnes de cartes"
+      "title": "Solitaire Spider à 1, 2 ou 4 couleurs – règles et astuces | Quack Games",
+      "feature_title": "Points et records",
+      "features": [
+        "Vous marquez des points en retournant des cartes, en formant des suites et en complétant une couleur du roi à l’as. Enchaînez les coups qui rapportent des points pour augmenter votre multiplicateur. Vous pouvez aussi obtenir des bonus pour votre rapidité, le nombre de coups économisés et l’ordre dans lequel vous terminez les suites de chaque couleur.",
+        "Chaque victoire ajoute 0,1 au multiplicateur de la partie suivante, jusqu’à ×2. Vous pouvez recommencer une donne trois fois au total par série. La première reprise coûte 10 % des points accumulés, la deuxième 20 % et la troisième 35 %.",
+        "Si vous gagnez la même donne après une, deux ou trois reprises, vous obtenez respectivement 80 %, 60 % ou 40 % des points prévus."
+      ],
+      "screens": [
+        "Quatre couleurs après 52 coups",
+        "Couleurs et difficulté",
+        "Deux couleurs et combo ×2",
+        "Six jeux illustrés"
+      ],
+      "preview": "Aperçu du jeu"
     },
     "durak": {
       "name": "Quack Dourak",
       "keyword": "Dourak (Durak), jeu de cartes russe",
       "card": "Défendez-vous avec vos atouts et débarrassez-vous de vos cartes avant l’ordinateur.",
-      "intro": "Quack Dourak reprend le jeu de cartes russe Dourak, aussi appelé Durak, avec cinq niveaux de difficulté contre l’ordinateur. Jouez hors connexion et tentez de vous débarrasser de vos cartes une fois la pioche épuisée.",
+      "intro": "Jouez au Dourak hors ligne avec un jeu de 36 cartes. L’ordinateur propose cinq niveaux de difficulté. Au plus haut niveau, il mémorise les cartes écartées et celles que vous ramassez sur la table.",
       "rules": [
         "La partie se joue avec 36 cartes, du six à l’as. Chaque joueur en reçoit six. La carte visible sous la pioche indique la couleur de l’atout.",
         "Pour vous défendre, couvrez chaque carte d’attaque avec une carte plus forte de même couleur. Un atout bat toute carte d’une autre couleur. Pour battre un atout, jouez un atout plus fort.",
         "L’attaquant peut ajouter une carte de même valeur que toute carte déjà posée sur la table. Si le défenseur décide de ramasser, il prend toutes les cartes posées."
       ],
-      "example": "On vous attaque avec un huit de trèfle et vous avez le neuf et la dame de trèfle ? Jouez le neuf et gardez la dame pour une carte plus forte.",
+      "example": "Sur la première image, votre adversaire a couvert le valet de cœur avec un roi. Vous pouvez donc ajouter l’un de vos deux rois. Comme l’atout est carreau, jouez le roi de pique et gardez le roi de carreau pour vous défendre.",
       "question": "Qui attaque au tour suivant dans une partie de Dourak ?",
       "answer": "Si le défenseur a battu toutes les cartes quand l’attaquant met fin au tour, il attaque au tour suivant. S’il les ramasse, son adversaire attaque de nouveau. Avant le tour suivant, celui qui vient d’attaquer pioche en premier, puis l’autre joueur. Chacun complète sa main jusqu’à six cartes, tant qu’il en reste dans la pioche.",
-      "screen": "Table de Quack Dourak pendant une partie contre l’ordinateur"
+      "title": "Dourak contre l’ordinateur – règles et stratégie | Quack Games",
+      "feature_title": "Commandes et choix des cartes",
+      "features": [
+        "Touchez une carte, balayez-la vers le haut ou faites-la glisser sur la table. Les règles illustrées vous montrent quand prolonger une attaque et comment garder vos atouts en réserve.",
+        "Choisissez parmi six jeux de cartes illustrés et neuf motifs de dos. Vous pouvez jouer hors ligne. Votre partie s’enregistre automatiquement sur votre appareil pour que vous puissiez reprendre là où vous en étiez."
+      ],
+      "screens": [
+        "Tour d’attaque",
+        "Cinq niveaux de difficulté",
+        "Défense contre trois cartes",
+        "Choix du jeu de cartes"
+      ],
+      "preview": "Les captures montrent la version 1.1.0. La version disponible sur l’App Store peut être différente."
     },
     "klondike": {
       "name": "Quack Solitaire classique",

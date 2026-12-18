@@ -24,31 +24,56 @@
       "name": "Quack Spider-Solitär",
       "keyword": "Spider-Solitär",
       "card": "Lege acht Kartenfolgen vom König bis zum Ass, jede in einer einzigen Farbe.",
-      "intro": "Spider-Solitär ist eine Patience mit 104 Karten. Bei Quack spielst du mit einer, zwei oder vier Farben und kannst den letzten Zug bei Bedarf rückgängig machen.",
+      "intro": "Spiele klassisches Spider-Solitär mit zwei Kartenspielen, offline und werbefrei. Wähle eine, zwei oder vier Farben und eine von drei Schwierigkeitsstufen. Jede Partie ist lösbar.",
       "rules": [
         "Lege die unterste offene Karte einer Spalte auf eine Karte, die genau einen Rang höher ist. Die beiden Karten dürfen unterschiedliche Farben haben.",
         "Eine absteigende Folge aus offenen Karten derselben Farbe kannst du als Ganzes verschieben. In eine leere Spalte kannst du jede spielbare Karte oder Folge legen.",
         "Sobald eine Folge vom König bis zum Ass in einer Farbe liegt, räumt das Spiel sie automatisch ab. Nach acht vollständigen Folgen hast du gewonnen."
       ],
-      "example": "Die Herz-Neun und die Herz-Acht kannst du zusammen auf eine Pik-Zehn legen. Wenn darunter eine verdeckte Karte frei wird, deckt das Spiel sie auf.",
+      "example": "Im ersten Bild liegen in der siebten Spalte bereits alle Karokarten vom König bis zur Zwei. Lege das Karo-Ass aus der ersten Spalte auf die Zwei. Die ganze Folge verschwindet und die Karte unter dem Ass wird aufgedeckt.",
       "question": "Wie werden bei Spider-Solitär neue Karten ausgeteilt?",
       "answer": "Wenn du Karten vom Vorrat ziehst, kommt auf jede der zehn Spalten eine neue Karte. Leere Spalten musst du normalerweise zuerst füllen. Liegen weniger als zehn Karten auf dem Tisch, dürfen die Spalten leer bleiben. Der Vorrat muss noch für eine ganze Reihe reichen. In den Einstellungen kannst du das Austeilen bei leeren Spalten auch generell erlauben.",
-      "screen": "Spielansicht von Quack Spider-Solitär mit zehn Kartenspalten und dem Vorrat"
+      "title": "Spider-Solitär mit 1, 2 oder 4 Farben – Regeln und Tipps | Quack Games",
+      "feature_title": "Punkte und Rekorde",
+      "features": [
+        "Du sammelst Punkte, wenn du Karten aufdeckst, Folgen bildest und eine Farbe vom König bis zum Ass vervollständigst. Wenn du mit mehreren Zügen hintereinander punktest, steigt dein Multiplikator. Für schnelle Partien, wenige Züge und die Reihenfolge, in der du die Farben abschließt, gibt es Extrapunkte.",
+        "Jeder Sieg erhöht den Multiplikator für die nächste Partie um 0,1 auf maximal 2. Pro Serie hast du insgesamt drei Neustarts mit derselben Kartenverteilung. Der erste kostet 10 % deiner gesammelten Punkte, der zweite 20 % und der dritte 35 %.",
+        "Gewinnst du dieselbe Partie nach einem, zwei oder drei Neustarts, erhältst du dafür noch 80 %, 60 % beziehungsweise 40 % der üblichen Punkte."
+      ],
+      "screens": [
+        "Vier Farben nach 52 Zügen",
+        "Farben und Schwierigkeit",
+        "Zwei Farben, Kombo ×2",
+        "Sechs Kartendesigns"
+      ],
+      "preview": "Spielvorschau"
     },
     "durak": {
       "name": "Quack Durak",
       "keyword": "Durak",
       "card": "Wehre den Angriff ab, lege passende Karten nach und werde deine Handkarten los.",
-      "intro": "Quack Durak ist ein Kartenspiel für zwei mit 36 Karten. Du spielst offline gegen den Computer, wählst aus fünf Schwierigkeitsstufen und kannst eine gespeicherte Partie später fortsetzen.",
+      "intro": "Spiele Durak mit 36 Karten offline gegen den Computer. Du hast die Wahl zwischen fünf Schwierigkeitsstufen. Auf der höchsten Stufe merkt sich dein Gegner abgelegte Karten und die Karten, die du aufnimmst.",
       "rules": [
         "Beide beginnen mit sechs Karten. Die offene Karte unter dem Nachziehstapel zeigt die Trumpffarbe. Wer den niedrigsten ausgeteilten Trumpf hat, greift zuerst an.",
         "Wehre eine Angriffskarte mit einer höheren Karte derselben Farbe ab. Gegen eine Karte einer anderen Farbe kannst du auch Trumpf spielen. Einen Trumpf schlägt nur ein höherer Trumpf.",
         "Wer angreift, darf Karten nachlegen, deren Rang bereits auf dem Tisch liegt. Ist der Nachziehstapel leer, gewinnt, wer am Ende eines Angriffs keine Karten mehr hat. Sind beide Hände leer, endet die Partie unentschieden."
       ],
-      "example": "Ist Herz Trumpf, kannst du ein Pik-Ass mit der Herz-Sechs schlagen. Hast du gegen eine Kreuz-Acht die Kreuz-Neun auf der Hand, behältst du den Trumpf besser für später.",
+      "example": "Im ersten Bild hat dein Gegner den Herzbuben mit einem König geschlagen. Jetzt kannst du einen deiner beiden Könige nachlegen. Karo ist Trumpf. Spiele also den Pikkönig und behalte den Karokönig für die Verteidigung.",
       "question": "Wer greift bei Durak nach dem Aufnehmen der Karten an?",
       "answer": "Wenn du die Karten vom Tisch aufnimmst, greift dein Gegenüber erneut an. Wenn du den Angriff vollständig abwehrst, kommen die Karten auf den Ablagestapel und du übernimmst den Angriff.",
-      "screen": "Spielansicht von Quack Durak mit Handkarten und ausgespielten Karten in der Mitte"
+      "title": "Durak gegen den Computer – Regeln und Taktik | Quack Games",
+      "feature_title": "Bedienung und Kartendesign",
+      "features": [
+        "Tippe auf eine Karte, wische sie nach oben oder ziehe sie auf den Tisch. Die bebilderten Regeln zeigen dir, wann du nachlegen kannst und wie du deine Trümpfe für später aufhebst.",
+        "Kombiniere sechs illustrierte Kartensets mit neun Rückseiten. Du kannst offline spielen. Deine Partie wird automatisch auf deinem Gerät gespeichert. Nach einer Pause spielst du genau dort weiter, wo du aufgehört hast."
+      ],
+      "screens": [
+        "Angriff gegen den Meister",
+        "Fünf Schwierigkeitsstufen",
+        "Drei Karten abwehren",
+        "Kartendesign auswählen"
+      ],
+      "preview": "Die Bilder zeigen Version 1.1.0. Die Version im App Store kann davon abweichen."
     },
     "klondike": {
       "name": "Quack Klondike",

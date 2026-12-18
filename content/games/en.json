@@ -22,30 +22,55 @@
     "spider": {
       "name": "Quack Spider Solitaire",
       "card": "Build eight runs from king to ace with one, two, or four suits.",
-      "intro": "Quack Spider Solitaire uses two decks. Start with one suit to learn how the columns work, then try two or four suits for a more demanding game.",
+      "intro": "Play Spider Solitaire offline with two decks and no ads. Choose one, two or four suits and set the difficulty separately. Every deal is checked for a solution at your chosen level.",
       "rules": [
         "Move an exposed card or a descending run of one suit onto a card one rank higher or into an empty column.",
         "A complete run from king to ace comes off the board when all its cards are the same suit. Complete eight runs to win.",
         "Deal from the stock to add one card to each of the ten columns."
       ],
-      "example": "If a seven fits on two eights, choose the eight of the same suit. You will be able to move those two cards together later.",
+      "example": "In the first screenshot, column seven has every diamond from the king down to the two. Move the ace of diamonds from column one onto that two. The whole run clears and the card beneath the ace turns over.",
       "question": "Can you deal when a column is empty in Spider Solitaire?",
       "answer": "By default, fill empty columns before dealing. You can change that in the settings. If fewer than ten cards remain on the board, you can leave empty columns as they are. The stock still needs enough cards for a full row.",
-      "screen": "Spider Solitaire table with cards in ten columns"
+      "title": "Spider Solitaire with 1, 2 or 4 suits – rules and tips | Quack Games",
+      "feature_title": "Scoring and personal bests",
+      "features": [
+        "Earn points for uncovering cards, linking cards of the same suit and completing runs from king to ace. Score on consecutive moves to raise your combo multiplier. Earn extra points for finishing quickly, making fewer moves and completing suits in certain orders.",
+        "Each win adds 0.1 to the multiplier for your next game, up to 2×. You can replay a deal three times per streak in total. The first replay costs 10% of your saved points, the second 20% and the third 35%.",
+        "Winning the same deal after one, two or three replays earns 80%, 60% or 40% of its usual reward, respectively."
+      ],
+      "screens": [
+        "Four suits after 52 moves",
+        "Suit and difficulty settings",
+        "Two suits with a 2× combo",
+        "Six illustrated decks"
+      ],
+      "preview": "Game preview"
     },
     "durak": {
       "name": "Quack Durak",
       "card": "Play two-player Durak with a 36-card deck and five computer difficulty levels.",
-      "intro": "Quack Durak is the throw-in version of the Russian card game Durak. You play against the computer, and the app saves your current game so you can come back to it later.",
+      "intro": "Play throw-in Durak offline against a computer opponent with a 36-card deck. Choose from five levels. The Master remembers discards and the cards you pick up from the table.",
       "rules": [
         "Deal six cards to each player. The face-up card beneath the stock sets the trump suit.",
         "Beat an attacking card with a higher card of the same suit or with a trump. Only a higher trump can beat a trump.",
         "Throw in cards whose rank matches any card already on the table. Once the stock is gone, try to be the first player with an empty hand."
       ],
-      "example": "If an eight of clubs comes your way and you hold the nine and queen of clubs, use the nine. Save the queen for a higher attack.",
+      "example": "In the first screenshot your opponent covered the jack of hearts with a king. You can now throw in either king in your hand. Diamonds are trumps, so throw in the king of spades and keep the king of diamonds for defense.",
       "question": "Who attacks next in Durak?",
       "answer": "If the defender has beaten every card when the attacker ends the round, the defender attacks next. If the defender picks up the cards, the same attacker goes again. The previous attacker draws first, then the defender, until each has six cards or the stock runs out.",
-      "screen": "Durak table during a game against the computer"
+      "title": "Durak card game against the computer – rules and strategy | Quack Games",
+      "feature_title": "Controls and card designs",
+      "features": [
+        "Tap a card, flick it up or drag it onto the table. Even after a big pickup, your whole hand stays in view. Choose from six illustrated decks and nine card backs. Each suit has its own cast of kings, queens and jacks.",
+        "Play offline at your own pace. Your game is saved on your device. Tap Resume to pick up where you left off."
+      ],
+      "screens": [
+        "Attacking the Master",
+        "Five opponent levels",
+        "Defending against three cards",
+        "Choosing a deck"
+      ],
+      "preview": "Screenshots show version 1.1.0. The App Store version may differ."
     },
     "klondike": {
       "name": "Quack Klondike Solitaire",

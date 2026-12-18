@@ -12,7 +12,7 @@ https://82.25.60.78 {
 	}
 	@mirror {
 		method GET HEAD
-		path / /index.html /en/* /es/* /pt-br/* /fr/* /de/* /zh-cn/* /ja/* /styles.css /assets/* /games/* /quack-shift/*
+		path / /index.html /en/* /es/* /pt-br/* /fr/* /de/* /it/* /tr/* /id/* /zh-cn/* /ja/* /styles.css /assets/* /games/* /quack-shift/*
 	}
 	handle @mirror {
 		root * /var/www/quackoslavsoft.ru/current

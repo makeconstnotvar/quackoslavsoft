@@ -50,7 +50,18 @@ quackoslavsoft.ru, www.quackoslavsoft.ru {
 		encode zstd gzip
 		root * /var/www/quackoslavsoft.ru/current
 		header X-Content-Type-Options nosniff
-		try_files {path} {path}/index.html =404
+		@document not path *.png *.webp *.css
+		header @document Cache-Control "no-cache"
+		@image path *.png *.webp
+		header @image Cache-Control "public, max-age=86400"
+		@explicitIndex {
+			path */index.html
+			file
+		}
+		route @explicitIndex {
+			uri strip_suffix index.html
+			redir https://quackoslavsoft.ru{uri} 308
+		}
 		file_server
 	}
 }

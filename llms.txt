@@ -10,13 +10,66 @@
 - [Jogos de cartas e paciências (Português (Brasil))](https://quackoslavsoft.ru/games/pt-br/)
 - [Jeux de cartes et solitaires (Français)](https://quackoslavsoft.ru/games/fr/)
 - [Quack Games – Kartenspiele (Deutsch)](https://quackoslavsoft.ru/games/de/)
+- [Giochi di carte e solitari (Italiano)](https://quackoslavsoft.ru/games/it/)
+- [İskambil ve solitaire oyunları (Türkçe)](https://quackoslavsoft.ru/games/tr/)
+- [Permainan kartu dan solitaire (Bahasa Indonesia)](https://quackoslavsoft.ru/games/id/)
 - [纸牌游戏 (简体中文)](https://quackoslavsoft.ru/games/zh-cn/)
 - [カードゲームとソリティア (日本語)](https://quackoslavsoft.ru/games/ja/)
 
-## Quack Games reference
+## Quack Spider Solitaire
 
-- [Quack Spider Solitaire](https://quackoslavsoft.ru/games/en/spider/) — Build eight runs from king to ace with one, two, or four suits.
-- [Quack Durak](https://quackoslavsoft.ru/games/en/durak/) — Play two-player Durak with a 36-card deck and five computer difficulty levels.
+Play Spider Solitaire offline with two decks and no ads. Choose one, two or four suits and set the difficulty separately. Every deal is checked for a solution at your chosen level.
+
+Game preview
+
+[First screenshot](https://quackoslavsoft.ru/games/media/en/spider-table.webp?v=af4990555615)
+
+In the first screenshot, column seven has every diamond from the king down to the two. Move the ace of diamonds from column one onto that two. The whole run clears and the card beneath the ace turns over.
+
+Earn points for uncovering cards, linking cards of the same suit and completing runs from king to ace. Score on consecutive moves to raise your combo multiplier. Earn extra points for finishing quickly, making fewer moves and completing suits in certain orders.
+Each win adds 0.1 to the multiplier for your next game, up to 2×. You can replay a deal three times per streak in total. The first replay costs 10% of your saved points, the second 20% and the third 35%.
+Winning the same deal after one, two or three replays earns 80%, 60% or 40% of its usual reward, respectively.
+
+- [Quack Паук (Русский)](https://quackoslavsoft.ru/games/spider/)
+- [Quack Spider Solitaire (English)](https://quackoslavsoft.ru/games/en/spider/)
+- [Quack Spider (Español)](https://quackoslavsoft.ru/games/es/spider/)
+- [Quack Paciência Spider (Português (Brasil))](https://quackoslavsoft.ru/games/pt-br/spider/)
+- [Quack Spider (Français)](https://quackoslavsoft.ru/games/fr/spider/)
+- [Quack Spider-Solitär (Deutsch)](https://quackoslavsoft.ru/games/de/spider/)
+- [Quack Spider (Italiano)](https://quackoslavsoft.ru/games/it/spider/)
+- [Quack Örümcek Solitaire (Türkçe)](https://quackoslavsoft.ru/games/tr/spider/)
+- [Quack Spider (Bahasa Indonesia)](https://quackoslavsoft.ru/games/id/spider/)
+- [Quack 蜘蛛纸牌 (简体中文)](https://quackoslavsoft.ru/games/zh-cn/spider/)
+- [Quack スパイダーソリティア (日本語)](https://quackoslavsoft.ru/games/ja/spider/)
+
+## Quack Durak
+
+Play throw-in Durak offline against a computer opponent with a 36-card deck. Choose from five levels. The Master remembers discards and the cards you pick up from the table.
+
+Screenshots show version 1.1.0. The App Store version may differ.
+
+[First screenshot](https://quackoslavsoft.ru/games/media/en/durak-attack.webp?v=38cb598df84a)
+
+In the first screenshot your opponent covered the jack of hearts with a king. You can now throw in either king in your hand. Diamonds are trumps, so throw in the king of spades and keep the king of diamonds for defense.
+
+Tap a card, flick it up or drag it onto the table. Even after a big pickup, your whole hand stays in view. Choose from six illustrated decks and nine card backs. Each suit has its own cast of kings, queens and jacks.
+Play offline at your own pace. Your game is saved on your device. Tap Resume to pick up where you left off.
+
+- [Quack Durak on the App Store](https://apps.apple.com/app/id6843645181)
+- [Quack Дурак (Русский)](https://quackoslavsoft.ru/games/durak/)
+- [Quack Durak (English)](https://quackoslavsoft.ru/games/en/durak/)
+- [Quack Durak (Español)](https://quackoslavsoft.ru/games/es/durak/)
+- [Quack Durak (Português (Brasil))](https://quackoslavsoft.ru/games/pt-br/durak/)
+- [Quack Dourak (Français)](https://quackoslavsoft.ru/games/fr/durak/)
+- [Quack Durak (Deutsch)](https://quackoslavsoft.ru/games/de/durak/)
+- [Quack Durak (Italiano)](https://quackoslavsoft.ru/games/it/durak/)
+- [Quack Durak (Türkçe)](https://quackoslavsoft.ru/games/tr/durak/)
+- [Quack Durak (Bahasa Indonesia)](https://quackoslavsoft.ru/games/id/durak/)
+- [Quack 杜拉克 (简体中文)](https://quackoslavsoft.ru/games/zh-cn/durak/)
+- [Quack ドゥラーク (日本語)](https://quackoslavsoft.ru/games/ja/durak/)
+
+## More solitaire games
+
 - [Quack Klondike Solitaire](https://quackoslavsoft.ru/games/en/klondike/) — Build four suits from ace to king, drawing one card at a time or three.
 - [Quack FreeCell](https://quackoslavsoft.ru/games/en/freecell/) — Sort an open deal using four temporary spaces for single cards.
 - [Quack Yukon Solitaire](https://quackoslavsoft.ru/games/en/yukon/) — Move groups of face-up cards to uncover the cards below them.
@@ -41,4 +94,5 @@
 ## Policies
 
 - [Quack Spider and Quack Durak privacy policy](https://quackoslavsoft.ru/games/en/privacy/)
+- [Standalone solitaire privacy policy](https://quackoslavsoft.ru/games/en/solitaire/privacy/)
 - [Quack Shift privacy policy](https://quackoslavsoft.ru/quack-shift/en/privacy/)

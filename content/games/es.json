@@ -24,31 +24,56 @@
       "name": "Quack Spider",
       "keyword": "solitario Spider",
       "card": "Ordena las cartas del rey al as en un solitario de uno, dos o cuatro palos.",
-      "intro": "Quack Spider es el solitario clásico de dos barajas, con partidas de uno, dos o cuatro palos. La partida se guarda automáticamente para que puedas retomarla más tarde.",
+      "intro": "Juega al solitario Spider clásico con dos barajas, sin conexión y sin anuncios. Elige uno, dos o cuatro palos y uno de los tres niveles de dificultad. Todos los repartos tienen solución.",
       "rules": [
         "Mueve una carta boca arriba que esté libre o una secuencia descendente del mismo palo. Colócala sobre una carta de valor inmediatamente superior, sea del palo que sea, o en una columna vacía.",
         "Completa una secuencia del rey al as con cartas de un mismo palo para retirarla del tablero. La partida se gana al completar ocho secuencias.",
         "Cuando necesites más cartas, reparte desde el mazo de reserva. Se coloca una carta sobre cada una de las diez columnas."
       ],
-      "example": "Si puedes mover un siete a dos ochos distintos, elige el del mismo palo. Así podrás mover juntos el ocho y el siete en una jugada posterior.",
+      "example": "En la primera imagen, la séptima columna contiene todos los diamantes desde el rey hasta el dos. Mueve el as de diamantes de la primera columna sobre ese dos. Se retirará toda la serie y se descubrirá la carta que había bajo el as.",
       "question": "¿Se puede repartir si hay columnas vacías en el solitario Spider?",
       "answer": "Por defecto, tienes que llenar las columnas vacías antes de repartir. En los ajustes puedes permitir el reparto con columnas vacías. Si quedan menos de diez cartas en el tablero, puedes repartir sin llenar las columnas vacías, siempre que quede una fila completa en el mazo.",
-      "screen": "Tablero de Quack Spider durante una partida."
+      "title": "Solitario Spider de 1, 2 o 4 palos – reglas y estrategia | Quack Games",
+      "feature_title": "Puntuación y récords",
+      "features": [
+        "Ganas puntos al descubrir cartas, formar secuencias y completar un palo del rey al as. Si encadenas jugadas que dan puntos, aumenta el multiplicador. También puedes conseguir bonificaciones por la rapidez, por ahorrar movimientos y por el orden en que completes los palos.",
+        "Cada victoria suma 0,1 al multiplicador de la siguiente partida, hasta un máximo de ×2. Dispones de tres repeticiones por racha. La primera cuesta el 10 % de los puntos acumulados, la segunda el 20 % y la tercera el 35 %.",
+        "Si ganas el mismo reparto tras repetirlo una, dos o tres veces, recibes el 80 %, el 60 % o el 40 % de la recompensa habitual, respectivamente."
+      ],
+      "screens": [
+        "Cuatro palos tras 52 movimientos",
+        "Palos y dificultad",
+        "Dos palos y combo ×2",
+        "Seis barajas ilustradas"
+      ],
+      "preview": "Vista previa del juego"
     },
     "durak": {
       "name": "Quack Durak",
       "keyword": "Durak, juego de cartas ruso",
       "card": "Ataca, defiéndete con triunfos e intenta quedarte sin cartas antes que la máquina.",
-      "intro": "Quack Durak adapta el juego de cartas ruso Durak a partidas contra la máquina, con cinco niveles de dificultad. Juega sin conexión e intenta quedarte sin cartas una vez agotado el mazo.",
+      "intro": "Juega al Durak clásico sin conexión con una baraja de 36 cartas. Elige entre cinco niveles de dificultad. En el nivel más alto, el rival recuerda los descartes y las cartas que te llevas de la mesa.",
       "rules": [
         "Se juega con 36 cartas, del seis al as. Cada jugador recibe seis cartas. La carta que queda boca arriba bajo el mazo marca el palo de triunfo.",
         "Para defenderte, cubre cada carta de ataque con una más alta del mismo palo. Un triunfo vence a cualquier carta de otro palo. Para vencer a un triunfo hace falta otro más alto.",
         "El atacante puede añadir cartas del mismo valor que cualquiera de las que ya están en la mesa. Si quien se defiende decide recoger, se lleva todas las cartas de la mesa."
       ],
-      "example": "Si te atacan con un ocho de tréboles y tienes un nueve y una reina de ese palo, defiéndete con el nueve. Guarda la reina para una carta más alta.",
+      "example": "En la primera imagen, tu rival ha cubierto la jota de corazones con un rey. Ahora puedes añadir cualquiera de tus dos reyes. Como el triunfo es diamantes, juega el rey de picas y guarda el de diamantes para defenderte.",
       "question": "¿Quién ataca en la siguiente ronda de Durak?",
       "answer": "Si el defensor cubre todas las cartas, se descartan y él pasa a atacar. Si se las lleva, su rival vuelve a atacar. Antes de la siguiente ronda, roba primero quien acaba de atacar y luego quien se ha defendido. Cada uno roba hasta volver a tener seis cartas o hasta que se acabe el mazo.",
-      "screen": "Mesa de Quack Durak durante una partida contra la máquina."
+      "title": "Durak contra la máquina – reglas y estrategia | Quack Games",
+      "feature_title": "Controles y diseño de las cartas",
+      "features": [
+        "Toca una carta, deslízala hacia arriba o arrástrala a la mesa. Las reglas ilustradas explican cuándo puedes añadir otra carta y cómo defenderte sin gastar un triunfo.",
+        "Elige entre seis barajas ilustradas y nueve reversos. Puedes jugar sin conexión. La partida se guarda automáticamente en tu dispositivo para que sigas donde lo dejaste."
+      ],
+      "screens": [
+        "Turno de ataque",
+        "Cinco niveles de dificultad",
+        "Defensa contra tres cartas",
+        "Selección de baraja"
+      ],
+      "preview": "Las imágenes corresponden a la versión 1.1.0. La versión del App Store puede variar."
     },
     "klondike": {
       "name": "Quack Klondike",

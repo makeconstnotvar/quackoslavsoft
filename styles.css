@@ -149,3 +149,42 @@ h2 { margin-bottom: 0; font-size: clamp(35px, 4.1vw, 52px); line-height: 1.13; l
 }
 
 .hero-copy h1 { letter-spacing: -.04em; overflow-wrap: break-word; }
+
+/* Direct game pages stay reachable even with the mobile navigation collapsed. */
+.home-games { display: grid; gap: 14px; padding: 24px 0 0; margin: 28px 0 0; list-style: none; border-top: 1px solid var(--line); }
+.home-games a { display: flex; align-items: center; gap: 14px; text-decoration: none; font-size: 14px; color: var(--muted); line-height: 1.5; }
+.home-games img { flex-shrink: 0; border-radius: 20%; }
+.home-games strong { display: block; font-size: 18px; color: var(--ink); }
+.home-games a:hover strong { color: var(--olive-dark); text-decoration: underline; text-underline-offset: .18em; }
+.hero:has(.home-games) { padding-block: clamp(36px, 5vw, 72px); }
+.hero:has(.home-games) h1 { font-size: clamp(42px, 5.6vw, 74px); }
+.hero:has(.home-games) .hero-actions { margin-top: 20px; }
+.hero:has(.home-games) .hero-art { min-height: clamp(430px, 46vw, 610px); }
+.locale-menu ul { max-height: min(65vh, 470px); overflow-y: auto; box-shadow: 0 12px 30px #1b211d1a; }
+.locale-menu a, .site-nav .locale-menu a { padding-block: 11px; }
+.footer-top, .header-inner { flex-wrap: wrap; }
+.footer-top a, .section-heading h2, .contact-copy, .product-card h3 { overflow-wrap: anywhere; }
+.contact-copy { min-width: 0; }
+a:focus-visible { outline: 3px solid var(--olive); outline-offset: 4px; }
+.site-footer a:focus-visible { outline-color: var(--gold); }
+@media (max-width: 900px) {
+  .hero { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); }
+  .header-inner { padding-block: 10px; }
+}
+@media (max-width: 680px) {
+  .hero { grid-template-columns: minmax(0, 1fr); }
+  .hero:has(.home-games) h1 { font-size: clamp(36px, 9.5vw, 54px); margin-block: 16px 18px; }
+  .hero:has(.home-games) .hero-art { min-height: 390px; }
+  .hero:has(.home-games) .button { padding-inline: 14px; min-height: 46px; }
+  .header-inner { flex-wrap: nowrap; }
+  .header-inner .brand { min-width: 0; }
+  .footer-top { gap: 16px; }
+}
+@media (max-width: 390px) {
+  .header-inner:has(.locale-menu) .brand img { width: 36px; height: 36px; }
+  .site-nav .locale-menu summary, .locale-menu summary { padding-inline: 7px; }
+}
+
+@media (max-width: 365px) {
+  .header-inner:has(.locale-menu) .brand img { display: none; }
+}

@@ -1,6 +1,6 @@
 {
-  "spider": ["ru", "en", "es", "pt-BR", "fr", "de", "zh-Hans", "ja"],
-  "durak": ["ru", "en", "es", "pt-BR", "fr", "de", "zh-Hans", "ja"],
+  "spider": ["ru", "en", "es", "pt-BR", "fr", "de", "it", "tr", "id", "zh-Hans", "ja", "uk"],
+  "durak": ["ru", "en", "es", "pt-BR", "fr", "de", "it", "tr", "id", "zh-Hans", "ja", "uk"],
   "klondike": ["ru", "en", "es", "pt-BR", "fr", "de", "it", "zh-Hans", "ja", "uk"],
   "freecell": ["ru", "en", "es", "pt-BR", "fr", "de", "it", "zh-Hans", "ja", "uk"],
   "yukon": ["ru", "en", "es", "pt-BR", "fr", "de", "it", "zh-Hans", "ja", "uk"],

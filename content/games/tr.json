@@ -1,0 +1,258 @@
+{
+  "ui": {
+    "skip": "İçeriğe geç",
+    "nav": "Tüm oyunlar",
+    "language": "Sayfa dili",
+    "rules": "Nasıl oynanır?",
+    "tip": "Taktik önerisi",
+    "privacy": "Gizlilik politikası",
+    "brand": "Quackoslav Software ana sayfası",
+    "rules_suffix": "oyun kuralları",
+    "solitaire": "Solitaire",
+    "card_game": "İskambil oyunu",
+    "related": "Diğer iskambil oyunları",
+    "catalog_title": "İskambil ve solitaire oyunları",
+    "catalog_intro": "On beş farklı solitaire oyununu keşfet veya bilgisayara karşı klasik Durak oyna. Kuralları ve örnek bir hamleyi görmek için bir oyun seç.",
+    "catalog_description": "Quack Games kataloğunda Örümcek Solitaire, Klondike, Durak ve daha birçok iskambil oyununun kurallarını örnek hamleler ve taktik önerileriyle öğren.",
+    "solitaires": "Diğer solitaire oyunları",
+    "interface": "Uygulama dilleri",
+    "language_count": "{count} dil"
+  },
+  "games": {
+    "spider": {
+      "name": "Quack Örümcek Solitaire",
+      "card": "Bir, iki veya dört kart türüyle oyna. Papazdan asa doğru sekiz dizi tamamla.",
+      "intro": "İki desteyle klasik Örümcek Solitaire’i çevrimdışı ve reklamsız oyna. Bir, iki veya dört kart türü ve üç zorluk seviyesinden birini seç. Her dağılımın bir çözümü var.",
+      "rules": [
+        "Açık bir kartı veya aynı türden azalan bir diziyi bir değer büyük bir kartın üzerine ya da boş bir sütuna taşı.",
+        "Aynı türden kartları papazdan asa kadar sıraladığında dizi masadan kalkar. Kazanmak için sekiz dizi tamamla.",
+        "Desteye dokunarak on sütunun her birine birer kart dağıt."
+      ],
+      "example": "İlk görselde yedinci sütunda karo papazından karo ikilisine kadar tüm kartlar sıralı. İlk sütundaki karo asını bu ikilinin üzerine taşı. Böylece tüm dizi masadan kalkar ve asın altındaki kart açılır.",
+      "question": "Örümcek Solitaire’de boş sütun varken kart dağıtabilir miyim?",
+      "answer": "Normalde kart dağıtmadan önce boş sütunları doldurman gerekir. Ayarlardan “Boş sütun varken de dağıt” seçeneğini açabilirsin. Masada ondan az kart kaldığında boş sütunları doldurmana gerek kalmaz. Yine de destede tam bir sıra dağıtacak kadar kart olmalı.",
+      "title": "1, 2 veya 4 türle Örümcek Solitaire – kurallar ve ipuçları | Quack Games",
+      "feature_title": "Puanlar ve kişisel rekorlar",
+      "features": [
+        "Kapalı kartları açarak, aynı türden kartları sırayla birbirine ekleyerek ve papazdan asa kadar bir diziyi tamamlayarak puan kazanırsın. Art arda puan kazandıkça kombo çarpanın yükselir. Oyunu kısa sürede ve az hamleyle bitirmek, ayrıca farklı türlerdeki dizileri belirli bir sırayla tamamlamak sana bonus puan kazandırır.",
+        "Her galibiyet bir sonraki oyunun çarpanını 0,1 artırır. Çarpan en fazla 2× olur. Seri boyunca aynı dağılımla yeniden başlamak için toplam üç hakkın var. İlk tekrar biriken puanlarının %10’una, ikincisi %20’sine, üçüncüsü ise %35’ine mal olur.",
+        "Aynı dağılımı bir kez tekrarlayıp kazanırsan normal ödülün %80’ini, iki tekrardan sonra %60’ını, üç tekrardan sonra ise %40’ını alırsın."
+      ],
+      "screens": [
+        "52 hamle sonunda dört tür",
+        "Kart türü sayısı ve zorluk",
+        "İki türle 2× kombo",
+        "Altı farklı deste"
+      ],
+      "preview": "Oyun önizlemesi"
+    },
+    "durak": {
+      "name": "Quack Durak",
+      "card": "36 kartlık desteyle bilgisayara karşı teke tek oyna. Beş zorluk seviyesinden birini seç.",
+      "intro": "36 kartlık desteyle bilgisayara karşı çevrimdışı Durak oyna. Beş zorluk seviyesinden birini seç. En üst seviyedeki rakip hem oyun dışı kalan kartları hem de masadan aldığın kartları hatırlar.",
+      "rules": [
+        "Her oyuncuya altı kart dağıtılır. Destenin altındaki açık kart kozun türünü belirler.",
+        "Atağı aynı türden daha büyük bir kartla ya da kozla karşıla. Bir kozu ancak daha büyük bir koz keser.",
+        "Masadaki herhangi bir kartla aynı değerdeki kartları atağa ekleyebilirsin. Deste bitince elindeki kartları rakibinden önce bitirmeye çalış."
+      ],
+      "example": "İlk görselde rakip kupa valesini bir papazla kapattı. Artık elindeki iki papazdan birini ekleyebilirsin. Koz karo olduğu için maça papazını oyna ve karo papazını savunmaya sakla.",
+      "question": "Durak’ta bir sonraki atağı kim yapar?",
+      "answer": "Atak sona erdiğinde savunan oyuncu tüm kartları karşılamışsa sıradaki atağı o yapar. Masadaki kartları eline alırsa sıra yine rakibindedir. Önce atağı yapan, ardından savunan oyuncu elini altı karta tamamlayana veya deste bitene kadar kart çeker.",
+      "title": "Bilgisayara karşı Durak – kurallar ve taktikler | Quack Games",
+      "feature_title": "Kontroller ve kart tasarımları",
+      "features": [
+        "Kart oynamak için karta dokun, yukarı kaydır ya da masaya sürükle. Resimli kurallarda atağa ne zaman kart ekleyebileceğini ve kozlarını nasıl saklayabileceğini görebilirsin.",
+        "Altı farklı deste ve dokuz kart arkası deseni arasından istediğin kombinasyonu seç. Çevrimdışı da oynayabilirsin. Oyun cihazına otomatik olarak kaydedilir. Ara verdiğinde kaldığın yerden devam edersin."
+      ],
+      "screens": [
+        "Saldırı sırası",
+        "Beş rakip seviyesi",
+        "Üç karta karşı savunma",
+        "Deste seçimi"
+      ],
+      "preview": "Görseller 1.1.0 sürümüne aittir. App Store’daki sürüm farklı olabilir."
+    },
+    "klondike": {
+      "name": "Quack Klondike",
+      "card": "Desteden birer veya üçer kart açarak dört kart türünü de astan papaza kadar sırala.",
+      "intro": "Klondike yedi sütun ve bir çekme destesiyle başlar. Kazanmak için 52 kartın hepsini türlerine göre dört hedef yığınında topla.",
+      "rules": [
+        "Her hedef yığınına önce bir as koy. Aynı türden kartları küçükten büyüğe doğru üzerine diz.",
+        "Sütunlarda kartları kırmızı ve siyah dönüşümlü olacak şekilde büyükten küçüğe diz. Doğru sıralanmış bir diziyi tek hamlede taşıyabilirsin.",
+        "Boş bir sütuna papaz veya papazla başlayan bir dizi koy."
+      ],
+      "example": "Aynı sekizlinin üzerine iki farklı yedili koyabiliyorsan önce altlarında neler olduğuna bak. Kapalı bir kartın üzerindeki yediliyi taşırsan yeni bir kart açarsın.",
+      "question": "Klondike’ta üçer kart çekerek nasıl oynanır?",
+      "answer": "Desteden ıskartaya üçer kart açarsın. Yalnızca en üstteki kartı oynayabilirsin. Alttaki karta ulaşmak için üstteki kartı oyna veya desteyi bir kez daha dolaş."
+    },
+    "freecell": {
+      "name": "Quack FreeCell",
+      "card": "Her biri bir kart alan dört boş hücreyi kullanarak açık kartları sırala.",
+      "intro": "FreeCell’de 52 kartın hepsi sekiz sütuna açık olarak dağıtılır. Her kart türünü ayrı bir hedef yığınında astan papaza kadar sırala. Sütunlar arasında kart taşıyabilmek için boş yer bırak.",
+      "rules": [
+        "Sütunlarda kartları kırmızı ve siyah dönüşümlü olacak şekilde büyükten küçüğe diz.",
+        "Her hücreye bir kart koyabilirsin. Boş bir sütuna istediğin kartı koyabilirsin.",
+        "Yeterince boş hücre ve sütun varsa bir diziyi tek hamlede taşıyabilirsin."
+      ],
+      "example": "Son boş hücreyi kullanmadan önce masadaki aslara bak. Bir asın üzerindeki diziyi taşımak için o hücreye ihtiyacın olabilir.",
+      "question": "FreeCell’de kaç kartı birlikte taşıyabilirim?",
+      "answer": "Boş sütun yoksa bir boş hücreyle iki kart, iki boş hücreyle üç kart taşıyabilirsin. Kartları taşıyacağın sütun dışındaki her boş sütun bu sayıyı ikiye katlar."
+    },
+    "yukon": {
+      "name": "Quack Yukon",
+      "card": "Kapalı kartları açmak için üzerlerindeki açık kartları grup hâlinde taşı.",
+      "intro": "Yukon’da bütün kartlar baştan masaya dağıtılır. Açık bir kartı, altındaki kartlar sıralı olmasa bile hepsiyle birlikte taşıyabilirsin.",
+      "rules": [
+        "Her tür için bir hedef yığını oluştur ve kartları astan papaza kadar sırala.",
+        "Grubun ilk kartını farklı renkte ve bir değer büyük bir kartın üzerine koy.",
+        "Boş bir sütuna tek başına bir papaz veya papazla başlayan bir grup taşı."
+      ],
+      "example": "Kırmızı bir yediliyi, altındaki kız ve üçlüyle birlikte siyah bir sekizlinin üzerine taşıyabilirsin. Arada kalan kartları açmak için böyle hamleler ara.",
+      "question": "Yukon’da çekme destesi var mı?",
+      "answer": "Destedeki bütün kartlar oyunun başında sütunlara dağıtılır. Kapalı bir kartı açmak için üzerindeki grubu taşıyabileceğin bir yer bul."
+    },
+    "tripeaks": {
+      "name": "Quack Üç Tepe",
+      "card": "Iskartadaki karttan bir değer büyük veya küçük kartları oynayarak üç tepeyi de temizle.",
+      "intro": "Üç Tepe’de oyun masasında başlangıçta 28 kart bulunur. Kaldırdığın kart bir sonraki hamlede hangi kartları oynayabileceğini belirler. Aynı zamanda üst sıradaki kartların önünü açabilir.",
+      "rules": [
+        "Yalnızca üzeri tamamen açık kartları oynayabilirsin.",
+        "Iskartanın en üstündeki karttan bir değer büyük veya küçük bir kart oyna. Kartın türü önemli değil.",
+        "Gerektiğinde desteden yeni bir kart aç. Desteyi yalnızca bir kez dolaşabilirsin."
+      ],
+      "example": "Iskartada yedili, masada ise açık bir altılı, sekizli ve dokuzlu varsa önce sekizliyi oyna. Böylece ardından dokuzluyu da oynayabilirsin.",
+      "question": "Üç Tepe’de asın üzerine papaz koyabilir miyim?",
+      "answer": "Evet. Asın üzerine papaz veya ikili koyabilirsin. Papazdan sonra da as ya da kız oynayabilirsin."
+    },
+    "pyramid": {
+      "name": "Quack Piramit",
+      "card": "Toplamı 13 olan kartları eşleştir. Papazları tek başına kaldır.",
+      "intro": "Piramit’te masaya 28 kart dağıtılır, destede 24 kart kalır. Kazanmak için piramidin dışındakiler de dâhil olmak üzere 52 kartın hepsini kaldır.",
+      "rules": [
+        "Yalnızca başka bir kartın örtmediği kartları kullanabilirsin.",
+        "Toplamı 13 olan kartları ikişer ikişer kaldır. As 1, vale 11, kız 12, papaz 13 değerindedir.",
+        "Desteden birer kart aç. Iskartanın en üstündeki kartı piramitte oynayabildiğin bir kartla eşleştirebilirsin."
+      ],
+      "example": "Iskartada bir as, piramitte de açık bir kız ve bir as varsa kızı ıskartadaki asla eşleştir. Böylece ıskartada alttaki kart açılır.",
+      "question": "Piramit’te papaz hangi kartla eşleşir?",
+      "answer": "Papazın kendi değeri zaten 13’tür. Üzeri açılınca tek başına kaldırabilirsin."
+    },
+    "montana": {
+      "name": "Quack Montana",
+      "card": "Dört boş kareyi kullanarak her türü ayrı bir sırada ikiliden papaza kadar diz.",
+      "intro": "Montana’da oyunun başında aslar çıkarılır ve dört kare boş kalır. Bir kartı taşıdığında bir boşluğu doldurur, kartın eski yerinde yeni bir boşluk açarsın.",
+      "rules": [
+        "Bir sıranın ilk karesi boşsa oraya istediğin ikiliyi koyabilirsin.",
+        "Diğer boş karelere, hemen önceki kartla aynı türden ve ondan bir değer büyük olan kartı koy.",
+        "Oyunu bitirmek için her sırada tek bir kart türünü ikiliden papaza kadar sırala."
+      ],
+      "example": "Kupa yedilisinden sonraki kare boşsa oraya kupa sekizlisini taşı. Hamleden önce sekizlinin boşaltacağı karenin önünde hangi kartın olduğuna bak.",
+      "question": "Montana’da yeniden dağıtınca hangi kartlar yerinde kalır?",
+      "answer": "Her sıranın başında ikiliyle başlayan doğru dizi yerinde kalır. Hemen ardından bir kare boş bırakılır. Kalan kartlar karıştırılır. İki kez yeniden dağıtabilirsin."
+    },
+    "forty-thieves": {
+      "name": "Quack Kırk Haramiler",
+      "card": "İki destedeki kartları tek tek taşı. Çekme destesini yalnızca bir kez dolaşabilirsin.",
+      "intro": "Kırk Haramiler’de 104 kart ve sekiz hedef yığını vardır. Her kart türü için iki ayrı yığında astan papaza kadar birer dizi oluştur.",
+      "rules": [
+        "Sütunlarda aynı türden kartları büyükten küçüğe diz.",
+        "Her hamlede tek bir açık kart taşı. Boş bir sütuna istediğin kartı koyabilirsin.",
+        "Desteden birer kart aç. Iskartanın en üstündeki kartı oynadığında alttaki kart açılır."
+      ],
+      "example": "Aynı hedef yığınına koyabileceğin iki vale varsa işe yarar bir kartı açacak veya bir sütunu boşaltacak olanı seç.",
+      "question": "Kırk Haramiler’de çekme destesini iki kez dolaşabilir miyim?",
+      "answer": "Çekme destesini bir kez dolaşabilirsin. Son kartı açtıktan sonra da sütunlardaki kartları ve ıskartanın en üstündeki kartı oynayabilirsin."
+    },
+    "canfield": {
+      "name": "Quack Canfield",
+      "card": "Yedekteki kartları oyuna katarken her türü aynı değerden başlayarak sırala.",
+      "intro": "İlk hedef yığınındaki kart, dört türün de başlangıç değerini belirler. Her türü küçükten büyüğe diz. Papazdan sonra as gelir.",
+      "rules": [
+        "Sütunlarda kırmızı ve siyah kartları dönüşümlü olarak büyükten küçüğe diz. Tek bir açık kartı veya sütunun tamamını taşıyabilirsin.",
+        "Yedekte kart olduğu sürece boşalan her sütuna yedeğin en üstündeki kart otomatik olarak gelir.",
+        "Desteden üçer kart aç ve ıskartanın en üstündeki kartı oyna."
+      ],
+      "example": "Siyah onlunun üzerine hem yedekteki hem de ıskartadaki bir dokuzluyu koyabiliyorsan yedektekini seç. Böylece altında hangi kartın olduğunu görürsün.",
+      "question": "İlk hedef yığını kızla başlarsa hangi kartla biter?",
+      "answer": "Kızdan sonra papaz, ardından as gelir. Aynı türden kartları sırayla ekleyerek yığını valeyle tamamla."
+    },
+    "monte-carlo": {
+      "name": "Quack Monte Carlo",
+      "card": "5 × 5 karelik alanda yan yana veya çapraz duran eş kartları kaldır.",
+      "intro": "Monte Carlo’da destenin tamamını çiftler hâlinde kaldırırsın. Eşleştireceğin kartların komşu olması gerektiğinden açtığın boşluklar sonraki hamleni etkiler.",
+      "rules": [
+        "Ortak bir kenarı veya köşesi olan iki karede aynı değerde kartlar varsa ikisini birlikte kaldır.",
+        "“Boşlukları kapat” düğmesine dokun. Kartlar başa doğru kayar ve sonda boş kalan kareler desteden doldurulur.",
+        "Kazanmak için 52 kartın hepsini kaldır."
+      ],
+      "example": "Dört dokuzlu yan yana duruyorsa önce sıranın bir ucundaki çifti kaldır. Böylece kalan iki dokuzlu da yan yana kalır.",
+      "question": "Monte Carlo’da çapraz duran kartlar komşu sayılır mı?",
+      "answer": "Evet. Kareleri bir köşede birleşen iki kart aynı değerdeyse ikisini birlikte kaldırabilirsin."
+    },
+    "poker-square": {
+      "name": "Quack Poker Karesi",
+      "card": "5 × 5 karelik alanı doldururken hem sıralarda hem de sütunlarda güçlü poker elleri oluştur.",
+      "intro": "Poker Karesi’nde her kart iki ayrı eli etkiler. 25 karenin tamamını doldur ve beş sıra ile beş sütundan toplam en az 100 puan al.",
+      "rules": [
+        "Sıradaki kartı istediğin boş kareye koy.",
+        "Her sıra ve sütunda yalnızca en güçlü el puan getirir.",
+        "Kartı koymadan önce hem sıraya hem de sütuna bak. Aynı kart birinde floşu tamamlarken diğerinde bir çift oluşturabilir."
+      ],
+      "example": "Kupa dokuzlusunu çektiğinde kupa topladığın bir sıra ve içinde dokuzlu olan bir sütun ara. Kesiştikleri kareye oynarsan iki eli de güçlendirebilirsin.",
+      "question": "Poker Karesi’nde en güçlü eller kaç puan getirir?",
+      "answer": "Floş 20, ful 25, kare 50, sıralı floş 75 ve floş royal 100 puan getirir."
+    },
+    "accordion": {
+      "name": "Quack Akordeon",
+      "card": "Türü veya değeri aynı olan kartları üst üste koyarak 52 kartı tek yığında topla.",
+      "intro": "Akordeon’da tüm kartlar açık olarak dağıtılır. Ekranda birkaç sıra görsen de kartlar kesintisiz tek bir dizi oluşturur. Her hamlede yığınlar arasındaki mesafeler ve olası eşleşmeler değişir.",
+      "rules": [
+        "Bir yığının tamamını solundaki ilk veya üçüncü yığının üzerine taşı.",
+        "İki yığının en üstündeki kartlar aynı türden ya da aynı değerde olmalı.",
+        "Her hamleden sonra sağdaki yığınlar sola kayarak boşluğu kapatır."
+      ],
+      "example": "İki dörtlünün arasında tam iki yığın varsa sağdaki dörtlüyü soldaki dörtlünün üzerine taşıyabilirsin.",
+      "question": "Akordeon’da bir sıradan diğerine hamle yapabilir miyim?",
+      "answer": "Evet. Bir sıranın son yığınıyla sonraki sıranın ilk yığını aynı dizide yan yana sayılır."
+    },
+    "la-belle-lucie": {
+      "name": "Quack La Belle Lucie",
+      "card": "Yelpazelerin en üstündeki kartları taşıyarak dört türü de astan papaza kadar sırala.",
+      "intro": "La Belle Lucie’de tüm deste açık yelpazeler hâlinde dağıtılır. Her yelpazede yalnızca en üstteki kartı oynayabilirsin. Bu yüzden ihtiyacın olan kartların önünü nasıl açacağını planla.",
+      "rules": [
+        "Asları hedef yığınlarına taşı ve her türü papaza kadar sırala.",
+        "Yelpazeler arasında tek seferde bir kart taşı. Kartı aynı türden ve bir değer büyük bir kartın üzerine koy.",
+        "Boşalan bir yelpazenin yeri yeniden dağıtıma kadar boş kalır."
+      ],
+      "example": "Kupa beşlisini kupa altılısının üzerine koymadan önce altılının altında kupa dörtlüsü olup olmadığına bak. Hedef yığınına önce dörtlüyü göndermen gerekir.",
+      "question": "La Belle Lucie’de yeniden dağıtınca ne olur?",
+      "answer": "Hedef yığınları yerinde kalır. Yelpazelerde kalan kartlar karıştırılıp en fazla üçer kartlık gruplar hâlinde yeniden dağıtılır. İki kez yeniden dağıtabilirsin."
+    },
+    "calculation": {
+      "name": "Quack Hesap",
+      "card": "Birer, ikişer, üçer ve dörder artan dört kart dizisi oluştur.",
+      "intro": "Hesap’ta her hedef yığınında kartların değeri farklı bir adımla artar. Kartın türü önemli değildir.",
+      "rules": [
+        "Hedef yığınları as, ikili, üçlü ve dörtlüyle başlar. İlkinde birer, ikincisinde ikişer, üçüncüsünde üçer, dördüncüsünde dörder ilerle.",
+        "Sonuç 13’ü geçerse 13 çıkar. Her hedef yığınında 13 kart topla.",
+        "Çektiğin kartı dört geçici sütundan birine ayırabilirsin. Bir sütundan hedef yığınına yalnızca en üstteki kartı taşıyabilirsin."
+      ],
+      "example": "İlk hedef yığınının üstünde dörtlü, geçici bir sütunun sonunda da yedili varsa altılıyı yedilinin üzerine koy. Beşli geldiğinde önce onu, ardından altılıyı ve yediliyi oynayabilirsin.",
+      "question": "İkişer artan hedef yığınında kızdan sonra ne gelir?",
+      "answer": "As gelir. Kızın değeri 12’dir. İki ekleyince 14 olur. 13 çıkarınca geriye 1 kalır."
+    },
+    "osmosis": {
+      "name": "Quack Ozmoz",
+      "card": "Bir hedef yığınında topladığın kartların değerlerini sonrakinde kullanarak dört türü tamamla.",
+      "intro": "Ozmoz’da ilk hedef yığınına aynı türden kartları dilediğin sırada ekleyebilirsin. Sonraki yığınlara kart ekleyebilmek için hemen önceki yığında aynı değerde bir kart bulunması gerekir.",
+      "rules": [
+        "Her hedef yığınını ilk yığının başlangıç kartıyla aynı değerde bir kartla aç.",
+        "Eklemek istediğin kartın türü hedef yığınıyla eşleşmeli ve bir önceki yığında aynı değerde bir kart bulunmalı.",
+        "Dört sütundaki açık kartları veya ıskartanın en üstündeki kartı kullan."
+      ],
+      "example": "İlk hedef yığını yediliyle başladıysa diğer üç yediliyi ara. Her biri kendi türü için yeni bir hedef yığını açar.",
+      "question": "Ozmoz’da üzeri kapalı bir kart da yeni bir hamleye izin verir mi?",
+      "answer": "Evet. Örneğin ikinci yığında sinek topluyorsan ilk yığında bir beşli bulunması yeterli. Üstüne başka kartlar konmuş olsa bile ikinci yığına sinek beşlisini ekleyebilirsin."
+    }
+  }
+}

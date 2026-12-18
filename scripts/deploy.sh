@@ -59,7 +59,7 @@ if [[ -n ${DEPLOY_INTERFACE:-} ]]; then
   curl_options+=(--interface "$DEPLOY_INTERFACE")
 fi
 
-files=(index.html en es pt-br fr de zh-cn ja styles.css assets games quack-shift robots.txt sitemap.xml llms.txt)
+files=(index.html en es pt-br fr de it tr id zh-cn ja styles.css assets games quack-shift robots.txt sitemap.xml llms.txt)
 for key_file in ./*.txt; do
   name=${key_file#./}
   if [[ $name =~ ^[a-f0-9]{32}\.txt$ ]]; then files+=("$name"); fi
@@ -116,8 +116,8 @@ fi
 
 verify() {
   local ip=$1 file url status
-  for file in index.html en/index.html styles.css ja/index.html quack-shift/de/support/index.html \
-      games/index.html games/durak/index.html games/pt-br/spider/index.html sitemap.xml llms.txt \
+  for file in index.html en/index.html styles.css ja/index.html it/index.html tr/index.html id/index.html quack-shift/de/support/index.html \
+      games/index.html games/durak/index.html games/pt-br/spider/index.html games/tr/solitaire/privacy/index.html games/media/id/durak-defense.webp sitemap.xml llms.txt \
       games/privacy/index.html games/en/privacy/index.html games/privacy/licenses.txt; do
     url="https://$domain/${file%index.html}"
     status=$(curl "${curl_options[@]}" --resolve "$domain:443:$ip" "$url?deploy=$release" \

@@ -1,0 +1,258 @@
+{
+  "ui": {
+    "skip": "Langsung ke isi halaman",
+    "nav": "Semua permainan",
+    "language": "Bahasa halaman",
+    "rules": "Cara bermain",
+    "tip": "Kiat bermain",
+    "privacy": "Kebijakan privasi",
+    "brand": "Beranda Quackoslav Software",
+    "rules_suffix": "aturan permainan",
+    "solitaire": "Solitaire",
+    "card_game": "Permainan kartu",
+    "related": "Permainan kartu lainnya",
+    "catalog_title": "Permainan kartu dan solitaire",
+    "catalog_intro": "Coba 15 jenis solitaire atau mainkan Durak klasik melawan komputer. Pilih permainan untuk melihat aturan dan contoh langkahnya.",
+    "catalog_description": "Pelajari cara bermain Spider, Klondike, Durak, dan permainan kartu lainnya dalam katalog Quack Games. Setiap panduan dilengkapi contoh langkah dan kiat bermain.",
+    "solitaires": "Permainan solitaire lainnya",
+    "interface": "Bahasa aplikasi",
+    "language_count": "{count} bahasa"
+  },
+  "games": {
+    "spider": {
+      "name": "Quack Spider",
+      "card": "Susun delapan urutan dari raja hingga as dengan satu, dua, atau empat jenis kartu.",
+      "intro": "Mainkan Spider Solitaire klasik dengan dua set kartu secara offline tanpa iklan. Pilih satu, dua, atau empat jenis kartu dan salah satu dari tiga tingkat kesulitan. Setiap susunan awal bisa diselesaikan.",
+      "rules": [
+        "Pindahkan satu kartu terbuka atau satu urutan menurun yang sejenis ke atas kartu yang nilainya satu tingkat lebih tinggi atau ke kolom kosong.",
+        "Urutan lengkap dari raja hingga as otomatis diangkat dari meja jika semua kartunya sejenis. Selesaikan delapan urutan untuk menang.",
+        "Ketuk tumpukan ambil untuk menambahkan satu kartu ke setiap kolom. Ada sepuluh kolom di meja."
+      ],
+      "example": "Pada gambar pertama, kartu wajik dari raja hingga dua sudah tersusun di kolom ketujuh. Pindahkan as wajik dari kolom pertama ke atas dua wajik. Seluruh urutan akan terangkat dari meja dan kartu di bawah as akan terbuka.",
+      "question": "Bisakah saya membagikan kartu saat ada kolom kosong di Spider Solitaire?",
+      "answer": "Secara bawaan, kamu perlu mengisi semua kolom kosong sebelum membagikan kartu. Aturan ini bisa diubah di pengaturan. Jika tersisa kurang dari sepuluh kartu di meja, kolom boleh dibiarkan kosong. Tumpukan ambil tetap harus berisi cukup kartu untuk satu baris penuh.",
+      "title": "Spider Solitaire dengan 1, 2, atau 4 jenis kartu – aturan dan kiat | Quack Games",
+      "feature_title": "Poin dan rekor pribadi",
+      "features": [
+        "Kamu mendapat poin setiap kali membuka kartu, menyambung kartu sejenis secara berurutan, atau melengkapi satu urutan dari raja sampai as. Pengali kombo naik saat kamu meraih poin selama beberapa langkah berturut-turut. Kamu juga bisa meraih bonus jika bermain cepat, menghemat langkah, atau menyelesaikan jenis kartu dalam urutan tertentu.",
+        "Setiap kemenangan menambah pengali untuk permainan berikutnya sebesar 0,1 hingga maksimal 2×. Selama satu rentetan kemenangan, kamu punya tiga kesempatan untuk mengulang susunan awal. Pengulangan pertama memotong 10% dari poin yang terkumpul, yang kedua 20%, dan yang ketiga 35%.",
+        "Jika menang setelah mengulang susunan yang sama satu, dua, atau tiga kali, kamu mendapat masing-masing 80%, 60%, atau 40% dari hadiah biasanya."
+      ],
+      "screens": [
+        "Empat jenis kartu setelah 52 langkah",
+        "Jenis kartu dan tingkat kesulitan",
+        "Dua jenis kartu dan kombo 2×",
+        "Enam desain kartu"
+      ],
+      "preview": "Pratinjau permainan"
+    },
+    "durak": {
+      "name": "Quack Durak",
+      "card": "Mainkan Durak satu lawan satu melawan komputer dengan 36 kartu dan lima tingkat kesulitan.",
+      "intro": "Mainkan Durak secara offline melawan komputer dengan 36 kartu. Ada lima tingkat kesulitan. Di tingkat tertinggi, lawan mengingat kartu yang sudah dibuang dan kartu yang kamu ambil dari meja.",
+      "rules": [
+        "Setiap pemain mendapat enam kartu. Kartu terbuka di bawah tumpukan menentukan jenis truf.",
+        "Tangkis serangan dengan kartu sejenis yang nilainya lebih tinggi atau dengan truf. Untuk menangkis truf, gunakan truf yang nilainya lebih tinggi.",
+        "Saat menyerang, kamu bisa menambahkan kartu yang nilainya sama dengan salah satu kartu di meja. Setelah tumpukan habis, usahakan menjadi pemain pertama yang menghabiskan kartu di tangan."
+      ],
+      "example": "Pada gambar pertama, lawan menutup jack hati dengan kartu raja. Sekarang kamu bisa menambahkan salah satu dari dua raja di tanganmu. Karena wajik adalah jenis kartu truf, mainkan raja sekop dan simpan raja wajik untuk bertahan.",
+      "question": "Siapa yang menyerang pada ronde berikutnya di Durak?",
+      "answer": "Jika semua kartu sudah ditangkis saat penyerang mengakhiri ronde, giliran pemain yang tadi bertahan untuk menyerang. Jika pemain bertahan mengambil kartu di meja, penyerang yang sama kembali menyerang. Di akhir ronde, penyerang mengambil kartu lebih dulu, disusul pemain bertahan, sampai masing-masing memegang enam kartu atau tumpukan habis.",
+      "title": "Durak melawan komputer – aturan dan strategi | Quack Games",
+      "feature_title": "Kontrol dan tampilan kartu",
+      "features": [
+        "Ketuk kartu, usap ke atas, atau seret ke meja untuk memainkannya. Panduan bergambar menjelaskan kapan kamu bisa menambah kartu saat menyerang dan cara menghemat truf.",
+        "Pilih dari enam set kartu bergambar dan sembilan motif belakang kartu. Kamu bisa bermain offline. Permainan tersimpan otomatis di perangkat, jadi kamu bisa melanjutkannya kapan saja."
+      ],
+      "screens": [
+        "Giliran menyerang",
+        "Lima tingkat kesulitan",
+        "Bertahan dari tiga kartu",
+        "Memilih desain kartu"
+      ],
+      "preview": "Gambar menampilkan versi 1.1.0. Versi di App Store mungkin berbeda."
+    },
+    "klondike": {
+      "name": "Quack Klondike",
+      "card": "Susun empat jenis kartu dari as hingga raja. Pilih mode buka satu atau tiga kartu sekaligus.",
+      "intro": "Klondike dimulai dengan tujuh kolom kartu dan satu tumpukan ambil. Untuk menang, pindahkan semua 52 kartu ke empat tumpukan tujuan, satu untuk setiap jenis kartu.",
+      "rules": [
+        "Awali setiap tumpukan tujuan dengan as, lalu tambahkan kartu sejenis secara berurutan hingga raja.",
+        "Di tiap kolom, susun kartu dari nilai tinggi ke rendah dengan warna merah dan hitam berselang-seling. Urutan yang sudah benar bisa dipindahkan sekaligus.",
+        "Isi kolom kosong dengan raja atau urutan yang dimulai dari raja."
+      ],
+      "example": "Jika ada dua kartu tujuh yang cocok di atas kartu delapan yang sama, periksa apa yang tertutup oleh masing-masing tujuh. Pilih yang bisa membuka kartu tertutup agar ada pilihan langkah baru.",
+      "question": "Bagaimana cara bermain Klondike dalam mode buka tiga kartu?",
+      "answer": "Buka tiga kartu sekaligus dari tumpukan ambil ke tumpukan buangan. Hanya kartu teratas yang bisa dimainkan. Mainkan kartu itu untuk membuka kartu di bawahnya, atau tunggu kesempatan berikutnya saat mengulang tumpukan ambil."
+    },
+    "freecell": {
+      "name": "Quack FreeCell",
+      "card": "Susun semua kartu yang terbuka dengan bantuan empat sel kosong. Tiap sel bisa menampung satu kartu.",
+      "intro": "Di FreeCell, semua 52 kartu terbuka dalam delapan kolom. Pindahkan kartu ke empat tumpukan tujuan sesuai jenisnya, dari as hingga raja. Sisakan ruang untuk mengatur ulang kartu di meja.",
+      "rules": [
+        "Susun kartu di tiap kolom dari nilai tinggi ke rendah dengan warna merah dan hitam berselang-seling.",
+        "Setiap sel kosong bisa diisi satu kartu. Kartu apa saja boleh mengawali kolom kosong.",
+        "Kamu bisa memindahkan satu urutan sekaligus jika tersedia cukup sel dan kolom kosong."
+      ],
+      "example": "Sebelum mengisi sel kosong terakhir, periksa apakah kamu masih membutuhkannya untuk memindahkan urutan kartu yang menutupi as.",
+      "question": "Berapa kartu yang bisa dipindahkan sekaligus di FreeCell?",
+      "answer": "Jika semua kolom terisi, satu sel kosong memungkinkanmu memindahkan dua kartu, sedangkan dua sel kosong memungkinkanmu memindahkan tiga kartu. Setiap kolom kosong selain kolom tujuan menggandakan batas ini."
+    },
+    "yukon": {
+      "name": "Quack Yukon",
+      "card": "Pindahkan sekelompok kartu terbuka untuk melihat kartu yang tertutup di baliknya.",
+      "intro": "Sejak awal permainan Yukon, semua kartu sudah ada di meja. Pilih satu kartu terbuka dan pindahkan bersama semua kartu di bawahnya dalam kolom, meskipun urutannya acak.",
+      "rules": [
+        "Susun empat tumpukan tujuan dari as hingga raja, satu untuk setiap jenis kartu.",
+        "Letakkan kartu pertama dalam kelompok di atas kartu yang warnanya berbeda dan nilainya satu tingkat lebih tinggi.",
+        "Isi kolom kosong dengan raja, baik sendiri maupun bersama kartu yang mengikutinya."
+      ],
+      "example": "Tujuh merah bisa membawa ratu dan tiga ke atas delapan hitam. Cari langkah seperti ini untuk membuka kartu yang masih tertutup.",
+      "question": "Apakah ada tumpukan ambil di Yukon?",
+      "answer": "Semua kartu langsung dibagikan ke kolom di awal permainan. Untuk membuka kartu tertutup, cari tempat untuk memindahkan kelompok kartu yang menutupinya."
+    },
+    "tripeaks": {
+      "name": "Quack Tiga Puncak",
+      "card": "Bersihkan tiga puncak dengan memainkan kartu yang nilainya satu tingkat di atas atau di bawah kartu teratas buangan.",
+      "intro": "Tiga Puncak (TriPeaks) dimulai dengan 28 kartu di meja. Setiap kartu yang kamu singkirkan menjadi patokan untuk langkah berikutnya dan bisa membuka kartu di baris atas.",
+      "rules": [
+        "Pilih kartu yang sudah tidak tertutup kartu lain.",
+        "Mainkan kartu yang nilainya satu tingkat lebih tinggi atau lebih rendah dari kartu teratas buangan. Jenisnya boleh apa saja.",
+        "Buka kartu baru dari tumpukan ambil saat diperlukan. Tumpukan ini hanya bisa dibuka satu kali dari awal hingga akhir."
+      ],
+      "example": "Kartu teratas buangan adalah tujuh. Jika enam, delapan, dan sembilan terbuka di meja, mainkan delapan lebih dulu. Setelah itu, kamu bisa memainkan sembilan.",
+      "question": "Bisakah raja diletakkan di atas as dalam Tiga Puncak?",
+      "answer": "Bisa. Setelah as, kamu bisa memainkan raja atau dua. Setelah raja, kamu juga bisa memainkan ratu."
+    },
+    "pyramid": {
+      "name": "Quack Piramida",
+      "card": "Pasangkan dua kartu yang jumlah nilainya 13. Raja bisa disingkirkan sendiri.",
+      "intro": "Di awal permainan Piramida, ada 28 kartu di meja dan 24 kartu di tumpukan ambil. Untuk menang, singkirkan semua 52 kartu, termasuk yang ada di luar piramida.",
+      "rules": [
+        "Pilih kartu yang seluruh permukaannya sudah terlihat.",
+        "Singkirkan pasangan dengan jumlah nilai 13. As bernilai 1, jack 11, ratu 12, dan raja 13.",
+        "Buka kartu satu per satu dari tumpukan ambil. Pasangkan kartu teratas buangan dengan kartu yang bisa dimainkan di piramida."
+      ],
+      "example": "Kartu teratas buangan adalah as. Di piramida, ada ratu dan as yang bisa dimainkan. Pasangkan ratu dengan as dari buangan agar kartu di bawah as itu terbuka.",
+      "question": "Apa pasangan raja di Solitaire Piramida?",
+      "answer": "Raja sudah bernilai 13. Begitu bisa dimainkan, langsung singkirkan raja tanpa pasangan."
+    },
+    "montana": {
+      "name": "Quack Montana",
+      "card": "Manfaatkan empat petak kosong untuk menyusun satu baris per jenis kartu, dari dua hingga raja.",
+      "intro": "Di awal permainan Montana, keempat as diambil sehingga tersisa empat petak kosong. Setiap kali kamu mengisi satu petak, petak asal kartu itu menjadi kosong.",
+      "rules": [
+        "Isi petak kosong di awal baris dengan kartu dua dari jenis apa saja.",
+        "Untuk petak kosong lainnya, pilih kartu yang sejenis dengan kartu tepat sebelum petak itu dan nilainya satu tingkat lebih tinggi.",
+        "Susun setiap jenis kartu dalam satu baris, berurutan dari dua hingga raja."
+      ],
+      "example": "Isi petak kosong setelah tujuh hati dengan delapan hati. Sebelum memindahkannya, lihat kartu yang akan berada di sebelah petak yang baru kosong.",
+      "question": "Kartu mana yang tetap di tempatnya saat kartu dibagikan ulang di Montana?",
+      "answer": "Urutan yang sudah benar di awal setiap baris tetap di tempatnya, dengan satu petak kosong tepat setelahnya. Kartu lainnya dikocok. Kamu bisa mengulang pembagian kartu dua kali."
+    },
+    "forty-thieves": {
+      "name": "Quack Empat Puluh Pencuri",
+      "card": "Susun dua set kartu dengan memindahkan satu kartu tiap langkah. Tumpukan ambil hanya bisa dibuka sekali.",
+      "intro": "Empat Puluh Pencuri (Forty Thieves) memakai 104 kartu dan delapan tumpukan tujuan. Setiap jenis kartu memiliki dua tumpukan yang masing-masing dimulai dari as dan berakhir dengan raja.",
+      "rules": [
+        "Susun kartu sejenis di tiap kolom secara berurutan dari nilai tinggi ke rendah.",
+        "Pindahkan satu kartu terbuka tiap langkah. Kartu apa saja bisa mengawali kolom kosong.",
+        "Buka kartu satu per satu dari tumpukan ambil. Mainkan kartu teratas buangan agar kartu di bawahnya terbuka."
+      ],
+      "example": "Jika ada dua jack yang sama dan keduanya cocok di tumpukan tujuan, pilih yang bisa membuka kartu yang kamu butuhkan atau mengosongkan satu kolom.",
+      "question": "Bisakah tumpukan ambil dibuka dua kali di Empat Puluh Pencuri?",
+      "answer": "Tumpukan ambil hanya bisa dibuka satu kali dari awal hingga akhir. Setelah kartu terakhir dibuka, kamu masih bisa memainkan kartu dari kolom dan kartu teratas buangan."
+    },
+    "canfield": {
+      "name": "Quack Canfield",
+      "card": "Susun empat jenis kartu dengan nilai awal yang sama sambil menghabiskan tumpukan cadangan.",
+      "intro": "Kartu pertama di tumpukan tujuan menentukan nilai awal keempat jenis kartu. Susun kartu sejenis dari nilai rendah ke tinggi, lalu lanjutkan dengan as setelah raja.",
+      "rules": [
+        "Susun kartu di kolom secara menurun dengan warna berselang-seling. Pindahkan satu kartu terbuka atau seluruh isi kolom.",
+        "Selama masih ada kartu cadangan, kartu teratasnya otomatis mengisi kolom yang kosong.",
+        "Buka tiga kartu sekaligus dari tumpukan ambil dan mainkan kartu teratas buangan."
+      ],
+      "example": "Sembilan hati dari buangan dan sembilan wajik dari cadangan sama-sama cocok di atas sepuluh hitam. Pilih sembilan wajik agar kartu di bawahnya terbuka.",
+      "question": "Jika tumpukan tujuan dimulai dengan ratu, apa kartu terakhirnya?",
+      "answer": "Setelah ratu, letakkan raja, lalu as. Terus tambahkan kartu sejenis secara berurutan sampai jack."
+    },
+    "monte-carlo": {
+      "name": "Quack Monte Carlo",
+      "card": "Singkirkan pasangan kartu bernilai sama yang berdekatan di papan 5 × 5.",
+      "intro": "Di Monte Carlo, kamu menyingkirkan semua kartu secara berpasangan. Kartu yang nilainya sama harus bersebelahan. Letak petak yang kosong setelah satu pasangan diangkat bisa menentukan langkah berikutnya.",
+      "rules": [
+        "Singkirkan dua kartu bernilai sama jika petaknya bersentuhan di sisi atau sudut.",
+        "Rapatkan kartu agar bergeser ke awal papan. Petak kosong di bagian akhir akan terisi kartu dari tumpukan ambil.",
+        "Singkirkan semua 52 kartu untuk menang."
+      ],
+      "example": "Jika ada empat kartu sembilan berjajar, singkirkan pasangan di salah satu ujung lebih dulu. Dua kartu lainnya akan tetap bersebelahan.",
+      "question": "Apakah kartu yang bersebelahan secara diagonal bisa dipasangkan di Monte Carlo?",
+      "answer": "Bisa. Dua kartu bernilai sama dapat disingkirkan jika petaknya bersentuhan di satu sudut."
+    },
+    "poker-square": {
+      "name": "Quack Poker Solitaire",
+      "card": "Isi papan 5 × 5 untuk membentuk kombinasi poker yang kuat di setiap baris dan kolom.",
+      "intro": "Di Poker Solitaire (Poker Square), satu kartu memengaruhi dua kombinasi. Isi semua 25 petak dan raih total minimal 100 poin dari lima baris dan lima kolom.",
+      "rules": [
+        "Letakkan kartu yang sedang terbuka di petak kosong mana saja.",
+        "Hanya kombinasi terkuat di setiap baris dan kolom yang mendapat poin.",
+        "Periksa baris dan kolom sebelum meletakkan kartu. Satu kartu bisa melengkapi flush di baris dan membentuk sepasang kartu di kolom."
+      ],
+      "example": "Jika mendapat sembilan hati, cari baris yang berisi kartu hati dan kolom yang sudah berisi sembilan. Petak di perpotongannya bisa memperkuat kedua kombinasi.",
+      "question": "Berapa nilai kombinasi terkuat di Poker Solitaire?",
+      "answer": "Flush bernilai 20 poin, full house 25, four of a kind 50, straight flush 75, dan royal flush 100."
+    },
+    "accordion": {
+      "name": "Quack Akordeon",
+      "card": "Satukan deretan 52 kartu menjadi satu tumpukan dengan mencocokkan nilai atau jenis kartu.",
+      "intro": "Di Akordeon, semua kartu dibagikan dalam satu deretan panjang dengan posisi terbuka, meski di layar terlihat beberapa baris. Setiap langkah mengubah jarak antartumpukan dan pilihan kartu yang cocok.",
+      "rules": [
+        "Pindahkan seluruh tumpukan ke atas tumpukan tepat di sebelah kirinya atau tiga posisi ke kiri.",
+        "Kedua kartu teratas harus memiliki nilai atau jenis yang sama.",
+        "Setelah setiap langkah, tumpukan di sebelah kanan bergeser merapat."
+      ],
+      "example": "Jika dua kartu empat dipisahkan oleh tepat dua tumpukan, pindahkan empat di kanan ke atas empat di kiri.",
+      "question": "Bisakah saya memindahkan kartu ke baris lain di Akordeon?",
+      "answer": "Bisa. Tumpukan terakhir di satu baris dan tumpukan pertama di baris berikutnya bersebelahan dalam satu deretan panjang."
+    },
+    "la-belle-lucie": {
+      "name": "Quack La Belle Lucie",
+      "card": "Atur ulang kartu teratas di setiap kipas untuk menyusun empat jenis kartu dari as hingga raja.",
+      "intro": "Di La Belle Lucie, semua kartu dibagikan dalam kelompok terbuka berbentuk kipas. Hanya kartu teratas tiap kipas yang bisa dimainkan. Tantangannya adalah membuka jalan ke kartu yang kamu butuhkan.",
+      "rules": [
+        "Pindahkan as ke tumpukan tujuan dan susun kartu sejenis secara berurutan hingga raja.",
+        "Pindahkan satu kartu ke kipas lain, di atas kartu sejenis yang nilainya satu tingkat lebih tinggi.",
+        "Tempat kipas yang kosong tetap kosong hingga pembagian ulang."
+      ],
+      "example": "Sebelum memindahkan lima hati ke atas enam hati, periksa apakah ada empat hati di bawah enam itu. Kamu perlu memindahkan empat hati ke tumpukan tujuan lebih dulu.",
+      "question": "Apa yang terjadi saat kartu dibagikan ulang di La Belle Lucie?",
+      "answer": "Tumpukan tujuan tetap di tempatnya. Kartu yang tersisa di kipas dikocok dan dibagikan lagi, maksimal tiga kartu per kipas. Kamu bisa mengulang pembagian kartu dua kali."
+    },
+    "calculation": {
+      "name": "Quack Kalkulasi",
+      "card": "Susun empat urutan kartu dengan kenaikan nilai satu, dua, tiga, dan empat.",
+      "intro": "Di Kalkulasi, nilai kartu bertambah dengan selisih tetap. Setiap tumpukan tujuan memiliki selisih sendiri dan bisa diisi kartu dari jenis apa saja.",
+      "rules": [
+        "Awali keempat tumpukan tujuan dengan as, dua, tiga, dan empat. Naikkan nilai kartu satu tingkat di tumpukan pertama, dua di tumpukan kedua, tiga di tumpukan ketiga, dan empat di tumpukan keempat.",
+        "Jika hasilnya lebih dari 13, kurangi dengan 13. Isi setiap tumpukan tujuan dengan 13 kartu.",
+        "Kamu bisa menyisihkan kartu yang baru diambil di salah satu dari empat kolom sementara. Hanya kartu teratas di tiap kolom yang bisa dipindahkan ke tumpukan tujuan."
+      ],
+      "example": "Kartu teratas di tumpukan tujuan pertama adalah empat, dan ada tujuh di ujung kolom sementara. Taruh enam di atas tujuh. Saat lima muncul, mainkan lima, enam, dan tujuh secara berurutan.",
+      "question": "Kartu apa yang mengikuti ratu di tumpukan yang nilainya naik dua tingkat?",
+      "answer": "As. Nilai ratu adalah 12. Jika ditambah 2, hasilnya 14. Kurangi 14 dengan 13 untuk mendapatkan 1."
+    },
+    "osmosis": {
+      "name": "Quack Osmosis",
+      "card": "Susun empat jenis kartu. Setiap nilai yang muncul di satu tumpukan bisa dimainkan di tumpukan berikutnya.",
+      "intro": "Di Osmosis, tumpukan tujuan pertama menerima kartu sejenis dalam urutan apa saja. Di setiap tumpukan berikutnya, kamu baru bisa memainkan suatu nilai jika nilai itu sudah ada di tumpukan tepat sebelumnya.",
+      "rules": [
+        "Awali setiap tumpukan tujuan dengan kartu yang nilainya sama dengan kartu pembuka tumpukan pertama.",
+        "Tambahkan kartu yang sesuai jenisnya jika tumpukan sebelumnya sudah berisi kartu dengan nilai yang sama.",
+        "Gunakan kartu terbuka dari empat kolom atau kartu teratas buangan."
+      ],
+      "example": "Jika tumpukan pertama diawali dengan tujuh, cari tiga kartu tujuh lainnya. Masing-masing bisa mengawali tumpukan untuk jenis kartunya.",
+      "question": "Apakah kartu yang sudah tertutup masih bisa membuka langkah di Osmosis?",
+      "answer": "Bisa. Jika tumpukan kedua berisi keriting, kamu bisa menambahkan lima keriting begitu tumpukan pertama berisi kartu lima, meskipun lima itu sudah tertutup kartu lain."
+    }
+  }
+}

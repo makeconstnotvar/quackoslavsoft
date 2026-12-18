@@ -1,13 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://quackoslavsoft.ru/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/support/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/spider/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/durak/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/solitaire/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/spider/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/spider-table.webp?v=82b4b3a3bac2</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/spider-menu.webp?v=b7fbd8243fc6</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/spider-combo.webp?v=13ec9b8c2a65</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/spider-cards.webp?v=2c8fa1f40e01</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/durak/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/durak-table.webp?v=93a0eaa479f6</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/durak-opponents.webp?v=a7020cb9110b</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/durak-defense.webp?v=568a5c56ca6f</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/durak-decks.webp?v=72367203d530</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/klondike/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/freecell/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/yukon/</loc></url>
@@ -23,13 +32,22 @@
   <url><loc>https://quackoslavsoft.ru/games/calculation/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/osmosis/</loc></url>
   <url><loc>https://quackoslavsoft.ru/en/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/en/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/en/support/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/en/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/spider/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/durak/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/en/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/en/solitaire/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/en/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/en/spider/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/spider-table.webp?v=af4990555615</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/spider-menu.webp?v=71ab0f4fd622</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/spider-combo.webp?v=c000188eb786</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/spider-cards.webp?v=06954d8dad4f</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/en/durak/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/durak-attack.webp?v=38cb598df84a</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/durak-opponents.webp?v=29491eddb8d5</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/durak-defense.webp?v=9f628f3d18d3</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/durak-decks.webp?v=ecb682789e19</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/en/klondike/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/en/freecell/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/en/yukon/</loc></url>
@@ -45,13 +63,22 @@
   <url><loc>https://quackoslavsoft.ru/games/en/calculation/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/en/osmosis/</loc></url>
   <url><loc>https://quackoslavsoft.ru/es/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/es/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/es/support/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/es/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/spider/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/durak/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/es/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/es/solitaire/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/es/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/es/spider/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/spider-table.webp?v=4c08068455d7</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/spider-menu.webp?v=0f86e49e759e</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/spider-combo.webp?v=5c7495688605</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/spider-cards.webp?v=685b9387ee1a</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/es/durak/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/durak-attack.webp?v=8c1654a4cb44</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/durak-opponents.webp?v=0a167d527088</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/durak-defense.webp?v=5194a5ed5085</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/durak-decks.webp?v=635343234718</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/es/klondike/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/es/freecell/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/es/yukon/</loc></url>
@@ -67,13 +94,22 @@
   <url><loc>https://quackoslavsoft.ru/games/es/calculation/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/es/osmosis/</loc></url>
   <url><loc>https://quackoslavsoft.ru/pt-br/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/pt-br/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/pt-br/support/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/pt-br/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/spider/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/durak/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/solitaire/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/spider/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/spider-table.webp?v=617cdb566242</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/spider-menu.webp?v=7fe3ec9478ae</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/spider-combo.webp?v=482e174dfa94</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/spider-cards.webp?v=da14a4297c6d</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/durak/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/durak-attack.webp?v=0002af302fe4</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/durak-opponents.webp?v=6fc71a2ced3f</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/durak-defense.webp?v=cd742174e2f5</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/durak-decks.webp?v=da14a4297c6d</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/pt-br/klondike/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/pt-br/freecell/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/pt-br/yukon/</loc></url>
@@ -89,13 +125,22 @@
   <url><loc>https://quackoslavsoft.ru/games/pt-br/calculation/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/pt-br/osmosis/</loc></url>
   <url><loc>https://quackoslavsoft.ru/fr/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/fr/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/fr/support/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/fr/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/spider/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/durak/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/fr/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/fr/solitaire/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/fr/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/fr/spider/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/spider-table.webp?v=94507c2ef60f</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/spider-menu.webp?v=6d03a5dc836b</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/spider-combo.webp?v=2945dbe648a2</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/spider-cards.webp?v=3266534bee7d</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/fr/durak/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/durak-attack.webp?v=2a2c39768107</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/durak-opponents.webp?v=0a802be9b7cd</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/durak-defense.webp?v=55fceac983ba</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/durak-decks.webp?v=3266534bee7d</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/fr/klondike/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/fr/freecell/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/fr/yukon/</loc></url>
@@ -111,13 +156,22 @@
   <url><loc>https://quackoslavsoft.ru/games/fr/calculation/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/fr/osmosis/</loc></url>
   <url><loc>https://quackoslavsoft.ru/de/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/de/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/de/support/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/de/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/spider/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/durak/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/de/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/de/solitaire/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/de/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/de/spider/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/spider-table.webp?v=4f1dce122549</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/spider-menu.webp?v=b0262f66197e</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/spider-combo.webp?v=998914382579</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/spider-cards.webp?v=77374a6b8f19</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/de/durak/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/durak-attack.webp?v=bbaf6e6e9e8e</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/durak-opponents.webp?v=a62923786b51</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/durak-defense.webp?v=8c4c70a4470f</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/durak-decks.webp?v=c6938e5986df</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/de/klondike/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/de/freecell/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/de/yukon/</loc></url>
@@ -132,14 +186,116 @@
   <url><loc>https://quackoslavsoft.ru/games/de/la-belle-lucie/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/de/calculation/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/de/osmosis/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/it/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/it/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/it/support/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/it/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/solitaire/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/spider/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/spider-table.webp?v=9ed7f118be3f</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/spider-menu.webp?v=b884ef2c072b</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/spider-combo.webp?v=a2f26d8640fd</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/spider-cards.webp?v=7108bf177053</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/durak/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/durak-attack.webp?v=231ed8304898</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/durak-opponents.webp?v=ce50a4b477ff</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/durak-defense.webp?v=7b7b6daee6f2</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/durak-decks.webp?v=7108bf177053</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/klondike/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/freecell/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/yukon/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/tripeaks/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/pyramid/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/montana/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/forty-thieves/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/canfield/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/monte-carlo/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/poker-square/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/accordion/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/la-belle-lucie/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/calculation/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/osmosis/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/tr/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/tr/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/tr/support/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/tr/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/solitaire/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/spider/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/spider-table.webp?v=58821d39f4c4</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/spider-menu.webp?v=705344903403</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/spider-combo.webp?v=3b5a8eaed38c</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/spider-cards.webp?v=d736713ed576</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/durak/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/durak-attack.webp?v=e40e3554855c</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/durak-opponents.webp?v=3d0cf81b939d</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/durak-defense.webp?v=7a75c93a7721</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/durak-decks.webp?v=a95631701d29</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/klondike/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/freecell/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/yukon/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/tripeaks/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/pyramid/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/montana/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/forty-thieves/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/canfield/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/monte-carlo/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/poker-square/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/accordion/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/la-belle-lucie/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/calculation/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/osmosis/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/id/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/id/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/id/support/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/id/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/solitaire/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/spider/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/spider-table.webp?v=f0a179f43bb3</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/spider-menu.webp?v=40d40226acb2</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/spider-combo.webp?v=126d63aed5d0</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/spider-cards.webp?v=4ca23dbe39db</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/durak/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/durak-attack.webp?v=959494f2aa8e</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/durak-opponents.webp?v=88fb95a24432</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/durak-defense.webp?v=d2c43900ac3a</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/durak-decks.webp?v=4ca23dbe39db</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/klondike/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/freecell/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/yukon/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/tripeaks/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/pyramid/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/montana/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/forty-thieves/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/canfield/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/monte-carlo/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/poker-square/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/accordion/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/la-belle-lucie/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/calculation/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/osmosis/</loc></url>
   <url><loc>https://quackoslavsoft.ru/zh-cn/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/zh-cn/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/zh-cn/support/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/zh-cn/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/spider/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/durak/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/solitaire/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/spider/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/spider-table.webp?v=27cc66840d8f</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/spider-menu.webp?v=5acc9b3e030e</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/spider-combo.webp?v=539f944f2edc</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/spider-cards.webp?v=40cc86f069ba</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/durak/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/durak-attack.webp?v=1e2bd4f661ac</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/durak-opponents.webp?v=c9b9d56f6958</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/durak-defense.webp?v=c182c1776475</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/durak-decks.webp?v=40cc86f069ba</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/zh-cn/klondike/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/zh-cn/freecell/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/zh-cn/yukon/</loc></url>
@@ -155,13 +311,22 @@
   <url><loc>https://quackoslavsoft.ru/games/zh-cn/calculation/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/zh-cn/osmosis/</loc></url>
   <url><loc>https://quackoslavsoft.ru/ja/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/ja/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/ja/support/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/ja/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/spider/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/durak/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/ja/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/ja/solitaire/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/ja/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/ja/spider/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/spider-table.webp?v=b6eb7f025ccf</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/spider-menu.webp?v=ec5fe39ec9c2</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/spider-combo.webp?v=fd2dbd0a7b76</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/spider-cards.webp?v=dce4378fb142</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/ja/durak/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/durak-attack.webp?v=6cfd2566233f</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/durak-opponents.webp?v=c4d59c4f289e</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/durak-defense.webp?v=99f79f0bfd8f</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/durak-decks.webp?v=99b4831b99c2</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/ja/klondike/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/ja/freecell/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/ja/yukon/</loc></url>

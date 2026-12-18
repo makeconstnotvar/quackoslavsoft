@@ -24,31 +24,56 @@
       "name": "Quack Paciência Spider",
       "keyword": "paciência Spider",
       "card": "Monte sequências do rei ao ás com um, dois ou quatro naipes.",
-      "intro": "Quack Paciência Spider traz a paciência clássica de dois baralhos, com partidas de um, dois ou quatro naipes. O jogo salva a partida automaticamente para você continuar de onde parou.",
+      "intro": "Jogue Paciência Spider com dois baralhos, offline e sem anúncios. Escolha um, dois ou quatro naipes e um dos três níveis de dificuldade. Todas as partidas têm solução.",
       "rules": [
         "Mova uma carta livre virada para cima ou uma sequência decrescente do mesmo naipe. Coloque a carta ou a sequência em uma coluna vazia ou sobre uma carta de qualquer naipe que esteja um valor acima.",
         "Complete uma sequência do rei ao ás com cartas do mesmo naipe para que ela saia da mesa. Você vence ao completar oito sequências.",
         "Quando precisar de mais cartas, use o monte para distribuir uma carta em cada uma das dez colunas."
       ],
-      "example": "Se você puder encaixar um sete em dois oitos diferentes, escolha o do mesmo naipe. Assim, você poderá mover as duas cartas juntas em outra jogada.",
+      "example": "Na primeira imagem, a sétima coluna já tem a sequência de ouros do rei ao dois. Mova o ás de ouros da primeira coluna para cima desse dois. A sequência inteira sai da mesa e a carta que estava embaixo do ás vira para cima.",
       "question": "Dá para distribuir cartas com colunas vazias na Paciência Spider?",
       "answer": "Pela regra padrão, é preciso preencher as colunas vazias antes de distribuir. Você pode liberar a distribuição com colunas vazias nas configurações. Se houver menos de dez cartas na mesa, você pode distribuir sem preencher as colunas vazias, desde que o monte ainda tenha cartas para uma fileira completa.",
-      "screen": "Mesa do Quack Paciência Spider durante uma partida."
+      "title": "Paciência Spider com 1, 2 ou 4 naipes – regras e dicas | Quack Games",
+      "feature_title": "Pontuação e recordes",
+      "features": [
+        "Ganhe pontos ao revelar cartas, formar sequências e completar um naipe do rei ao ás. Quando você faz várias jogadas seguidas que valem pontos, o multiplicador aumenta. Há bônus pela rapidez, pela economia de jogadas e pela ordem em que você completa os naipes.",
+        "Cada vitória acrescenta 0,1 ao multiplicador da próxima partida, até o limite de 2×. Você pode repetir a distribuição original três vezes ao longo da série. A primeira repetição custa 10% dos pontos acumulados, a segunda 20% e a terceira 35%.",
+        "Se vencer a mesma distribuição depois de uma, duas ou três repetições, você recebe 80%, 60% ou 40% da recompensa normal, respectivamente."
+      ],
+      "screens": [
+        "Quatro naipes após 52 jogadas",
+        "Naipes e dificuldade",
+        "Dois naipes e combo de 2×",
+        "Seis baralhos ilustrados"
+      ],
+      "preview": "Prévia do jogo"
     },
     "durak": {
       "name": "Quack Durak",
       "keyword": "Durak, jogo de cartas russo",
       "card": "Use os trunfos para se defender e tente esvaziar a mão em um duelo contra o computador.",
-      "intro": "Quack Durak adapta o jogo de cartas russo Durak para partidas contra o computador, com cinco níveis de dificuldade. Jogue sem internet e tente ficar sem cartas depois que o monte acabar.",
+      "intro": "Jogue Durak offline contra o computador com um baralho de 36 cartas. São cinco níveis de dificuldade. No nível mais alto, o adversário lembra quais cartas foram descartadas e quais você recolheu da mesa.",
       "rules": [
         "A partida usa 36 cartas, do seis ao ás, e cada jogador recebe seis. A carta virada para cima sob o monte indica o naipe de trunfo.",
         "Para se defender, cubra cada carta de ataque com outra mais alta do mesmo naipe. Um trunfo vence qualquer carta de outro naipe. Para vencer um trunfo, use outro de valor mais alto.",
         "Quem ataca pode acrescentar cartas do mesmo valor que qualquer carta já baixada na mesa. Se quem se defende optar por recolher as cartas, leva todas as que estiverem na mesa."
       ],
-      "example": "Se o adversário atacar com um oito de paus e você tiver um nove e uma dama de paus, use o nove. Guarde a dama para se defender de uma carta mais alta.",
+      "example": "Na primeira imagem, o adversário cobriu o valete de copas com um rei. Agora você pode jogar qualquer um dos seus dois reis. Como ouros é o naipe de trunfo, jogue o rei de espadas e guarde o de ouros para se defender.",
       "question": "Quem ataca na rodada seguinte de Durak?",
       "answer": "Se o defensor cobrir todas as cartas, elas vão para o descarte e ele passa a atacar. Se recolher as cartas, o adversário ataca de novo. Antes da próxima rodada, quem acabou de atacar compra primeiro, seguido de quem se defendeu. Cada um compra até completar seis cartas na mão ou até o monte acabar.",
-      "screen": "Mesa do Quack Durak durante uma partida contra o computador."
+      "title": "Durak contra o computador – regras e estratégia | Quack Games",
+      "feature_title": "Controles e visual das cartas",
+      "features": [
+        "Toque na carta, deslize o dedo para cima ou arraste a carta até a mesa. As regras ilustradas mostram como continuar um ataque e quando vale a pena guardar um trunfo.",
+        "Combine seis baralhos ilustrados com nove opções de verso. Dá para jogar offline. A partida é salva automaticamente no seu dispositivo e você pode continuar de onde parou."
+      ],
+      "screens": [
+        "Vez de atacar",
+        "Cinco níveis de dificuldade",
+        "Defesa contra três cartas",
+        "Escolha do baralho"
+      ],
+      "preview": "As imagens mostram a versão 1.1.0. A versão da App Store pode ser diferente."
     },
     "klondike": {
       "name": "Quack Klondike",

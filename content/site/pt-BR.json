@@ -90,7 +90,7 @@
     "Instale o Quack Shift na pasta Aplicativos e abra o app a partir dali.",
     "Na linha “Monitoramento de Entrada”, clique em “Configurar acesso…” ou “Abrir ajustes…”.",
     "Em Ajustes do Sistema → Privacidade e Segurança → Monitoração de Entrada, ative o Quack Shift.",
-    "Volte ao Quack Shift e clique em “Reiniciar Quack Shift”. Se o macOS pedir para encerrar e reabrir o app, siga essa instrução.",
+    "Volte ao Quack Shift e clique em “Reiniciar o Quack Shift”. Se o macOS pedir para encerrar e reabrir o app, siga essa instrução.",
     "Verifique se o acesso aparece como “Permitido”, se há pelo menos dois layouts selecionados e se a troca por atalho está ativada.",
     "Teste o atalho escolhido",
     "Pressione e solte as duas teclas do atalho selecionado no app. A ordem em que você pressiona ou solta as teclas é indiferente. Cada vez que você completa o atalho, o app passa para o próximo layout selecionado.",
@@ -156,6 +156,16 @@
     "Os dados incluídos em um backup antes da exclusão do perfil podem permanecer até que esse backup seja apagado. Em caso de dúvidas sobre dados específicos ou backups, fale com o desenvolvedor.",
     "Contato",
     "Para perguntas sobre privacidade ou para solicitar acesso, correção ou exclusão dos seus dados, escreva para <a href=\"mailto:support@quackoslavsoft.ru\">support@quackoslavsoft.ru</a>.",
+    "Licenças de terceiros"
+  ],
+  "solitaire-privacy": [
+    "Política de privacidade dos jogos de paciência da Quack Games",
+    "Em vigor desde 8 de dezembro de 2026",
+    "Esta política se aplica aos jogos de paciência da Quack Games publicados pela Quackoslav Software como aplicativos individuais para iPhone e iPad. Paciência Spider e Durak têm uma política de privacidade própria.",
+    "Você pode jogar offline sem criar uma conta. A partida em andamento e as preferências de idioma, som, vibração e aparência das cartas ficam salvas no dispositivo. O desenvolvedor não recebe esses dados. Os aplicativos não usam ferramentas de análise nem de rastreamento publicitário.",
+    "Para apagar a partida e as preferências salvas, exclua o aplicativo. Se você escrever para o suporte, usaremos seu endereço de e-mail e sua mensagem para responder à solicitação.",
+    "Em caso de dúvidas sobre privacidade, escreva para <a href=\"mailto:support@quackoslavsoft.ru\">support@quackoslavsoft.ru</a>.",
+    "Política de privacidade de Paciência Spider e Durak",
     "Licenças de terceiros"
   ]
 }

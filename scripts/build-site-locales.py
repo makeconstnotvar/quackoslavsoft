@@ -10,26 +10,8 @@ from pathlib import Path
 import re
 import sys
 
+from site_config import FEATURED, LANGUAGES, ORIGIN, ROBOTS, ROOT, ROUTES, game_path, publisher, route_path, versioned
 
-ROOT = Path(__file__).resolve().parent.parent
-ORIGIN = 'https://quackoslavsoft.ru'
-LANGUAGES = {
-    'ru': ('Русский', 'Язык', 'ru_RU'),
-    'en': ('English', 'Language', 'en_US'),
-    'es': ('Español', 'Idioma', 'es_ES'),
-    'pt-BR': ('Português (Brasil)', 'Idioma', 'pt_BR'),
-    'fr': ('Français', 'Langue', 'fr_FR'),
-    'de': ('Deutsch', 'Sprache', 'de_DE'),
-    'zh-CN': ('简体中文', '语言', 'zh_CN'),
-    'ja': ('日本語', '言語', 'ja_JP'),
-}
-ROUTES = {
-    'home': ('', ''),
-    'shift': ('quack-shift', ''),
-    'shift-support': ('quack-shift', 'support'),
-    'shift-privacy': ('quack-shift', 'privacy'),
-    'games-privacy': ('games', 'privacy'),
-}
 HOME_COPY = {
     'en': {
         'title': 'Quackoslav Software — Mac apps and card games',
@@ -52,13 +34,7 @@ TEXT_TAGS = {'title', 'h1', 'h2', 'h3', 'p', 'li', 'a', 'span'}
 SKIP_CLASSES = {'brand', 'footer-brand', 'language', 'locale-menu'}
 VOID_TAGS = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'param', 'source', 'track', 'wbr'}
 INLINE_TAGS = {'a', 'br', 'em', 'span', 'strong'}
-LITERAL_TEXT = {'Quack Shift', 'Press Hotkeys', 'HELLO, I\'M QUACKOSLAV ✳'}
-
-
-def route_path(route, language):
-    section, article = ROUTES[route]
-    locale = '' if language == 'ru' else language.lower()
-    return '/' + ''.join(f'{part}/' for part in (section, locale, article) if part)
+LITERAL_TEXT = {'Quack Shift', 'Press Hotkeys', 'QUACKOSLAV ✳'}
 
 
 def source_path(route, language):
@@ -75,7 +51,7 @@ def update_home(source, language):
     for selector, key in [('class="eyebrow"><span class="eyebrow-dot"></span>', 'eyebrow'),
                           ('id="hero-title">', 'headline'), ('class="hero-lead">', 'lead')]:
         source = re.sub(f'({selector})[^<]*', lambda match: match[1] + (' ' if key == 'eyebrow' else '') + copy[key], source)
-    games_path = catalog_path(language)
+    games_path = game_path(language)
     games_link = f'<a href="{games_path}">{copy["games"]}</a>'
     if games_link not in source:
         source = source.replace('        <a href="#about">', f'        {games_link}\n        <a href="#about">', 1)
@@ -176,7 +152,11 @@ def segments(source):
 
 def read_original(route, language):
     source = source_path(route, language).read_text(encoding='utf-8')
-    return update_home(source, language) if route == 'home' else source
+    # Strip generated home content before extracting the English translation source.
+    if route == 'home':
+        source = re.sub(r'(?s) *<!-- featured -->.*?<!-- /featured -->\n', '', source)
+        return update_home(source, language)
+    return source
 
 
 def translation_source(source):
@@ -207,10 +187,6 @@ def translate(source, translations, route, language):
     return source
 
 
-def catalog_path(language):
-    return '/games/' if language == 'ru' else f'/games/{language.lower()}/'
-
-
 def locale_menu(route, language):
     name, label, _ = LANGUAGES[language]
     links = []
@@ -222,7 +198,7 @@ def locale_menu(route, language):
 
 def localize_links(source, language):
     routes = {route_path(route, 'en'): route_path(route, language) for route in ROUTES}
-    routes[catalog_path('en')] = catalog_path(language)
+    routes[game_path('en')] = game_path(language)
 
     def replace(match):
         domain, path = match.groups()
@@ -235,7 +211,7 @@ def update_navigation(source, route, language):
     menu = locale_menu(route, language)
     if '<details class="locale-menu">' in source:
         pattern = r'<details class="locale-menu">.*?</details>'
-    elif route == 'games-privacy':
+    elif route in ('games-privacy', 'solitaire-privacy'):
         pattern = r'<a href="[^"]+" hreflang="(?:en|ru)" lang="(?:en|ru)">[^<]+</a>'
     else:
         pattern = r'<a class="language"[^>]+>[^<]+</a>'
@@ -261,7 +237,7 @@ def update_head(source, route, language):
         source = re.sub(r'<meta property="og:locale"[^>]*>', og_locale, source)
     elif '<meta property="og:type"' in source:
         source = source.replace('<meta property="og:type"', og_locale + '\n<meta property="og:type"', 1)
-    if route == 'games-privacy':
+    if route in ('games-privacy', 'solitaire-privacy'):
         introduction = re.search(r'<p class="policy-date">[^<]+</p>\s*<p>([^<]+)</p>', source)[1]
         description = html.escape(html.unescape(introduction))
         tag = f'<meta name="description" content="{description}" data-policy-description>'
@@ -271,8 +247,36 @@ def update_head(source, route, language):
                   lambda match: f'\n{match[1]}'.join([match[1] + canonical, *alternates]), source, count=1)
 
 
+def add_featured_games(source, language):
+    catalog = json.loads((ROOT / f'content/games/{language}.json').read_text(encoding='utf-8'))
+    links = []
+    for slug in FEATURED:
+        game = catalog['games'][slug]
+        links.append(f'''          <li><a href="{game_path(language, slug)}">
+            <img src="/games/media/{slug}.webp" alt="" width="58" height="58">
+            <span><strong>{html.escape(game["name"])}</strong>{html.escape(game["card"])}</span>
+          </a></li>''')
+    schema = {
+        '@context': 'https://schema.org', '@type': 'WebSite', '@id': ORIGIN + '/#website',
+        'name': 'Quackoslav Software', 'alternateName': 'Крякослав Софт', 'url': ORIGIN + '/',
+        'inLanguage': list(LANGUAGES), 'publisher': publisher(),
+    }
+    block = ['        <!-- featured -->', '        <ul class="home-games" aria-label="Quack Games">',
+             *links, '        </ul>', '        <script type="application/ld+json">',
+             json.dumps(schema, ensure_ascii=False, indent=2), '        </script>', '        <!-- /featured -->']
+    marker = '      </div>\n      <div class="hero-art"'
+    if source.count(marker) != 1:
+        raise ValueError('Missing homepage hero')
+    return source.replace(marker, '\n'.join(block) + '\n' + marker)
+
+
 def render_original(source, route, language):
-    return update_head(update_navigation(source, route, language), route, language)
+    source = update_head(update_navigation(source, route, language), route, language)
+    source = re.sub(r'(<link rel="stylesheet" href=")(/[^"?]+\.css)(?:\?v=[a-f0-9]+)?(")',
+                    lambda m: m[1] + versioned(m[2]) + m[3], source)
+    if ROBOTS not in source:
+        source = source.replace('<meta name="viewport"', ROBOTS + '\n  <meta name="viewport"', 1)
+    return add_featured_games(source, language) if route == 'home' else source
 
 
 def render_translation(source, route, language, translations):
@@ -281,7 +285,7 @@ def render_translation(source, route, language, translations):
     if route == 'home':
         # The main navigation offers all languages. Use the footer slot for the localized catalog.
         source = re.sub(r'<a href="/" lang="ru" hreflang="ru">[^<]+</a>',
-                        lambda match: f'<a href="{catalog_path(language)}">{html.escape(translations["Card games"])}</a>',
+                        lambda match: f'<a href="{game_path(language)}">{html.escape(translations["Card games"])}</a>',
                         source)
     return render_original(source, route, language)
 

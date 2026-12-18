@@ -1,6 +1,6 @@
 .games-main { padding-bottom: clamp(56px, 7vw, 100px); }
 .games-intro, .game-heading { padding-block: clamp(42px, 6vw, 88px) clamp(28px, 5vw, 65px); }
-.games-intro h1, .game-heading h1 {
+.games-intro h1, .game-heading h1, .showcase h1 {
   max-width: 20ch;
   margin: 0 0 18px;
   font-size: clamp(34px, 6vw, 72px);
@@ -12,6 +12,7 @@
 .game-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; padding: 0; margin: 0; list-style: none; }
 .game-list > li { display: flex; min-width: 0; border-bottom: 1px solid var(--line); }
 .game-row { width: 100%; display: flex; align-items: center; gap: 16px; padding: 16px 4px; text-decoration: none; }
+.game-row > div { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
 .game-row img { flex-shrink: 0; border-radius: 15px; width: 64px; height: 64px; }
 .game-row :is(h2, h3) { margin: 0 0 5px; font-size: clamp(17px, 2.2vw, 22px); line-height: 1.2; overflow-wrap: break-word; }
 .game-row p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.5; }
@@ -31,21 +32,60 @@
 .game-facts dt { font-weight: 750; }
 .game-facts dd { margin: 0; color: var(--muted); }
 .game-guide { padding-top: clamp(32px, 5vw, 58px); border-top: 1px solid var(--line); }
-.game-guide-illustrated { display: grid; grid-template-columns: minmax(0, 1fr) minmax(190px, 300px); align-items: start; gap: clamp(30px, 6vw, 85px); }
 .game-prose { max-width: 68ch; font-size: 17px; line-height: 1.68; }
 .game-prose section + section { margin-top: 34px; }
 .game-prose ol { padding-left: 1.5em; margin: 0; }
 .game-prose li + li { margin-top: .75em; }
 .game-prose p { margin: 0; }
-.game-screen { width: 100%; height: auto; border-radius: 18px; }
 
 @media (max-width: 760px) {
   .game-list, .game-list-related { grid-template-columns: 1fr; }
-  .game-guide-illustrated { grid-template-columns: 1fr; }
-  .game-screen { width: min(70%, 260px); margin-inline: auto; }
 }
 @media (max-width: 550px) {
   .game-heading { grid-template-columns: 1fr; gap: 22px; }
   .game-cover { grid-row: 1; width: 100px; }
   .game-list-featured .game-row img { width: 64px; height: 64px; border-radius: 14px; }
+}
+
+.showcase, .game-guide-illustrated {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  column-gap: clamp(36px, 6vw, 86px);
+  align-items: start;
+}
+.showcase { align-content: center; row-gap: 26px; padding-block: 32px clamp(38px, 5vw, 68px); }
+.showcase-copy { align-self: end; }
+.showcase-title { display: flex; gap: 20px; align-items: center; margin-bottom: 22px; }
+.showcase-title .game-cover { width: clamp(68px, 7vw, 92px); flex: none; }
+.showcase h1 { font-size: clamp(36px, 4.3vw, 60px); margin: 0; min-width: 0; }
+.showcase .hero-lead { margin-bottom: 18px; line-height: 1.55; }
+.game-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.game-actions .button { min-width: 130px; font-size: 15px; }
+.game-actions .button-quiet:only-child { color: white; background: var(--olive-dark); border: 0; }
+.game-actions .button-quiet:not(:only-child) { border-color: #a7ac9e; }
+.game-preview { margin: 7px 0 0; color: var(--muted); font-size: 14px; line-height: 1.45; }
+.illustrated-tip { border-top: 1px solid var(--line); padding-top: 24px; }
+.illustrated-tip h2 { margin-bottom: 12px; font-size: 26px; letter-spacing: -.025em; }
+.illustrated-tip p { margin: 0; font-size: 17px; line-height: 1.6; }
+.screen-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(10px, 1.4vw, 20px); }
+.showcase .screen-pair { grid-row: 1 / 3; grid-column: 2; align-self: center; }
+.screen-pair figure { margin: 0; }
+.screen-pair a { display: block; cursor: zoom-in; border-radius: 7% / 3.2%; }
+.game-screen { width: 100%; height: auto; border-radius: inherit; }
+.screen-pair figcaption { margin-top: 10px; text-align: center; color: var(--muted); font-size: 14px; line-height: 1.4; }
+.game-prose p + p { margin-top: 14px; }
+.game-prose h2, .screen-pair figcaption { overflow-wrap: anywhere; }
+#game-rules { scroll-margin-top: 24px; }
+@media (max-width: 850px) {
+  .showcase, .game-guide-illustrated { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+  .showcase .screen-pair { grid-area: auto; }
+  .screen-pair { margin-inline: auto; width: min(100%, 540px); }
+  .showcase { padding-top: 24px; }
+  .showcase-title { margin-bottom: 16px; gap: 14px; }
+  .showcase h1 { font-size: clamp(29px, 7.6vw, 46px); }
+  .showcase-title .game-cover { width: clamp(54px, 15vw, 72px); }
+  .showcase .game-facts { margin-top: 14px; }
+  .illustrated-tip { border: 0; padding-top: 0; }
+  .game-actions .button { min-height: 46px; padding-inline: 16px; min-width: 118px; }
+  .screen-pair figcaption { font-size: 13px; }
 }
