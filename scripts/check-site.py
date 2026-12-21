@@ -172,6 +172,10 @@ def main():
         problems.append(f'{missing.relative_to(ROOT)}: missing from sitemap')
 
     assets = {'/sitemap.xml', '/robots.txt', '/llms.txt', urlsplit(publisher()['logo']).path}
+    google = ROOT / 'googlee4ac2693a48dec5d.html'
+    if not google.is_file() or google.read_text().strip() != f'google-site-verification: {google.name}':
+        problems.append('Missing or invalid Google Search Console verification file')
+    assets.add('/' + google.name)
     keys = [key for key in ROOT.glob('*.txt') if re.fullmatch('[a-f0-9]{32}', key.stem)]
     if not keys:
         problems.append('Missing public IndexNow verification key')
