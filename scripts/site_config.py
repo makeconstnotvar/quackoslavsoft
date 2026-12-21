@@ -2,6 +2,7 @@
 
 from functools import lru_cache
 from hashlib import sha256
+from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -28,7 +29,36 @@ ROUTES = {
     'solitaire-privacy': ('games', 'solitaire/privacy'),
 }
 FEATURED = ('spider', 'durak')
+APP_STORE_IDS = {
+    'spider': '6843645378',
+    'durak': '6843645181',
+    'tripeaks': '6844260984',
+    'pyramid': '6844261044',
+    'forty-thieves': '6844260584',
+    'poker-square': '6844261052',
+    'accordion': '6844261114',
+    'calculation': '6844261237',
+}
 ROBOTS = '<meta name="robots" content="max-image-preview:large">'
+
+
+def store_id(locale, slug):
+    # The games are unavailable in the mainland China storefront.
+    return APP_STORE_IDS.get(slug) if locale != 'zh-CN' else None
+
+
+def store_page(slug):
+    return f'https://apps.apple.com/app/id{APP_STORE_IDS[slug]}'
+
+
+def store_link(locale, slug, name, *, compact=False):
+    app_id = store_id(locale, slug)
+    if not app_id:
+        return ''
+    campaign = slug.replace('-', '_') + '_site'
+    url = f'https://apps.apple.com/app/apple-store/id{app_id}?pt=129492543&ct={campaign}&mt=8'
+    style = 'store-link' if compact else 'button button-primary'
+    return f'<a class="{style}" href="{escape(url)}" aria-label="{escape(name)} · App Store">App Store</a>'
 
 
 def locale_path(base, locale, slug=''):

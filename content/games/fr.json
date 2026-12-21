@@ -17,7 +17,8 @@
     "catalog_description": "Le catalogue Quack Games réunit le Spider, le Klondike, le Dourak et d’autres jeux de cartes. Découvrez les règles et des exemples de coups.",
     "solitaires": "D’autres solitaires",
     "interface": "Langues du jeu",
-    "language_count": "{count} langues"
+    "language_count": "{count} langues",
+    "free_ios": "Gratuit sur iPhone et iPad"
   },
   "games": {
     "spider": {
@@ -33,7 +34,7 @@
       "example": "Sur la première image, la septième colonne contient tous les carreaux du roi au deux. Déplacez l’as de carreau de la première colonne sur ce deux. La suite entière disparaît et la carte sous l’as se retourne.",
       "question": "Peut-on distribuer des cartes quand une colonne est vide au solitaire Spider ?",
       "answer": "Par défaut, il faut remplir les colonnes vides avant de distribuer. L’option « Distribution avec colonnes vides » permet de s’en passer. S’il reste moins de dix cartes sur la table, vous pouvez laisser les colonnes vides, à condition que le talon contienne encore de quoi distribuer une rangée complète.",
-      "title": "Solitaire Spider à 1, 2 ou 4 couleurs – règles et astuces | Quack Games",
+      "title": "Solitaire Spider sans publicité sur iPhone et iPad | Quack Games",
       "feature_title": "Points et records",
       "features": [
         "Vous marquez des points en retournant des cartes, en formant des suites et en complétant une couleur du roi à l’as. Enchaînez les coups qui rapportent des points pour augmenter votre multiplicateur. Vous pouvez aussi obtenir des bonus pour votre rapidité, le nombre de coups économisés et l’ordre dans lequel vous terminez les suites de chaque couleur.",
@@ -45,8 +46,7 @@
         "Couleurs et difficulté",
         "Deux couleurs et combo ×2",
         "Six jeux illustrés"
-      ],
-      "preview": "Aperçu du jeu"
+      ]
     },
     "durak": {
       "name": "Quack Dourak",

@@ -17,7 +17,8 @@
     "catalog_description": "15 Patiencen und Durak gegen den Computer. Entdecke Spider, Klondike, FreeCell und weitere Kartenspiele mit Spielregeln und Tipps.",
     "solitaires": "Weitere Patiencen",
     "interface": "Sprache der Spieloberfläche",
-    "language_count": "{count} Sprachen"
+    "language_count": "{count} Sprachen",
+    "free_ios": "Kostenlos für iPhone und iPad"
   },
   "games": {
     "spider": {
@@ -33,7 +34,7 @@
       "example": "Im ersten Bild liegen in der siebten Spalte bereits alle Karokarten vom König bis zur Zwei. Lege das Karo-Ass aus der ersten Spalte auf die Zwei. Die ganze Folge verschwindet und die Karte unter dem Ass wird aufgedeckt.",
       "question": "Wie werden bei Spider-Solitär neue Karten ausgeteilt?",
       "answer": "Wenn du Karten vom Vorrat ziehst, kommt auf jede der zehn Spalten eine neue Karte. Leere Spalten musst du normalerweise zuerst füllen. Liegen weniger als zehn Karten auf dem Tisch, dürfen die Spalten leer bleiben. Der Vorrat muss noch für eine ganze Reihe reichen. In den Einstellungen kannst du das Austeilen bei leeren Spalten auch generell erlauben.",
-      "title": "Spider-Solitär mit 1, 2 oder 4 Farben – Regeln und Tipps | Quack Games",
+      "title": "Spider-Solitär ohne Werbung für iPhone und iPad | Quack Games",
       "feature_title": "Punkte und Rekorde",
       "features": [
         "Du sammelst Punkte, wenn du Karten aufdeckst, Folgen bildest und eine Farbe vom König bis zum Ass vervollständigst. Wenn du mit mehreren Zügen hintereinander punktest, steigt dein Multiplikator. Für schnelle Partien, wenige Züge und die Reihenfolge, in der du die Farben abschließt, gibt es Extrapunkte.",
@@ -45,8 +46,7 @@
         "Farben und Schwierigkeit",
         "Zwei Farben, Kombo ×2",
         "Sechs Kartendesigns"
-      ],
-      "preview": "Spielvorschau"
+      ]
     },
     "durak": {
       "name": "Quack Durak",

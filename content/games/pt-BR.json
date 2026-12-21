@@ -17,7 +17,8 @@
     "catalog_description": "Conheça os jogos de cartas da Quack Games. Veja as regras e aprenda a jogar Durak, Paciência Spider e outros 14 jogos de paciência.",
     "solitaires": "Jogos de paciência",
     "interface": "Idiomas do jogo",
-    "language_count": "{count} idiomas"
+    "language_count": "{count} idiomas",
+    "free_ios": "Grátis para iPhone e iPad"
   },
   "games": {
     "spider": {
@@ -33,7 +34,7 @@
       "example": "Na primeira imagem, a sétima coluna já tem a sequência de ouros do rei ao dois. Mova o ás de ouros da primeira coluna para cima desse dois. A sequência inteira sai da mesa e a carta que estava embaixo do ás vira para cima.",
       "question": "Dá para distribuir cartas com colunas vazias na Paciência Spider?",
       "answer": "Pela regra padrão, é preciso preencher as colunas vazias antes de distribuir. Você pode liberar a distribuição com colunas vazias nas configurações. Se houver menos de dez cartas na mesa, você pode distribuir sem preencher as colunas vazias, desde que o monte ainda tenha cartas para uma fileira completa.",
-      "title": "Paciência Spider com 1, 2 ou 4 naipes – regras e dicas | Quack Games",
+      "title": "Paciência Spider sem anúncios para iPhone e iPad | Quack Games",
       "feature_title": "Pontuação e recordes",
       "features": [
         "Ganhe pontos ao revelar cartas, formar sequências e completar um naipe do rei ao ás. Quando você faz várias jogadas seguidas que valem pontos, o multiplicador aumenta. Há bônus pela rapidez, pela economia de jogadas e pela ordem em que você completa os naipes.",
@@ -45,8 +46,7 @@
         "Naipes e dificuldade",
         "Dois naipes e combo de 2×",
         "Seis baralhos ilustrados"
-      ],
-      "preview": "Prévia do jogo"
+      ]
     },
     "durak": {
       "name": "Quack Durak",

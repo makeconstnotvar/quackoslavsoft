@@ -20,8 +20,6 @@
 
 Play Spider Solitaire offline with two decks and no ads. Choose one, two or four suits and set the difficulty separately. Every deal is checked for a solution at your chosen level.
 
-Game preview
-
 [First screenshot](https://quackoslavsoft.ru/games/media/en/spider-table.webp?v=af4990555615)
 
 In the first screenshot, column seven has every diamond from the king down to the two. Move the ace of diamonds from column one onto that two. The whole run clears and the card beneath the ace turns over.
@@ -30,6 +28,7 @@ Earn points for uncovering cards, linking cards of the same suit and completing 
 Each win adds 0.1 to the multiplier for your next game, up to 2×. You can replay a deal three times per streak in total. The first replay costs 10% of your saved points, the second 20% and the third 35%.
 Winning the same deal after one, two or three replays earns 80%, 60% or 40% of its usual reward, respectively.
 
+- [Quack Spider Solitaire on the App Store](https://apps.apple.com/app/id6843645378)
 - [Quack Паук (Русский)](https://quackoslavsoft.ru/games/spider/)
 - [Quack Spider Solitaire (English)](https://quackoslavsoft.ru/games/en/spider/)
 - [Quack Spider (Español)](https://quackoslavsoft.ru/games/es/spider/)
@@ -45,8 +44,6 @@ Winning the same deal after one, two or three replays earns 80%, 60% or 40% of i
 ## Quack Durak
 
 Play throw-in Durak offline against a computer opponent with a 36-card deck. Choose from five levels. The Master remembers discards and the cards you pick up from the table.
-
-Screenshots show version 1.1.0. The App Store version may differ.
 
 [First screenshot](https://quackoslavsoft.ru/games/media/en/durak-attack.webp?v=38cb598df84a)
 
@@ -73,16 +70,16 @@ Play offline at your own pace. Your game is saved on your device. Tap Resume to 
 - [Quack Klondike Solitaire](https://quackoslavsoft.ru/games/en/klondike/) — Build four suits from ace to king, drawing one card at a time or three.
 - [Quack FreeCell](https://quackoslavsoft.ru/games/en/freecell/) — Sort an open deal using four temporary spaces for single cards.
 - [Quack Yukon Solitaire](https://quackoslavsoft.ru/games/en/yukon/) — Move groups of face-up cards to uncover the cards below them.
-- [Quack TriPeaks Solitaire](https://quackoslavsoft.ru/games/en/tripeaks/) — Clear three peaks by playing cards one rank above or below the top of the waste.
-- [Quack Pyramid Solitaire](https://quackoslavsoft.ru/games/en/pyramid/) — Match cards that add up to 13 and remove kings on their own.
+- [Quack TriPeaks Solitaire](https://quackoslavsoft.ru/games/en/tripeaks/) — Clear three peaks by playing cards one rank above or below the top of the waste. [App Store](https://apps.apple.com/app/id6844260984)
+- [Quack Pyramid Solitaire](https://quackoslavsoft.ru/games/en/pyramid/) — Match cards that add up to 13 and remove kings on their own. [App Store](https://apps.apple.com/app/id6844261044)
 - [Quack Montana Solitaire](https://quackoslavsoft.ru/games/en/montana/) — Use four gaps to put each suit into a row from two to king.
-- [Quack Forty Thieves](https://quackoslavsoft.ru/games/en/forty-thieves/) — Work through two decks, moving one card at a time and using a single pass through the stock.
+- [Quack Forty Thieves](https://quackoslavsoft.ru/games/en/forty-thieves/) — Work through two decks, moving one card at a time and using a single pass through the stock. [App Store](https://apps.apple.com/app/id6844260584)
 - [Quack Canfield Solitaire](https://quackoslavsoft.ru/games/en/canfield/) — Build four suits from a shared starting rank while working through a separate reserve.
 - [Quack Monte Carlo Solitaire](https://quackoslavsoft.ru/games/en/monte-carlo/) — Clear matching neighbors from a five-by-five grid.
-- [Quack Poker Square](https://quackoslavsoft.ru/games/en/poker-square/) — Fill a five-by-five grid to make strong poker hands across rows and columns.
-- [Quack Accordion Solitaire](https://quackoslavsoft.ru/games/en/accordion/) — Compress a line of 52 cards into one pile by matching ranks or suits.
+- [Quack Poker Square](https://quackoslavsoft.ru/games/en/poker-square/) — Fill a five-by-five grid to make strong poker hands across rows and columns. [App Store](https://apps.apple.com/app/id6844261052)
+- [Quack Accordion Solitaire](https://quackoslavsoft.ru/games/en/accordion/) — Compress a line of 52 cards into one pile by matching ranks or suits. [App Store](https://apps.apple.com/app/id6844261114)
 - [Quack La Belle Lucie](https://quackoslavsoft.ru/games/en/la-belle-lucie/) — Build four suits from ace to king by rearranging the top cards of open fans.
-- [Quack Calculation Solitaire](https://quackoslavsoft.ru/games/en/calculation/) — Build four sequences using steps of one, two, three, and four.
+- [Quack Calculation Solitaire](https://quackoslavsoft.ru/games/en/calculation/) — Build four sequences using steps of one, two, three, and four. [App Store](https://apps.apple.com/app/id6844261237)
 - [Quack Osmosis Solitaire](https://quackoslavsoft.ru/games/en/osmosis/) — Build four suits by letting each rank pass from one foundation to the next.
 
 ## macOS apps and support

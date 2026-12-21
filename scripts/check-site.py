@@ -14,7 +14,8 @@ from urllib.parse import unquote, urljoin, urlsplit
 from urllib.robotparser import RobotFileParser
 from xml.etree import ElementTree
 
-from site_config import FEATURED, LANGUAGES, ORIGIN, ROOT, publisher
+from site_config import (APP_STORE_IDS, FEATURED, LANGUAGES, ORIGIN, ROOT, game_path,
+                         publisher, route_path, store_id, store_page)
 
 BOTS = ('Googlebot', 'bingbot', 'YandexBot', 'OAI-SearchBot', 'Claude-SearchBot',
         'PerplexityBot', 'Applebot', 'DuckDuckBot', 'ChatGPT-User', 'GPTBot', 'ClaudeBot', 'Googlebot-Image')
@@ -35,6 +36,9 @@ class Page(HTMLParser):
         self.descriptions = []
         self.anchors = set()
         self.links = set()
+        self.store_links = []
+        self._previous_link = ''
+        self.apple_banners = []
         self.screens = []
         self.references = []
         self.headings = 0
@@ -54,6 +58,9 @@ class Page(HTMLParser):
             self._title = True
         elif tag == 'a' and 'href' in attrs:
             self.links.add(attrs['href'])
+            if attrs['href'].startswith('https://apps.apple.com/'):
+                self.store_links.append((self._previous_link, urlsplit(attrs['href']).path.split('/')[-1]))
+            self._previous_link = attrs['href']
         elif tag == 'img' and 'game-screen' in attrs.get('class', '').split():
             self.screens.append((attrs.get('src', ''), attrs.get('alt', '').strip()))
         elif tag == 'h1':
@@ -64,6 +71,8 @@ class Page(HTMLParser):
             self.canonical = attrs['href']
         elif tag == 'meta' and attrs.get('name') == 'description':
             self.descriptions.append(attrs['content'])
+        elif tag == 'meta' and attrs.get('name') == 'apple-itunes-app':
+            self.apple_banners.append(attrs.get('content'))
         elif tag == 'meta' and attrs.get('name', '').lower() in ROBOTS_NAMES:
             if NOINDEX.search(attrs.get('content', '')):
                 self.noindex = True
@@ -102,6 +111,30 @@ def check_screens(url, page, images):
         return False
     game = page.schemas[0].get('mainEntity') if len(page.schemas) == 1 else None
     return isinstance(game, dict) and game.get('screenshot') == screens
+
+
+def check_store(path, page):
+    # Game pages promote one app. The catalog and homepage link to multiple apps.
+    lang = page.lang
+    slug = path.rstrip('/').split('/')[-1]
+    app_id = store_id(lang, slug) if path == game_path(lang, slug) else None
+    if page.apple_banners != ([f'app-id={app_id}'] if app_id else []):
+        return False
+    if path == route_path('home', lang):
+        games = FEATURED
+    elif path == game_path(lang):
+        games = APP_STORE_IDS
+    elif path.startswith('/games/') and not path.endswith('/privacy/'):
+        if len(page.schemas) != 1:
+            return False
+        game = page.schemas[0].get('mainEntity', {})
+        return (game.get('@type') == 'VideoGame'
+                and game.get('installUrl') == (store_page(slug) if app_id else None)
+                and [target for _, target in page.store_links] == (['id' + app_id] if app_id else []))
+    else:
+        return True
+    expected = [(game_path(lang, key), 'id' + APP_STORE_IDS[key]) for key in games if store_id(lang, key)]
+    return sorted(page.store_links) == sorted(expected)
 
 
 def unreachable(links):
@@ -228,6 +261,8 @@ def main():
             else:
                 assets.add(path + ('?' + target.query if target.query else ''))
         path = urlsplit(url).path
+        if page.lang in LANGUAGES and not check_store(path, page):
+            problems.append(f'{url}: incorrect App Store links, Smart App Banner or installUrl')
         if path.startswith('/games/') and not path.endswith('/privacy/'):
             if len(page.schemas) != 1 or page.schemas[0].get('url') != url or page.schemas[0].get('inLanguage') != page.lang:
                 problems.append(f'{url}: expected matching game or catalog schema')

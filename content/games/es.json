@@ -17,7 +17,8 @@
     "catalog_description": "Descubre los juegos de cartas de Quack Games. Consulta las reglas y aprende a jugar al Spider, al Durak y a otros catorce solitarios.",
     "solitaires": "Solitarios",
     "interface": "Idiomas del juego",
-    "language_count": "{count} idiomas"
+    "language_count": "{count} idiomas",
+    "free_ios": "Gratis para iPhone y iPad"
   },
   "games": {
     "spider": {
@@ -33,7 +34,7 @@
       "example": "En la primera imagen, la séptima columna contiene todos los diamantes desde el rey hasta el dos. Mueve el as de diamantes de la primera columna sobre ese dos. Se retirará toda la serie y se descubrirá la carta que había bajo el as.",
       "question": "¿Se puede repartir si hay columnas vacías en el solitario Spider?",
       "answer": "Por defecto, tienes que llenar las columnas vacías antes de repartir. En los ajustes puedes permitir el reparto con columnas vacías. Si quedan menos de diez cartas en el tablero, puedes repartir sin llenar las columnas vacías, siempre que quede una fila completa en el mazo.",
-      "title": "Solitario Spider de 1, 2 o 4 palos – reglas y estrategia | Quack Games",
+      "title": "Solitario Spider sin anuncios para iPhone y iPad | Quack Games",
       "feature_title": "Puntuación y récords",
       "features": [
         "Ganas puntos al descubrir cartas, formar secuencias y completar un palo del rey al as. Si encadenas jugadas que dan puntos, aumenta el multiplicador. También puedes conseguir bonificaciones por la rapidez, por ahorrar movimientos y por el orden en que completes los palos.",
@@ -45,8 +46,7 @@
         "Palos y dificultad",
         "Dos palos y combo ×2",
         "Seis barajas ilustradas"
-      ],
-      "preview": "Vista previa del juego"
+      ]
     },
     "durak": {
       "name": "Quack Durak",

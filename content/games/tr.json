@@ -16,7 +16,8 @@
     "catalog_description": "Quack Games kataloğunda Örümcek Solitaire, Klondike, Durak ve daha birçok iskambil oyununun kurallarını örnek hamleler ve taktik önerileriyle öğren.",
     "solitaires": "Diğer solitaire oyunları",
     "interface": "Uygulama dilleri",
-    "language_count": "{count} dil"
+    "language_count": "{count} dil",
+    "free_ios": "iPhone ve iPad için ücretsiz"
   },
   "games": {
     "spider": {
@@ -31,7 +32,7 @@
       "example": "İlk görselde yedinci sütunda karo papazından karo ikilisine kadar tüm kartlar sıralı. İlk sütundaki karo asını bu ikilinin üzerine taşı. Böylece tüm dizi masadan kalkar ve asın altındaki kart açılır.",
       "question": "Örümcek Solitaire’de boş sütun varken kart dağıtabilir miyim?",
       "answer": "Normalde kart dağıtmadan önce boş sütunları doldurman gerekir. Ayarlardan “Boş sütun varken de dağıt” seçeneğini açabilirsin. Masada ondan az kart kaldığında boş sütunları doldurmana gerek kalmaz. Yine de destede tam bir sıra dağıtacak kadar kart olmalı.",
-      "title": "1, 2 veya 4 türle Örümcek Solitaire – kurallar ve ipuçları | Quack Games",
+      "title": "iPhone ve iPad için reklamsız Örümcek Solitaire | Quack Games",
       "feature_title": "Puanlar ve kişisel rekorlar",
       "features": [
         "Kapalı kartları açarak, aynı türden kartları sırayla birbirine ekleyerek ve papazdan asa kadar bir diziyi tamamlayarak puan kazanırsın. Art arda puan kazandıkça kombo çarpanın yükselir. Oyunu kısa sürede ve az hamleyle bitirmek, ayrıca farklı türlerdeki dizileri belirli bir sırayla tamamlamak sana bonus puan kazandırır.",
@@ -43,8 +44,7 @@
         "Kart türü sayısı ve zorluk",
         "İki türle 2× kombo",
         "Altı farklı deste"
-      ],
-      "preview": "Oyun önizlemesi"
+      ]
     },
     "durak": {
       "name": "Quack Durak",

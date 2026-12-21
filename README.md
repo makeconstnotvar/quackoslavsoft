@@ -4,6 +4,9 @@ Static site for `quackoslavsoft.ru` in Russian, English, Spanish, Brazilian Port
 
 ## Edit and verify
 
+- Keep the Google Search Console verification file at the root. Both the deployment script and the site checker verify its contents on each release.
+- Add a game to `APP_STORE_IDS` in `scripts/site_config.py` only after checking that it is free and publicly available in the App Store. Verify the numeric ID and storefront coverage. The generators use these IDs for game pages, the catalog, the homepage, Safari Smart App Banners and `llms.txt`. The mainland China storefront is excluded.
+
 - Game and catalog copy lives in `content/games/`. Run `python3 scripts/build-games.py` and `python3 scripts/build-site-locales.py` after editing it. The homepage links use the featured game names and summaries. The catalog generator also updates `sitemap.xml` and `llms.txt`.
 - The Russian and English homepages, Quack Shift pages, and game policy pages are the source for `scripts/build-site-locales.py`. The other nine languages use translation files in `content/site/`.
 - When the English source changes, extract the new strings with `python3 scripts/build-site-locales.py --extract /tmp/quack-site-en.json`. Compare them with `content/site/source.json`, update the nine translations in the corresponding order, replace the reference JSON, and run the generator.

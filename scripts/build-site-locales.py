@@ -10,7 +10,8 @@ from pathlib import Path
 import re
 import sys
 
-from site_config import FEATURED, LANGUAGES, ORIGIN, ROBOTS, ROOT, ROUTES, game_path, publisher, route_path, versioned
+from site_config import (FEATURED, LANGUAGES, ORIGIN, ROBOTS, ROOT, ROUTES,
+                         game_path, publisher, route_path, store_link, versioned)
 
 HOME_COPY = {
     'en': {
@@ -255,7 +256,7 @@ def add_featured_games(source, language):
         links.append(f'''          <li><a href="{game_path(language, slug)}">
             <img src="/games/media/{slug}.webp" alt="" width="58" height="58">
             <span><strong>{html.escape(game["name"])}</strong>{html.escape(game["card"])}</span>
-          </a></li>''')
+          </a>{store_link(language, slug, game["name"], compact=True)}</li>''')
     schema = {
         '@context': 'https://schema.org', '@type': 'WebSite', '@id': ORIGIN + '/#website',
         'name': 'Quackoslav Software', 'alternateName': 'Крякослав Софт', 'url': ORIGIN + '/',

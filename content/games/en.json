@@ -16,12 +16,13 @@
     "catalog_description": "The Quack Games catalog covers Spider, Klondike, Durak, and more. Learn the rules of each card game, with example moves and playing tips.",
     "solitaires": "More solitaire games",
     "interface": "App languages",
-    "language_count": "{count} languages"
+    "language_count": "{count} languages",
+    "free_ios": "Free for iPhone and iPad"
   },
   "games": {
     "spider": {
       "name": "Quack Spider Solitaire",
-      "card": "Build eight runs from king to ace with one, two, or four suits.",
+      "card": "Play Spider Solitaire offline with no ads. Choose one, two or four suits.",
       "intro": "Play Spider Solitaire offline with two decks and no ads. Choose one, two or four suits and set the difficulty separately. Every deal is checked for a solution at your chosen level.",
       "rules": [
         "Move an exposed card or a descending run of one suit onto a card one rank higher or into an empty column.",
@@ -31,7 +32,7 @@
       "example": "In the first screenshot, column seven has every diamond from the king down to the two. Move the ace of diamonds from column one onto that two. The whole run clears and the card beneath the ace turns over.",
       "question": "Can you deal when a column is empty in Spider Solitaire?",
       "answer": "By default, fill empty columns before dealing. You can change that in the settings. If fewer than ten cards remain on the board, you can leave empty columns as they are. The stock still needs enough cards for a full row.",
-      "title": "Spider Solitaire with 1, 2 or 4 suits – rules and tips | Quack Games",
+      "title": "Spider Solitaire without ads for iPhone and iPad | Quack Games",
       "feature_title": "Scoring and personal bests",
       "features": [
         "Earn points for uncovering cards, linking cards of the same suit and completing runs from king to ace. Score on consecutive moves to raise your combo multiplier. Earn extra points for finishing quickly, making fewer moves and completing suits in certain orders.",
@@ -43,8 +44,7 @@
         "Suit and difficulty settings",
         "Two suits with a 2× combo",
         "Six illustrated decks"
-      ],
-      "preview": "Game preview"
+      ]
     },
     "durak": {
       "name": "Quack Durak",

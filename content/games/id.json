@@ -16,7 +16,8 @@
     "catalog_description": "Pelajari cara bermain Spider, Klondike, Durak, dan permainan kartu lainnya dalam katalog Quack Games. Setiap panduan dilengkapi contoh langkah dan kiat bermain.",
     "solitaires": "Permainan solitaire lainnya",
     "interface": "Bahasa aplikasi",
-    "language_count": "{count} bahasa"
+    "language_count": "{count} bahasa",
+    "free_ios": "Gratis untuk iPhone dan iPad"
   },
   "games": {
     "spider": {
@@ -31,7 +32,7 @@
       "example": "Pada gambar pertama, kartu wajik dari raja hingga dua sudah tersusun di kolom ketujuh. Pindahkan as wajik dari kolom pertama ke atas dua wajik. Seluruh urutan akan terangkat dari meja dan kartu di bawah as akan terbuka.",
       "question": "Bisakah saya membagikan kartu saat ada kolom kosong di Spider Solitaire?",
       "answer": "Secara bawaan, kamu perlu mengisi semua kolom kosong sebelum membagikan kartu. Aturan ini bisa diubah di pengaturan. Jika tersisa kurang dari sepuluh kartu di meja, kolom boleh dibiarkan kosong. Tumpukan ambil tetap harus berisi cukup kartu untuk satu baris penuh.",
-      "title": "Spider Solitaire dengan 1, 2, atau 4 jenis kartu – aturan dan kiat | Quack Games",
+      "title": "Spider Solitaire tanpa iklan untuk iPhone dan iPad | Quack Games",
       "feature_title": "Poin dan rekor pribadi",
       "features": [
         "Kamu mendapat poin setiap kali membuka kartu, menyambung kartu sejenis secara berurutan, atau melengkapi satu urutan dari raja sampai as. Pengali kombo naik saat kamu meraih poin selama beberapa langkah berturut-turut. Kamu juga bisa meraih bonus jika bermain cepat, menghemat langkah, atau menyelesaikan jenis kartu dalam urutan tertentu.",
@@ -43,8 +44,7 @@
         "Jenis kartu dan tingkat kesulitan",
         "Dua jenis kartu dan kombo 2×",
         "Enam desain kartu"
-      ],
-      "preview": "Pratinjau permainan"
+      ]
     },
     "durak": {
       "name": "Quack Durak",

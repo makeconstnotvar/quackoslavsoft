@@ -10,7 +10,15 @@
 }
 .games-intro .hero-lead, .game-heading .hero-lead { max-width: 62ch; margin: 0; }
 .game-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; padding: 0; margin: 0; list-style: none; }
-.game-list > li { display: flex; min-width: 0; border-bottom: 1px solid var(--line); }
+.game-list > li { display: flex; min-width: 0; border-bottom: 1px solid var(--line); align-items: center; container-type: inline-size; flex-wrap: wrap; }
+.game-list .game-row:has(+ .store-link) { flex: 1 1 0; min-width: 0; }
+.game-list .store-link { margin-inline: 10px 4px; }
+.game-list-featured .store-link { margin-inline: 0 18px; --offset: 122px; }
+@container (max-width: 450px) {
+  .game-list .game-row:has(+ .store-link) { flex-basis: 100%; padding-bottom: 9px; }
+  .game-list .store-link { margin: 0 0 16px 84px; }
+  .game-list-featured .store-link { margin-left: var(--offset); }
+}
 .game-row { width: 100%; display: flex; align-items: center; gap: 16px; padding: 16px 4px; text-decoration: none; }
 .game-row > div { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
 .game-row img { flex-shrink: 0; border-radius: 15px; width: 64px; height: 64px; }
@@ -45,6 +53,7 @@
   .game-heading { grid-template-columns: 1fr; gap: 22px; }
   .game-cover { grid-row: 1; width: 100px; }
   .game-list-featured .game-row img { width: 64px; height: 64px; border-radius: 14px; }
+  .game-list-featured .store-link { --offset: 98px; }
 }
 
 .showcase, .game-guide-illustrated {
@@ -60,6 +69,9 @@
 .showcase h1 { font-size: clamp(36px, 4.3vw, 60px); margin: 0; min-width: 0; }
 .showcase .hero-lead { margin-bottom: 18px; line-height: 1.55; }
 .game-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.game-heading .game-actions { margin-top: 18px; }
+.store-availability { margin: 10px 0 0; color: var(--muted); font-size: 14px; }
+.store-availability + .game-facts { margin-top: 8px; }
 .game-actions .button { min-width: 130px; font-size: 15px; }
 .game-actions .button-quiet:only-child { color: white; background: var(--olive-dark); border: 0; }
 .game-actions .button-quiet:not(:only-child) { border-color: #a7ac9e; }

@@ -16,7 +16,8 @@
     "catalog_description": "Scopri Spider, Klondike, Durak e gli altri giochi di carte di Quack Games. Per ogni gioco trovi le regole, esempi di mosse e consigli di strategia.",
     "solitaires": "Altri solitari",
     "interface": "Lingue dell’app",
-    "language_count": "{count} lingue"
+    "language_count": "{count} lingue",
+    "free_ios": "Gratis per iPhone e iPad"
   },
   "games": {
     "spider": {
@@ -31,7 +32,7 @@
       "example": "Nella prima immagine, la settima colonna contiene già tutti i quadri dal re al due. Sposta l’asso di quadri dalla prima colonna sul due. L’intera sequenza esce dal gioco e si scopre la carta sotto l’asso.",
       "question": "A Spider posso distribuire le carte se c’è una colonna vuota?",
       "answer": "Di norma devi prima riempire le colonne vuote. Puoi cambiare questa regola nelle impostazioni. Se sul tavolo restano meno di dieci carte, puoi comunque lasciare vuote le colonne. Nel mazzo devono sempre esserci abbastanza carte per una fila completa.",
-      "title": "Solitario Spider a 1, 2 o 4 semi – regole e consigli | Quack Games",
+      "title": "Solitario Spider senza pubblicità per iPhone e iPad | Quack Games",
       "feature_title": "Punteggio e record",
       "features": [
         "Guadagni punti quando scopri le carte, formi le sequenze e completi un seme dal re all’asso. Il moltiplicatore aumenta se ottieni punti per più mosse di fila. Puoi ottenere bonus anche per la velocità, per le mosse risparmiate e per l’ordine in cui completi i semi.",
@@ -43,8 +44,7 @@
         "Semi e difficoltà",
         "Due semi e combo ×2",
         "Sei mazzi illustrati"
-      ],
-      "preview": "Anteprima del gioco"
+      ]
     },
     "durak": {
       "name": "Quack Durak",
