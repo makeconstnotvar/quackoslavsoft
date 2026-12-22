@@ -14,5 +14,6 @@
   "monte-carlo": ["ru", "en", "es", "pt-BR", "fr", "de", "it", "tr", "id", "ja", "zh-Hans"],
   "la-belle-lucie": ["ru", "en", "es", "pt-BR", "fr", "de", "it", "tr", "id", "ja", "zh-Hans"],
   "canfield": ["ru", "en", "es", "pt-BR", "fr", "de", "it", "tr", "id", "ja", "zh-Hans"],
-  "osmosis": ["ru", "en", "es", "pt-BR", "fr", "de", "it", "tr", "id", "ja", "zh-Hans"]
+  "osmosis": ["ru", "en", "es", "pt-BR", "fr", "de", "it", "tr", "id", "ja", "zh-Hans"],
+  "caravan": ["ru"]
 }

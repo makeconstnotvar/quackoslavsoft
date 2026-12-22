@@ -172,5 +172,15 @@
     "Si tienes preguntas sobre la privacidad, escribe a <a href=\"mailto:support@quackoslavsoft.ru\">support@quackoslavsoft.ru</a>.",
     "Política de privacidad de Spider y Durak",
     "Licencias de terceros"
+  ],
+  "caravan-privacy": [
+    "Política de privacidad de Quack Caravana de patitos",
+    "Actualizada el 23 de diciembre de 2026",
+    "Quack Caravana de patitos funciona sin conexión y sin cuenta. Quackoslav Software no recopila datos de los jugadores ni los comparte con terceros.",
+    "El juego no incluye publicidad, análisis de uso ni seguimiento. Para que puedas continuar la partida, el juego guarda en tu dispositivo el recorrido, la posición de los patos y los obstáculos, y la puntuación actual. También se guardan tu puntuación más alta, la distancia máxima y los ajustes de sonido y vibración.",
+    "Cada partida nueva sustituye a la anterior. Al terminar una partida, se borra su progreso guardado. Elimina la aplicación del dispositivo para borrar todos los datos locales, incluidos los récords y los ajustes.",
+    "Si escribes a <a href=\"mailto:support@quackoslavsoft.ru\">support@quackoslavsoft.ru</a>, usamos tu dirección de correo y tu mensaje para responderte. También puedes escribirnos para hacer consultas sobre privacidad o pedir que eliminemos la correspondencia.",
+    "Ayuda de Quack Caravana de patitos",
+    "Licencias de terceros"
   ]
 }

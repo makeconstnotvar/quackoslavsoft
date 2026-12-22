@@ -20,7 +20,8 @@
     "language_count": "{count} Sprachen",
     "free_ios": "Kostenlos für iPhone und iPad",
     "ios_games": "Patiencen für iPhone und iPad",
-    "move": "Beispielzug"
+    "move": "Beispielzug",
+    "arcades": "Arcade-Spiele"
   },
   "games": {
     "spider": {
@@ -316,6 +317,33 @@
       "example": "Beginnt der erste Stapel mit einer Sieben, suche die anderen drei Siebener. So öffnest du die übrigen Farben und findest neue Züge für die schon gespielten Ränge.",
       "question": "Muss auf dem vorherigen Stapel derselbe Rang ganz oben liegen?",
       "answer": "Nein. Es genügt, dass der Rang irgendwo auf dem vorherigen Stapel liegt. Die bereits gespielten Ränge stehen unter jedem Zielstapel."
+    },
+    "caravan": {
+      "name": "Quack Entenkarawane",
+      "title": "Quack Entenkarawane für iPhone · Spielanleitung und Support",
+      "genre": "Arcade",
+      "interface": "Nur Russisch",
+      "availability": "Kostenlos für iPhone",
+      "card": "Steuere eine Ente den Fluss hinunter, rette Küken und führe die ganze Schar an Hindernissen vorbei.",
+      "intro": "Bis zu 15 Entenküken folgen dir in einer Reihe und schwimmen jede deiner Kurven nach. Nach zehn Abschnitten von je 100 Metern beginnt der Endlosmarathon.",
+      "rules": [
+        "Tippe zum Starten auf „Новая игра“. Ziehe den Finger nach links oder rechts, um Küken einzusammeln und Baumstämmen und Felsen auszuweichen.",
+        "Bei seitlicher Strömung bewegst du den Finger entgegen der Pfeilrichtung. Halte die Markierung in der Mitte der Anzeige, um geradeaus zu schwimmen.",
+        "Alle fünf Rettungen in Folge steigt der Punktemultiplikator bis auf ×4. Goldene Küken bringen fünfmal so viele Punkte. Ein Rettungsküken gibt dir einen Schutzschild für einen Zusammenstoß."
+      ],
+      "example": "Entscheide dich vor der Insel für eine Seite. Halte nach der Insel noch kurz den Kurs, damit auch die letzten Küken vorbeikommen.",
+      "screens": [
+        "Die Enten schwimmen links an der Insel vorbei",
+        "Ein Krokodil greift vom linken Ufer aus an"
+      ],
+      "feature_title": "Spiel fortsetzen",
+      "features": [
+        "Tippe oben rechts auf Pause und dann auf „В меню“, um ins Menü zu gelangen. Mit „Продолжить“ setzt du das Spiel auch nach einem Neustart der App fort. Nach einem Zusammenstoß kannst du dieselbe Strecke noch einmal spielen."
+      ],
+      "question": "Support zum Spiel",
+      "answer": "Beschreibe, was passiert ist und auf welchem Flussabschnitt du warst. Nenne bitte auch dein iPhone-Modell und deine iOS-Version.",
+      "support": true,
+      "alias": "Quack Утиный караван"
     }
   }
 }

@@ -20,7 +20,8 @@
     "language_count": "{count} langues",
     "free_ios": "Gratuit sur iPhone et iPad",
     "ios_games": "Solitaires pour iPhone et iPad",
-    "move": "Exemple de coup"
+    "move": "Exemple de coup",
+    "arcades": "Jeux d’arcade"
   },
   "games": {
     "spider": {
@@ -305,6 +306,33 @@
       "example": "Si la première pile commence par un sept, cherchez les trois autres sept pour ouvrir les piles de leurs couleurs.",
       "question": "La carte du même rang doit-elle être visible dans la pile précédente ?",
       "answer": "Oui. Vous pouvez ajouter le cinq de trèfle à la deuxième pile, si c’est celle des trèfles, dès que la première contient un cinq. Sa position dans la pile ne compte pas."
+    },
+    "caravan": {
+      "name": "Quack La caravane des canetons",
+      "title": "Quack La caravane des canetons sur iPhone · Règles et assistance",
+      "genre": "Arcade",
+      "interface": "Russe uniquement",
+      "availability": "Gratuit sur iPhone",
+      "card": "Guidez un canard sur la rivière, secourez les canetons et évitez les obstacles avec toute la troupe.",
+      "intro": "Jusqu’à 15 canetons vous suivent à la file en reproduisant chacun de vos virages. Après dix tronçons de 100 mètres, un marathon sans fin commence.",
+      "rules": [
+        "Touchez «Новая игра» pour commencer. Glissez le doigt à gauche ou à droite pour recueillir les canetons et éviter les troncs et les rochers.",
+        "Si le courant vous fait dériver, déplacez le doigt dans le sens opposé aux flèches. Gardez le repère au centre de la jauge pour avancer tout droit.",
+        "Tous les cinq sauvetages consécutifs, le multiplicateur de points augmente jusqu’à ×4. Le caneton doré rapporte cinq fois plus de points. Le sauveteur vous offre un bouclier qui absorbe un choc."
+      ],
+      "example": "Choisissez de quel côté passer avant d’atteindre l’île. Gardez le cap encore un instant après l’avoir dépassée pour laisser passer les derniers canetons.",
+      "screens": [
+        "La file de canetons passe à gauche de l’île",
+        "Un crocodile attaque depuis la rive gauche"
+      ],
+      "feature_title": "Reprendre la partie",
+      "features": [
+        "Touchez le bouton de pause en haut à droite, puis «В меню» pour revenir au menu. Touchez «Продолжить» pour reprendre, même après avoir fermé l’application. En cas de collision, vous pouvez refaire le même parcours."
+      ],
+      "question": "Assistance",
+      "answer": "Indiquez ce qui s’est passé et à quel endroit de la rivière. Précisez le modèle de votre iPhone et la version d’iOS.",
+      "support": true,
+      "alias": "Quack Утиный караван"
     }
   }
 }

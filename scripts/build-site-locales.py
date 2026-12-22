@@ -200,6 +200,7 @@ def locale_menu(route, language):
 def localize_links(source, language):
     routes = {route_path(route, 'en'): route_path(route, language) for route in ROUTES}
     routes[game_path('en')] = game_path(language)
+    routes[game_path('en', 'caravan')] = game_path(language, 'caravan')
 
     def replace(match):
         domain, path = match.groups()
@@ -238,7 +239,7 @@ def update_head(source, route, language):
         source = re.sub(r'<meta property="og:locale"[^>]*>', og_locale, source)
     elif '<meta property="og:type"' in source:
         source = source.replace('<meta property="og:type"', og_locale + '\n<meta property="og:type"', 1)
-    if route in ('games-privacy', 'solitaire-privacy'):
+    if route in ('games-privacy', 'solitaire-privacy', 'caravan-privacy'):
         introduction = re.search(r'<p class="policy-date">[^<]+</p>\s*<p>([^<]+)</p>', source)[1]
         description = html.escape(html.unescape(introduction))
         tag = f'<meta name="description" content="{description}" data-policy-description>'

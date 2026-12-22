@@ -19,7 +19,8 @@
     "language_count": "{count} languages",
     "free_ios": "Free for iPhone and iPad",
     "ios_games": "Solitaire for iPhone and iPad",
-    "move": "Example move"
+    "move": "Example move",
+    "arcades": "Arcade games"
   },
   "games": {
     "spider": {
@@ -304,6 +305,33 @@
       "example": "If a seven starts the first foundation, look for the other three sevens. Each opens a foundation for its suit.",
       "question": "Can a buried rank still unlock a move in Osmosis?",
       "answer": "Yes. If the second foundation is clubs, you can add the five of clubs whenever the first one already contains a five, even if other cards cover it."
+    },
+    "caravan": {
+      "name": "Quack Duck Caravan",
+      "title": "Quack Duck Caravan for iPhone · How to play and get support",
+      "genre": "Arcade",
+      "interface": "Russian only",
+      "availability": "Free for iPhone",
+      "card": "Guide a duck downriver, rescue ducklings and steer the whole flock around obstacles.",
+      "intro": "Rescue up to 15 ducklings at a time. Each one follows the turns you make on the river. Swim through ten 100-metre stretches to reach an endless marathon.",
+      "rules": [
+        "Tap «Новая игра» to start. Drag left or right to pick up ducklings and avoid logs and rocks.",
+        "In a crosscurrent, move your finger against the arrows. Keep the marker in the middle of the gauge to swim straight.",
+        "Every five rescues in a row raise the score multiplier, up to ×4. A golden duckling is worth five times as many points. A lifeguard duckling gives you a shield for one hit."
+      ],
+      "example": "Choose a side before reaching the island. Hold your course a little longer after you pass it so the last ducklings can get through.",
+      "screens": [
+        "The flock passes to the left of an island",
+        "A crocodile strikes from the left bank"
+      ],
+      "feature_title": "Resuming your run",
+      "features": [
+        "Tap pause at the top right, then «В меню» to return to the menu. Tap «Продолжить» to resume even after restarting the app. After a crash, you can replay the same course from the start."
+      ],
+      "question": "Game support",
+      "answer": "Tell us what happened and where you were on the river. Include your iPhone model and iOS version.",
+      "support": true,
+      "alias": "Quack Утиный караван"
     }
   }
 }

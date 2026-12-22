@@ -88,6 +88,10 @@ Play offline at your own pace. Your game is saved on your device. Tap Resume to 
 - [Quack Calculation](https://quackoslavsoft.ru/games/en/calculation/) — Build four sequences using steps of one, two, three, and four. [Example](https://quackoslavsoft.ru/games/media/en/calculation-table.webp?v=7150a93c2b89) — Place the 9♦ from the rightmost column on the 6♠ in the third pile. Count up three more ranks and you can add the Q♦ from the neighboring column. [App Store](https://apps.apple.com/app/id6844261237)
 - [Quack Osmosis Solitaire](https://quackoslavsoft.ru/games/en/osmosis/) — Build four suits by letting each rank pass from one foundation to the next.
 
+## Arcade games
+
+- [Quack Duck Caravan](https://quackoslavsoft.ru/games/en/caravan/) — iPhone gameplay and support. The game interface is in Russian.
+
 ## macOS apps and support
 
 - [Quack Shift](https://quackoslavsoft.ru/quack-shift/en/) — keyboard layout switcher for macOS.
@@ -98,4 +102,5 @@ Play offline at your own pace. Your game is saved on your device. Tap Resume to 
 
 - [Quack Spider and Quack Durak privacy policy](https://quackoslavsoft.ru/games/en/privacy/)
 - [Standalone solitaire privacy policy](https://quackoslavsoft.ru/games/en/solitaire/privacy/)
+- [Quack Duck Caravan privacy policy](https://quackoslavsoft.ru/games/en/caravan/privacy/)
 - [Quack Shift privacy policy](https://quackoslavsoft.ru/quack-shift/en/privacy/)

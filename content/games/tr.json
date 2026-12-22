@@ -19,7 +19,8 @@
     "language_count": "{count} dil",
     "free_ios": "iPhone ve iPad için ücretsiz",
     "ios_games": "iPhone ve iPad için solitaire oyunları",
-    "move": "Örnek hamle"
+    "move": "Örnek hamle",
+    "arcades": "Arcade oyunları"
   },
   "games": {
     "spider": {
@@ -300,6 +301,33 @@
       "example": "İlk hedef yığını yediliyle başladıysa diğer üç yediliyi ara. Her biri kendi türü için yeni bir hedef yığını açar.",
       "question": "Ozmoz’da üzeri kapalı bir kart da yeni bir hamleye izin verir mi?",
       "answer": "Evet. Örneğin ikinci yığında sinek topluyorsan ilk yığında bir beşli bulunması yeterli. Üstüne başka kartlar konmuş olsa bile ikinci yığına sinek beşlisini ekleyebilirsin."
+    },
+    "caravan": {
+      "name": "Quack Ördek Kervanı",
+      "title": "iPhone için Quack Ördek Kervanı · Oynanış ve destek",
+      "genre": "Arcade",
+      "interface": "Yalnızca Rusça",
+      "availability": "iPhone için ücretsiz",
+      "card": "Ördeği nehirde yönlendir, yavruları kurtar ve tüm sürüyü engellerin arasından geçir.",
+      "intro": "En fazla 15 yavru ördek, her dönüşünde seninle aynı yolu izler. Her biri 100 metrelik on bölümden sonra sonsuz maraton başlar.",
+      "rules": [
+        "Başlamak için «Новая игра» düğmesine dokun. Yavruları toplamak, kütüklerden ve kayalardan kaçınmak için parmağını sağa veya sola sürükle.",
+        "Akıntı seni yana itiyorsa parmağını okların ters yönünde hareket ettir. Düz yüzmek için işareti göstergenin ortasında tut.",
+        "Art arda kurtardığın her beş yavru, puan çarpanını en fazla ×4 olacak şekilde artırır. Altın yavru beş kat puan, cankurtaran ise tek çarpışmalık bir kalkan verir."
+      ],
+      "example": "Adaya varmadan önce hangi taraftan geçeceğini seç. Adayı geçince en arkadaki yavrular da yetişene kadar yönünü koru.",
+      "screens": [
+        "Yavrular adanın solundan geçiyor",
+        "Sol kıyıdan bir timsah saldırıyor"
+      ],
+      "feature_title": "Oyuna devam etme",
+      "features": [
+        "Sağ üstteki duraklat düğmesine, ardından menüye dönmek için «В меню» düğmesine dokun. Uygulamayı kapatsan bile «Продолжить» ile kaldığın yerden devam edebilirsin. Bir engele çarptıktan sonra aynı parkuru baştan oynayabilirsin."
+      ],
+      "question": "Oyun desteği",
+      "answer": "Ne olduğunu ve nehrin hangi bölümünde olduğunu anlat. iPhone modelini ve iOS sürümünü de belirt.",
+      "support": true,
+      "alias": "Quack Утиный караван"
     }
   }
 }

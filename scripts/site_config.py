@@ -27,9 +27,11 @@ ROUTES = {
     'shift-privacy': ('quack-shift', 'privacy'),
     'games-privacy': ('games', 'privacy'),
     'solitaire-privacy': ('games', 'solitaire/privacy'),
+    'caravan-privacy': ('games', 'caravan/privacy'),
 }
 FEATURED = ('spider', 'durak')
 SCREENS = {
+    'caravan': ('island', 'crocodile'),
     'spider': ('table', 'menu', 'combo', 'cards'),
     'durak': ('attack', 'opponents', 'defense', 'decks'),
     **{slug: ('table', 'rules') for slug in (

@@ -19,7 +19,8 @@
     "language_count": "{count} bahasa",
     "free_ios": "Gratis untuk iPhone dan iPad",
     "ios_games": "Solitaire untuk iPhone dan iPad",
-    "move": "Contoh langkah"
+    "move": "Contoh langkah",
+    "arcades": "Game arkade"
   },
   "games": {
     "spider": {
@@ -299,6 +300,33 @@
       "example": "Jika tumpukan pertama diawali dengan tujuh, cari tiga kartu tujuh lainnya. Masing-masing bisa mengawali tumpukan untuk jenis kartunya.",
       "question": "Apakah kartu yang sudah tertutup masih bisa membuka langkah di Osmosis?",
       "answer": "Bisa. Jika tumpukan kedua berisi keriting, kamu bisa menambahkan lima keriting begitu tumpukan pertama berisi kartu lima, meskipun lima itu sudah tertutup kartu lain."
+    },
+    "caravan": {
+      "name": "Quack Rombongan Bebek",
+      "title": "Quack Rombongan Bebek untuk iPhone · Cara bermain dan bantuan",
+      "genre": "Arkade",
+      "interface": "Hanya bahasa Rusia",
+      "availability": "Gratis untuk iPhone",
+      "card": "Pandu induk bebek menyusuri sungai, selamatkan anak bebek, dan bawa seluruh rombongan melewati rintangan.",
+      "intro": "Hingga 15 anak bebek bisa mengikuti setiap belokanmu dalam satu barisan. Setelah sepuluh bagian sungai sepanjang 100 meter per bagian, maraton tanpa akhir dimulai.",
+      "rules": [
+        "Ketuk «Новая игра» untuk mulai. Geser jari ke kiri atau kanan untuk menjemput anak bebek serta menghindari batang kayu dan batu.",
+        "Saat arus mendorongmu ke samping, geser jari berlawanan dengan arah panah. Pertahankan penanda di tengah pengukur agar bebek berenang lurus.",
+        "Setiap lima penyelamatan berturut-turut menaikkan pengali skor hingga ×4. Anak bebek emas bernilai lima kali lipat. Bebek penyelamat memberi perisai yang menahan satu benturan."
+      ],
+      "example": "Pilih sisi yang akan kamu lalui sebelum mencapai pulau. Setelah melewatinya, pertahankan arah sebentar agar anak bebek paling belakang bisa lewat.",
+      "screens": [
+        "Barisan bebek melewati sisi kiri pulau",
+        "Buaya menyerang dari tepi kiri sungai"
+      ],
+      "feature_title": "Melanjutkan permainan",
+      "features": [
+        "Ketuk tombol jeda di kanan atas, lalu «В меню» untuk kembali ke menu. Ketuk «Продолжить» untuk melanjutkan meskipun aplikasi sempat ditutup. Setelah menabrak, kamu bisa mengulangi rute yang sama dari awal."
+      ],
+      "question": "Bantuan permainan",
+      "answer": "Ceritakan apa yang terjadi dan di bagian sungai mana kamu berada. Sertakan model iPhone dan versi iOS.",
+      "support": true,
+      "alias": "Quack Утиный караван"
     }
   }
 }

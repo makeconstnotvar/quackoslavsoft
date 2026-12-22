@@ -6,6 +6,7 @@
   <url><loc>https://quackoslavsoft.ru/quack-shift/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/solitaire/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/caravan/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/spider/</loc>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/spider-table.webp?v=82b4b3a3bac2</image:loc></image:image>
@@ -43,12 +44,16 @@
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/calculation-table.webp?v=1a1da68d77a2</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/calculation-rules.webp?v=b429607cd157</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/osmosis/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/caravan/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-island.webp?v=65536ff8dd96</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-crocodile.webp?v=65fab7383adc</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/en/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/en/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/en/support/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/en/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/en/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/en/solitaire/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/en/caravan/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/en/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/en/spider/</loc>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/spider-table.webp?v=af4990555615</image:loc></image:image>
@@ -86,12 +91,16 @@
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/calculation-table.webp?v=7150a93c2b89</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/calculation-rules.webp?v=33faae3aa20b</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/en/osmosis/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/en/caravan/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-island.webp?v=65536ff8dd96</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-crocodile.webp?v=65fab7383adc</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/es/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/es/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/es/support/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/es/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/es/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/es/solitaire/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/es/caravan/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/es/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/es/spider/</loc>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/spider-table.webp?v=4c08068455d7</image:loc></image:image>
@@ -129,12 +138,16 @@
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/calculation-table.webp?v=8d16cbfe9ed3</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/calculation-rules.webp?v=77df1af3a1da</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/es/osmosis/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/es/caravan/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-island.webp?v=65536ff8dd96</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-crocodile.webp?v=65fab7383adc</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/pt-br/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/pt-br/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/pt-br/support/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/pt-br/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/pt-br/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/pt-br/solitaire/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/caravan/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/pt-br/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/pt-br/spider/</loc>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/spider-table.webp?v=617cdb566242</image:loc></image:image>
@@ -172,12 +185,16 @@
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/calculation-table.webp?v=4f7e64a9ddcb</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/calculation-rules.webp?v=1add946e9c9c</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/pt-br/osmosis/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/caravan/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-island.webp?v=65536ff8dd96</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-crocodile.webp?v=65fab7383adc</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/fr/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/fr/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/fr/support/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/fr/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/fr/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/fr/solitaire/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/fr/caravan/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/fr/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/fr/spider/</loc>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/spider-table.webp?v=94507c2ef60f</image:loc></image:image>
@@ -215,12 +232,16 @@
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/calculation-table.webp?v=fc256a3c3d35</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/calculation-rules.webp?v=79fba661481f</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/fr/osmosis/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/fr/caravan/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-island.webp?v=65536ff8dd96</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-crocodile.webp?v=65fab7383adc</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/de/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/de/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/de/support/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/de/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/de/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/de/solitaire/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/de/caravan/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/de/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/de/spider/</loc>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/spider-table.webp?v=4f1dce122549</image:loc></image:image>
@@ -258,12 +279,16 @@
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/calculation-table.webp?v=8648debaf06f</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/calculation-rules.webp?v=92acd918a4fa</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/de/osmosis/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/de/caravan/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-island.webp?v=65536ff8dd96</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-crocodile.webp?v=65fab7383adc</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/it/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/it/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/it/support/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/it/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/it/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/it/solitaire/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/caravan/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/it/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/it/spider/</loc>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/spider-table.webp?v=9ed7f118be3f</image:loc></image:image>
@@ -301,12 +326,16 @@
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/calculation-table.webp?v=a50965a5c025</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/calculation-rules.webp?v=6223211c9dcd</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/it/osmosis/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/caravan/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-island.webp?v=65536ff8dd96</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-crocodile.webp?v=65fab7383adc</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/tr/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/tr/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/tr/support/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/tr/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/tr/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/tr/solitaire/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/caravan/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/tr/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/tr/spider/</loc>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/spider-table.webp?v=58821d39f4c4</image:loc></image:image>
@@ -344,12 +373,16 @@
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/calculation-table.webp?v=4bd9f9ea89d7</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/calculation-rules.webp?v=75e41ebe2d59</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/tr/osmosis/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/caravan/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-island.webp?v=65536ff8dd96</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-crocodile.webp?v=65fab7383adc</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/id/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/id/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/id/support/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/id/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/id/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/id/solitaire/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/caravan/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/id/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/id/spider/</loc>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/spider-table.webp?v=f0a179f43bb3</image:loc></image:image>
@@ -387,12 +420,16 @@
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/calculation-table.webp?v=26a3b1afcc21</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/calculation-rules.webp?v=3498c24329ff</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/id/osmosis/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/caravan/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-island.webp?v=65536ff8dd96</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-crocodile.webp?v=65fab7383adc</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/zh-cn/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/zh-cn/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/zh-cn/support/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/zh-cn/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/zh-cn/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/zh-cn/solitaire/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/caravan/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/zh-cn/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/zh-cn/spider/</loc>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/spider-table.webp?v=27cc66840d8f</image:loc></image:image>
@@ -430,12 +467,16 @@
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/calculation-table.webp?v=23b2e1ea4421</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/calculation-rules.webp?v=4f113970531b</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/zh-cn/osmosis/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/caravan/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-island.webp?v=65536ff8dd96</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-crocodile.webp?v=65fab7383adc</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/ja/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/ja/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/ja/support/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/ja/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/ja/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/ja/solitaire/privacy/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/ja/caravan/privacy/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/ja/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/ja/spider/</loc>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/spider-table.webp?v=b6eb7f025ccf</image:loc></image:image>
@@ -473,4 +514,7 @@
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/calculation-table.webp?v=6e4e007f5176</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/calculation-rules.webp?v=1b1f0df97015</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/ja/osmosis/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/ja/caravan/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-island.webp?v=65536ff8dd96</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-crocodile.webp?v=65fab7383adc</image:loc></image:image></url>
 </urlset>

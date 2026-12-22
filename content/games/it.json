@@ -19,7 +19,8 @@
     "language_count": "{count} lingue",
     "free_ios": "Gratis per iPhone e iPad",
     "ios_games": "Solitari per iPhone e iPad",
-    "move": "Esempio di mossa"
+    "move": "Esempio di mossa",
+    "arcades": "Giochi arcade"
   },
   "games": {
     "spider": {
@@ -299,6 +300,33 @@
       "example": "Se la prima base comincia con un sette, cerca gli altri tre sette. Ognuno apre una base per il suo seme.",
       "question": "A Osmosi una carta può sbloccare una mossa anche se è coperta da altre carte?",
       "answer": "Sì. Se la seconda base è quella di fiori, puoi aggiungerci il cinque di fiori appena sulla prima base c’è un cinque, anche se altre carte lo coprono."
+    },
+    "caravan": {
+      "name": "Quack Carovana di anatroccoli",
+      "title": "Quack Carovana di anatroccoli per iPhone · Guida e assistenza",
+      "genre": "Arcade",
+      "interface": "Solo russo",
+      "availability": "Gratis per iPhone",
+      "card": "Guida un’anatra lungo il fiume, salva gli anatroccoli e schiva gli ostacoli con tutta la famiglia.",
+      "intro": "Fino a 15 anatroccoli possono seguirti in fila e ripetere ogni tua curva. Dopo dieci tratti di 100 metri comincia una maratona senza fine.",
+      "rules": [
+        "Tocca «Новая игра» per iniziare. Trascina il dito a destra o a sinistra per raccogliere gli anatroccoli ed evitare tronchi e rocce.",
+        "Quando la corrente ti spinge di lato, muovi il dito in direzione opposta alle frecce. Per andare dritto tieni il segno al centro dell’indicatore.",
+        "Ogni cinque salvataggi consecutivi il moltiplicatore di punti aumenta fino a ×4. L’anatroccolo dorato vale cinque volte tanto e il bagnino ti dà uno scudo che assorbe un urto."
+      ],
+      "example": "Scegli da che parte passare prima di raggiungere l’isola. Una volta superata, mantieni ancora un po’ la rotta per far passare gli ultimi anatroccoli.",
+      "screens": [
+        "La fila di anatroccoli passa a sinistra dell’isola",
+        "Un coccodrillo attacca dalla riva sinistra"
+      ],
+      "feature_title": "Come riprendere la partita",
+      "features": [
+        "Tocca il pulsante di pausa in alto a destra, poi «В меню» per tornare al menu. Con «Продолжить» puoi continuare anche dopo aver chiuso l’app. Dopo uno scontro puoi ripetere lo stesso percorso dall’inizio."
+      ],
+      "question": "Assistenza",
+      "answer": "Raccontaci cosa è successo e in quale tratto del fiume. Indica il modello di iPhone e la versione di iOS.",
+      "support": true,
+      "alias": "Quack Утиный караван"
     }
   }
 }

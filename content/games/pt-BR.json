@@ -20,7 +20,8 @@
     "language_count": "{count} idiomas",
     "free_ios": "Grátis para iPhone e iPad",
     "ios_games": "Paciências para iPhone e iPad",
-    "move": "Exemplo de jogada"
+    "move": "Exemplo de jogada",
+    "arcades": "Jogos de arcade"
   },
   "games": {
     "spider": {
@@ -303,6 +304,33 @@
         "A primeira base aceita qualquer carta de seu naipe. Abra as outras bases da esquerda para a direita. Uma carta pode entrar quando a base anterior já tem uma carta daquele valor e o naipe é o da base de destino.",
         "Jogue as cartas livres das quatro colunas ou a do topo do descarte. Vire as cartas do monte de três em três. Depois que o monte acabar, você pode passar pelo descarte de novo."
       ]
+    },
+    "caravan": {
+      "name": "Quack Caravana de Patinhos",
+      "title": "Quack Caravana de Patinhos para iPhone · Como jogar e obter suporte",
+      "genre": "Arcade",
+      "interface": "Somente em russo",
+      "availability": "Grátis para iPhone",
+      "card": "Guie um pato pelo rio, resgate patinhos e desvie dos obstáculos com toda a turma.",
+      "intro": "Até 15 patinhos podem seguir você ao mesmo tempo. Todos repetem as curvas que você faz no rio. Depois de dez trechos de 100 metros, começa uma maratona sem fim.",
+      "rules": [
+        "Toque em «Новая игра» para começar. Deslize o dedo para os lados para resgatar patinhos e desviar de troncos e pedras.",
+        "Se a correnteza empurrar você para o lado, mova o dedo no sentido contrário às setas. Para seguir em linha reta, mantenha a marca no centro do indicador.",
+        "A cada cinco resgates seguidos, o multiplicador de pontos aumenta até ×4. O patinho dourado vale cinco vezes mais e o salva-vidas dá um escudo que protege contra uma batida."
+      ],
+      "example": "Escolha um lado antes de chegar à ilha. Depois de passar, mantenha o rumo por mais um instante para dar tempo aos últimos patinhos.",
+      "screens": [
+        "A fila de patinhos passa à esquerda da ilha",
+        "Um crocodilo ataca pela margem esquerda"
+      ],
+      "feature_title": "Como continuar a partida",
+      "features": [
+        "Toque em pausa no canto superior direito e depois em «В меню» para voltar ao menu. Toque em «Продолжить» para continuar mesmo após fechar o app. Depois de uma batida, você pode repetir o percurso desde o início."
+      ],
+      "question": "Suporte do jogo",
+      "answer": "Conte o que aconteceu e em que trecho do rio. Informe o modelo do iPhone e a versão do iOS.",
+      "support": true,
+      "alias": "Quack Утиный караван"
     }
   }
 }

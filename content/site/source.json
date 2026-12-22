@@ -172,5 +172,15 @@
     "For privacy questions, email <a href=\"mailto:support@quackoslavsoft.ru\">support@quackoslavsoft.ru</a>.",
     "Spider Solitaire and Durak privacy policy",
     "Third-party licenses"
+  ],
+  "caravan-privacy": [
+    "Privacy Policy for Quack Duck Caravan",
+    "Updated December 23, 2026",
+    "Quack Duck Caravan works offline without an account. Quackoslav Software does not collect player data or share it with third parties.",
+    "The game has no ads, analytics or tracking. To let you resume a run, the game saves the course, positions of the ducks and obstacles, and current score on your device. Your best score, longest distance, sound and vibration preferences also stay on the device.",
+    "Starting a new run replaces the previous one. The game removes the saved run when it ends. Delete the app from your device to remove all local data, including records and settings.",
+    "If you email <a href=\"mailto:support@quackoslavsoft.ru\">support@quackoslavsoft.ru</a>, we use your email address and message to reply. You can also use this address to ask privacy questions or request deletion of our correspondence.",
+    "Quack Duck Caravan support",
+    "Third-party licenses"
   ]
 }
