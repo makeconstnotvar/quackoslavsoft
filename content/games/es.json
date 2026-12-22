@@ -18,7 +18,9 @@
     "solitaires": "Solitarios",
     "interface": "Idiomas del juego",
     "language_count": "{count} idiomas",
-    "free_ios": "Gratis para iPhone y iPad"
+    "free_ios": "Gratis para iPhone y iPad",
+    "ios_games": "Solitarios para iPhone y iPad",
+    "move": "Ejemplo de jugada"
   },
   "games": {
     "spider": {
@@ -46,7 +48,15 @@
         "Palos y dificultad",
         "Dos palos y combo ×2",
         "Seis barajas ilustradas"
-      ]
+      ],
+      "strategy": {
+        "heading": "¿Con cuántos palos conviene jugar al Spider?",
+        "paragraphs": [
+          "Un palo. Puedes mover cualquier secuencia descendente de una vez. Es una buena forma de practicar cómo vaciar columnas.",
+          "Dos palos. Sobre el 8♠ puedes colocar el 7♥ o el 7♠. Elige el 7♠ si quieres mover las dos cartas juntas después.",
+          "Cuatro palos. Reserva una columna vacía para separar secuencias de distintos palos. Si tienes el 7♥ sobre el 8♠, pásalo a esa columna para dejar sitio al 7♠."
+        ]
+      }
     },
     "durak": {
       "name": "Quack Durak",
@@ -115,7 +125,7 @@
       ]
     },
     "forty-thieves": {
-      "name": "Quack Cuarenta Ladrones",
+      "name": "Quack Cuarenta ladrones",
       "keyword": "solitario Cuarenta Ladrones",
       "card": "Ordena dos barajas en ocho bases con una sola pasada por el mazo.",
       "intro": "Quack Cuarenta Ladrones pone en juego 104 cartas. Reúne dos series completas de cada palo, del as al rey.",
@@ -125,7 +135,14 @@
       "rules": [
         "Entre columnas, mueve una sola carta por jugada. Colócala sobre la carta del mismo palo que tenga justo un valor más. En una columna vacía cabe cualquier carta.",
         "Voltea una carta del mazo cada vez. Puedes jugar la carta que esté arriba del descarte. El mazo se recorre una sola vez."
-      ]
+      ],
+      "alias": "Quack Cuarenta Ladrones",
+      "screens": [
+        "Tres ases libres",
+        "Dos ases para el 2♣"
+      ],
+      "move": "Sube el A♥ de la primera columna a una de las pilas de arriba. Coloca encima el 2♥ de la segunda columna. Así queda libre el 10♠.",
+      "title": "Solitario Cuarenta ladrones para iPhone y iPad | Quack Games"
     },
     "canfield": {
       "name": "Quack Canfield",
@@ -141,7 +158,7 @@
       ]
     },
     "tripeaks": {
-      "name": "Quack Tres Picos",
+      "name": "Quack Tres picos",
       "keyword": "solitario Tres Picos",
       "card": "Despeja tres picos enlazando cartas que difieren en un valor.",
       "intro": "Quack Tres Picos reparte 28 cartas en tres montículos. Para ganar, pasa todas esas cartas al descarte.",
@@ -151,7 +168,14 @@
       "rules": [
         "Retira una carta descubierta que tenga un valor más o un valor menos que la de arriba del descarte. El palo es indiferente.",
         "Cuando se acaben los movimientos, voltea otra carta del mazo. Solo hay una pasada, así que aprovecha las cadenas largas antes de robar."
-      ]
+      ],
+      "alias": "Quack Tres Picos",
+      "screens": [
+        "Dos seises y el 5♥ en la fila inferior",
+        "Un rey sobre un as"
+      ],
+      "move": "Pon el 5♥ sobre el 4♥. De los dos seises, elige el 6♣ que está justo a la derecha del cinco. Así se da la vuelta a la carta que tapaban entre los dos.",
+      "title": "Solitario Tres picos para iPhone y iPad | Quack Games"
     },
     "pyramid": {
       "name": "Quack Pirámide",
@@ -164,7 +188,13 @@
       "rules": [
         "Elige dos cartas libres que sumen trece. El as vale uno, la jota once y la reina doce. Puedes unir una carta de la pirámide con la de arriba del descarte.",
         "Para liberar una carta de la pirámide, retira las dos que la cubren. Cuando se acabe el mazo, puedes volver a pasar el descarte al mazo hasta dos veces."
-      ]
+      ],
+      "screens": [
+        "Parejas libres en la base",
+        "Una jota y un dos suman 13"
+      ],
+      "move": "Empareja las cartas de los extremos de la fila inferior, el 8♦ y el 5♣. Después junta el 2♦ con la J♦. Así quedan libres el 7♠ y el 9♣ de la fila superior.",
+      "title": "Solitario Pirámide para iPhone y iPad | Quack Games"
     },
     "montana": {
       "name": "Quack Montana",
@@ -193,17 +223,24 @@
       ]
     },
     "poker-square": {
-      "name": "Quack Cuadrado de Póker",
+      "name": "Quack Solitario de póquer",
       "keyword": "solitario de póker en cuadrícula",
       "card": "Coloca 25 cartas para puntuar con cinco filas y cinco columnas de póker.",
-      "intro": "En Quack Cuadrado de Póker, cada carta cuenta para dos manos. Llena la cuadrícula de cinco por cinco y suma al menos cien puntos.",
+      "intro": "En Quack Solitario de póquer, cada carta cuenta para dos manos. Llena la cuadrícula de cinco por cinco y suma al menos cien puntos.",
       "example": "Si tienes una fila que reúne corazones y una columna que contiene un nueve, coloca un nueve de corazones en su cruce si está libre.",
       "question": "¿Puede el as servir para una escalera en el Cuadrado de Póker?",
       "answer": "Sí. El as puede ir antes del dos o después del rey. Una escalera vale quince puntos y una escalera de color vale setenta y cinco.",
       "rules": [
         "Coloca la carta que aparece en cualquier casilla vacía. Cada fila y cada columna se evalúan como una mano de póker de cinco cartas.",
         "Solo puntúa la mejor combinación de cada línea. Un trío vale diez puntos, un color veinte y un full veinticinco."
-      ]
+      ],
+      "alias": "Quack Cuadrado de Póker",
+      "screens": [
+        "Dos casillas libres a la derecha",
+        "Cinco corazones valen 20 puntos"
+      ],
+      "move": "Coloca el 10♣ en la esquina inferior derecha. La doble pareja de reyes y seises de la última fila vale 5 puntos. Pasas de 21 a 26 puntos.",
+      "title": "Solitario de póquer para iPhone y iPad | Quack Games"
     },
     "accordion": {
       "name": "Quack Acordeón",
@@ -216,7 +253,13 @@
       "rules": [
         "Puedes saltar a la pila inmediata de la izquierda o a la tercera, dejando exactamente dos pilas entre ambas. Las dos cartas de arriba deben coincidir en palo o valor.",
         "Tras el movimiento, las cartas de la derecha se desplazan para cubrir el hueco. La carta que hayas movido queda arriba de la pila combinada."
-      ]
+      ],
+      "screens": [
+        "Cartas contiguas en filas distintas",
+        "Un siete y un tres del mismo palo"
+      ],
+      "move": "Mueve el 2♣ del principio de la segunda fila sobre el 8♣ del final de la primera. Son cartas contiguas. El 5♦ pasa a ocupar el primer lugar de la segunda fila.",
+      "title": "Solitario Acordeón para iPhone y iPad | Quack Games"
     },
     "la-belle-lucie": {
       "name": "Quack La Belle Lucie",
@@ -242,7 +285,13 @@
       "rules": [
         "Completa trece cartas en cada base, sin importar el palo. Si la suma supera trece, resta trece y sigue contando desde el as.",
         "Puedes dejar la carta del mazo en una de las cuatro columnas de apoyo. Más adelante solo podrás jugar la última carta de cada columna."
-      ]
+      ],
+      "screens": [
+        "Falta un nueve en la tercera pila",
+        "Del dos al cuatro de dos en dos"
+      ],
+      "move": "Lleva el 9♦ de la columna de la derecha al 6♠ de la tercera pila. Como esta pila avanza de tres en tres, ahora puedes colocar la Q♦ de la columna de al lado.",
+      "title": "Solitario Cálculo para iPhone y iPad | Quack Games"
     },
     "osmosis": {
       "name": "Quack Ósmosis",

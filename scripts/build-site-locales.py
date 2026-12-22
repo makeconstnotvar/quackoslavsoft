@@ -256,7 +256,7 @@ def add_featured_games(source, language):
         links.append(f'''          <li><a href="{game_path(language, slug)}">
             <img src="/games/media/{slug}.webp" alt="" width="58" height="58">
             <span><strong>{html.escape(game["name"])}</strong>{html.escape(game["card"])}</span>
-          </a>{store_link(language, slug, game["name"], compact=True)}</li>''')
+          </a>{store_link(language, slug, game["name"], source="home")}</li>''')
     schema = {
         '@context': 'https://schema.org', '@type': 'WebSite', '@id': ORIGIN + '/#website',
         'name': 'Quackoslav Software', 'alternateName': 'Крякослав Софт', 'url': ORIGIN + '/',

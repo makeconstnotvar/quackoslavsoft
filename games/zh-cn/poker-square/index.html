@@ -6,8 +6,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f4ec">
   <meta name="robots" content="max-image-preview:large">
-  <title>Quack 扑克方阵 · 玩法与技巧</title>
-  <meta name="description" content="把牌摆进 5×5 方格，让每张牌同时参与横向和纵向的组合。">
+  <title>扑克方阵玩法和技巧｜单人纸牌游戏 | Quack Games</title>
+  <meta name="description" content="扑克方阵每次给你一张牌，由你决定把它摆在哪一格。填满方阵后，横向五行和纵向五列各算一手牌。">
   <link rel="canonical" href="https://quackoslavsoft.ru/games/zh-cn/poker-square/">
   <link rel="alternate" hreflang="ru" href="https://quackoslavsoft.ru/games/poker-square/">
   <link rel="alternate" hreflang="en" href="https://quackoslavsoft.ru/games/en/poker-square/">
@@ -28,8 +28,8 @@
   <meta property="og:site_name" content="Quackoslav Software">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:url" content="https://quackoslavsoft.ru/games/zh-cn/poker-square/">
-  <meta property="og:title" content="Quack 扑克方阵 · 玩法与技巧">
-  <meta property="og:description" content="把牌摆进 5×5 方格，让每张牌同时参与横向和纵向的组合。">
+  <meta property="og:title" content="扑克方阵玩法和技巧｜单人纸牌游戏 | Quack Games">
+  <meta property="og:description" content="扑克方阵每次给你一张牌，由你决定把它摆在哪一格。填满方阵后，横向五行和纵向五列各算一手牌。">
   <meta property="og:image" content="https://quackoslavsoft.ru/games/media/poker-square.webp">
   <meta property="og:image:alt" content="Quack 扑克方阵">
   <meta name="twitter:card" content="summary">
@@ -57,9 +57,10 @@
       "fr",
       "de",
       "it",
-      "zh-Hans",
+      "tr",
+      "id",
       "ja",
-      "uk"
+      "zh-Hans"
     ],
     "publisher": {
       "@type": "Organization",
@@ -69,7 +70,14 @@
       "logo": "https://quackoslavsoft.ru/assets/quackoslav-logo.png",
       "email": "support@quackoslavsoft.ru"
     },
-    "alternateName": "Quack Poker Square"
+    "alternateName": [
+      "Quack Poker Squares"
+    ],
+    "screenshot": [
+      "https://quackoslavsoft.ru/games/media/zh-cn/poker-square-table.webp?v=cdbc7550417d",
+      "https://quackoslavsoft.ru/games/media/zh-cn/poker-square-rules.webp?v=4181c2512e94"
+    ],
+    "playMode": "https://schema.org/SinglePlayer"
   },
   "breadcrumb": {
     "@type": "BreadcrumbList",
@@ -87,6 +95,13 @@
         "item": "https://quackoslavsoft.ru/games/zh-cn/poker-square/"
       }
     ]
+  },
+  "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "contentUrl": "https://quackoslavsoft.ru/games/media/zh-cn/poker-square-table.webp?v=cdbc7550417d",
+    "caption": "右侧还剩两格",
+    "width": 804,
+    "height": 1743
   }
 }
   </script>
@@ -120,13 +135,30 @@
   <main class="container games-main" id="main">
     <article>
       <nav class="game-breadcrumb" aria-label="全部游戏"><a href="/games/zh-cn/">全部游戏</a></nav>
-      <header class="game-heading">
-        <div>
-          <h1>Quack 扑克方阵</h1>
+      <header class="showcase">
+        <div class="showcase-copy">
+          <div class="showcase-title">
+            <img class="game-cover" src="/games/media/poker-square.webp" alt="" width="320" height="320">
+            <h1>Quack 扑克方阵</h1>
+          </div>
           <p class="hero-lead">扑克方阵每次给你一张牌，由你决定把它摆在哪一格。填满方阵后，横向五行和纵向五列各算一手牌。</p>
-          <dl class="game-facts"><dt>应用支持的语言</dt><dd>10 种语言</dd></dl>
+          <div class="game-actions"><a class="button button-quiet" href="#game-rules">游戏规则</a></div>
+          <dl class="game-facts"><dt>应用支持的语言</dt><dd>11 种语言</dd></dl>
         </div>
-        <img class="game-cover" src="/games/media/poker-square.webp" alt="" width="320" height="320">
+        <div class="screen-pair">
+          <figure>
+            <a href="/games/media/zh-cn/poker-square-table.webp?v=cdbc7550417d"><img class="game-screen" src="/games/media/zh-cn/poker-square-table.webp?v=cdbc7550417d" alt="Quack 扑克方阵 · 右侧还剩两格" width="804" height="1743" fetchpriority="high"></a>
+            <figcaption>右侧还剩两格</figcaption>
+          </figure>
+          <figure>
+            <a href="/games/media/zh-cn/poker-square-rules.webp?v=4181c2512e94"><img class="game-screen" src="/games/media/zh-cn/poker-square-rules.webp?v=4181c2512e94" alt="Quack 扑克方阵 · 五张红桃得 20 分" width="804" height="1743" decoding="async"></a>
+            <figcaption>五张红桃得 20 分</figcaption>
+          </figure>
+        </div>
+        <section class="illustrated-tip" aria-labelledby="game-tip">
+          <h2 id="game-tip">走法示例</h2>
+          <p>把 10♣ 放在右下角。最下面一行有一对 K 和一对 6，两对得 5 分。总分从 21 分升到 26 分。</p>
+        </section>
       </header>
       <div class="game-guide">
         <div class="game-prose">
@@ -137,8 +169,8 @@
             <li>每条线只计其中最高的牌型。摆满 25 张牌且总分达到 100 就能过关。</li>
             </ol>
           </section>
-          <section aria-labelledby="game-tip">
-            <h2 id="game-tip">实用技巧</h2>
+          <section aria-labelledby="game-tactics">
+            <h2 id="game-tactics">实用技巧</h2>
             <p>翻到红桃 9 时，看看哪一行在凑红桃、哪一列已有一张 9。如果交叉的格子还空着，这一步就能兼顾同花和对子。</p>
           </section>
           <section aria-labelledby="game-question">
@@ -160,7 +192,7 @@
         <li>
           <a class="game-row" href="/games/zh-cn/calculation/">
             <img src="/games/media/calculation.webp" alt="" width="72" height="72" loading="lazy">
-            <div><h3>Quack 计算接龙</h3><p>分别按 1、2、3、4 的步长接牌，凑满四个收牌堆。</p></div>
+            <div><h3>Quack 算术接龙</h3><p>分别按 1、2、3、4 的步长接牌，凑满四个收牌堆。</p></div>
           </a>
         </li>
         <li>

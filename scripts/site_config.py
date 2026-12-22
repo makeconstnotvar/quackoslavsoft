@@ -29,6 +29,13 @@ ROUTES = {
     'solitaire-privacy': ('games', 'solitaire/privacy'),
 }
 FEATURED = ('spider', 'durak')
+SCREENS = {
+    'spider': ('table', 'menu', 'combo', 'cards'),
+    'durak': ('attack', 'opponents', 'defense', 'decks'),
+    **{slug: ('table', 'rules') for slug in (
+        'tripeaks', 'pyramid', 'forty-thieves', 'poker-square', 'accordion', 'calculation',
+    )},
+}
 APP_STORE_IDS = {
     'spider': '6843645378',
     'durak': '6843645181',
@@ -51,13 +58,13 @@ def store_page(slug):
     return f'https://apps.apple.com/app/id{APP_STORE_IDS[slug]}'
 
 
-def store_link(locale, slug, name, *, compact=False):
+def store_link(locale, slug, name, *, source):
     app_id = store_id(locale, slug)
     if not app_id:
         return ''
-    campaign = slug.replace('-', '_') + '_site'
+    campaign = slug.replace('-', '_') + '_' + source
     url = f'https://apps.apple.com/app/apple-store/id{app_id}?pt=129492543&ct={campaign}&mt=8'
-    style = 'store-link' if compact else 'button button-primary'
+    style = 'button button-primary' if source == 'game' else 'store-link'
     return f'<a class="{style}" href="{escape(url)}" aria-label="{escape(name)} · App Store">App Store</a>'
 
 

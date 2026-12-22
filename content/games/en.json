@@ -11,13 +11,15 @@
     "solitaire": "Solitaire",
     "card_game": "Card game",
     "related": "More card games",
-    "catalog_title": "Card games and solitaire",
-    "catalog_intro": "Explore fifteen solitaire games and play classic Durak against the computer. Pick a game to see its rules and an example move.",
+    "catalog_title": "Ad-free card games and solitaire",
+    "catalog_intro": "Play Spider Solitaire or Durak offline. Find a game for iPhone or iPad, or learn the rules with step-by-step examples.",
     "catalog_description": "The Quack Games catalog covers Spider, Klondike, Durak, and more. Learn the rules of each card game, with example moves and playing tips.",
-    "solitaires": "More solitaire games",
+    "solitaires": "More solitaire rules",
     "interface": "App languages",
     "language_count": "{count} languages",
-    "free_ios": "Free for iPhone and iPad"
+    "free_ios": "Free for iPhone and iPad",
+    "ios_games": "Solitaire for iPhone and iPad",
+    "move": "Example move"
   },
   "games": {
     "spider": {
@@ -44,7 +46,15 @@
         "Suit and difficulty settings",
         "Two suits with a 2× combo",
         "Six illustrated decks"
-      ]
+      ],
+      "strategy": {
+        "heading": "Should you play Spider Solitaire with one, two or four suits?",
+        "paragraphs": [
+          "One suit. You can move any descending run as a unit. Start here to practise clearing columns.",
+          "Two suits. Both the 7♥ and the 7♠ fit on the 8♠. Pick the 7♠ if you want to move the two cards together later.",
+          "Four suits. Keep a column empty to split mixed runs. For example, move the 7♥ off the 8♠ into the empty column to make room for the 7♠."
+        ]
+      }
     },
     "durak": {
       "name": "Quack Durak",
@@ -58,7 +68,7 @@
       "example": "In the first screenshot your opponent covered the jack of hearts with a king. You can now throw in either king in your hand. Diamonds are trumps, so throw in the king of spades and keep the king of diamonds for defense.",
       "question": "Who attacks next in Durak?",
       "answer": "If the defender has beaten every card when the attacker ends the round, the defender attacks next. If the defender picks up the cards, the same attacker goes again. The previous attacker draws first, then the defender, until each has six cards or the stock runs out.",
-      "title": "Durak card game against the computer – rules and strategy | Quack Games",
+      "title": "Durak card game offline with no ads for iPhone and iPad | Quack Games",
       "feature_title": "Controls and card designs",
       "features": [
         "Tap a card, flick it up or drag it onto the table. Even after a big pickup, your whole hand stays in view. Choose from six illustrated decks and nine card backs. Each suit has its own cast of kings, queens and jacks.",
@@ -112,7 +122,7 @@
       "answer": "The whole deck is dealt to the columns at the start. Find a move for the group above a face-down card to turn that card over."
     },
     "tripeaks": {
-      "name": "Quack TriPeaks Solitaire",
+      "name": "Quack TriPeaks",
       "card": "Clear three peaks by playing cards one rank above or below the top of the waste.",
       "intro": "TriPeaks starts with 28 cards on the board. Each card you clear becomes the next rank to play against and may open a path to the cards above it.",
       "rules": [
@@ -122,10 +132,17 @@
       ],
       "example": "If the waste shows a seven and a six, an eight, and a nine are exposed, start with the eight. Then you can play the nine.",
       "question": "Can I play a king on an ace in TriPeaks?",
-      "answer": "Yes. Aces connect kings and twos. After a king, you can also play a queen."
+      "answer": "Yes. Aces connect kings and twos. After a king, you can also play a queen.",
+      "alias": "Quack TriPeaks Solitaire",
+      "screens": [
+        "Two sixes and the 5♥ in the bottom row",
+        "Playing a king on an ace"
+      ],
+      "move": "Play the 5♥ on the 4♥. Of the two sixes, pick the 6♣ just to the right of the five. This turns over the card they were both covering.",
+      "title": "TriPeaks Solitaire for iPhone and iPad | Quack Games"
     },
     "pyramid": {
-      "name": "Quack Pyramid Solitaire",
+      "name": "Quack Pyramid",
       "card": "Match cards that add up to 13 and remove kings on their own.",
       "intro": "The Pyramid deal has 28 cards on the board and 24 in the stock. To win, remove all 52 cards, including the ones outside the pyramid.",
       "rules": [
@@ -135,7 +152,14 @@
       ],
       "example": "If the waste shows an ace and both a queen and an ace are free in the pyramid, pair the queen with the ace from the waste to expose the card underneath.",
       "question": "What pairs with a king in Pyramid Solitaire?",
-      "answer": "A king is already worth 13. Remove it on its own as soon as it is available."
+      "answer": "A king is already worth 13. Remove it on its own as soon as it is available.",
+      "alias": "Quack Pyramid Solitaire",
+      "screens": [
+        "Available pairs at the base",
+        "A jack and a two make 13"
+      ],
+      "move": "Pair the cards at the ends of the bottom row, the 8♦ and the 5♣. Then match the 2♦ with the J♦. This uncovers the 7♠ and 9♣ in the next row.",
+      "title": "Pyramid Solitaire for iPhone and iPad | Quack Games"
     },
     "montana": {
       "name": "Quack Montana Solitaire",
@@ -161,7 +185,13 @@
       ],
       "example": "If two copies of a jack fit on a foundation, pick the one that uncovers a useful card or clears a column.",
       "question": "Can you go through the stock twice in Forty Thieves?",
-      "answer": "You get one pass through the stock. After the last card, you can still play from the columns and the top of the waste."
+      "answer": "You get one pass through the stock. After the last card, you can still play from the columns and the top of the waste.",
+      "screens": [
+        "Three exposed aces",
+        "Two aces for the 2♣"
+      ],
+      "move": "Move the A♥ from the first column to a foundation. Put the 2♥ from the second column on top of it. This frees the 10♠.",
+      "title": "Forty Thieves Solitaire for iPhone and iPad | Quack Games"
     },
     "canfield": {
       "name": "Quack Canfield Solitaire",
@@ -190,7 +220,7 @@
       "answer": "Yes. Two cards of the same rank can be removed if their cells touch at a corner."
     },
     "poker-square": {
-      "name": "Quack Poker Square",
+      "name": "Quack Poker Squares",
       "card": "Fill a five-by-five grid to make strong poker hands across rows and columns.",
       "intro": "A single card affects two hands in Poker Square. Fill all 25 spaces and score at least 100 points across the five rows and five columns.",
       "rules": [
@@ -200,10 +230,17 @@
       ],
       "example": "If you draw the nine of hearts, find a row built around hearts and a column that already has a nine. Their intersection could help both hands.",
       "question": "How much are the strongest hands worth in Poker Square?",
-      "answer": "A flush earns 20 points, a full house 25, four of a kind 50, a straight flush 75, and a royal flush 100."
+      "answer": "A flush earns 20 points, a full house 25, four of a kind 50, a straight flush 75, and a royal flush 100.",
+      "alias": "Quack Poker Square",
+      "screens": [
+        "Two empty spaces on the right",
+        "Five hearts worth 20 points"
+      ],
+      "move": "Place the 10♣ in the bottom right corner. The two pairs in the bottom row, kings and sixes, score 5 points. Your score goes from 21 to 26.",
+      "title": "Poker Squares for iPhone and iPad | Quack Games"
     },
     "accordion": {
-      "name": "Quack Accordion Solitaire",
+      "name": "Quack Accordion",
       "card": "Compress a line of 52 cards into one pile by matching ranks or suits.",
       "intro": "Accordion deals the whole deck face up in one continuous line, even when the display wraps it into rows. Each move changes the spacing and the available matches.",
       "rules": [
@@ -213,7 +250,14 @@
       ],
       "example": "If two fours have exactly two piles between them, you can move the right-hand four onto the left-hand four.",
       "question": "Can a move cross from one row to another in Accordion?",
-      "answer": "Yes. The last pile in one row and the first pile in the next are neighbors in the same continuous line."
+      "answer": "Yes. The last pile in one row and the first pile in the next are neighbors in the same continuous line.",
+      "alias": "Quack Accordion Solitaire",
+      "screens": [
+        "Neighbors across a row break",
+        "A seven and a three of the same suit"
+      ],
+      "move": "Move the 2♣ at the start of the second row onto the 8♣ at the end of the first. They count as neighbors. The 5♦ slides into the first spot in the second row.",
+      "title": "Accordion Solitaire for iPhone and iPad | Quack Games"
     },
     "la-belle-lucie": {
       "name": "Quack La Belle Lucie",
@@ -229,7 +273,7 @@
       "answer": "The foundations stay in place. Cards still in the fans are shuffled and dealt again in groups of up to three. You can redeal twice."
     },
     "calculation": {
-      "name": "Quack Calculation Solitaire",
+      "name": "Quack Calculation",
       "card": "Build four sequences using steps of one, two, three, and four.",
       "intro": "In Calculation, ranks follow arithmetic steps. Each foundation has its own step and accepts cards of any suit.",
       "rules": [
@@ -239,7 +283,14 @@
       ],
       "example": "If the first foundation shows a four and a holding column ends in a seven, put a six on that seven. When the five appears, all three can follow in order.",
       "question": "What follows a queen on the foundation that goes up by two?",
-      "answer": "An ace. The queen is 12, and adding two makes 14. Subtract 13 to get 1."
+      "answer": "An ace. The queen is 12, and adding two makes 14. Subtract 13 to get 1.",
+      "alias": "Quack Calculation Solitaire",
+      "screens": [
+        "The third pile needs a nine",
+        "Counting by twos from two to four"
+      ],
+      "move": "Place the 9♦ from the rightmost column on the 6♠ in the third pile. Count up three more ranks and you can add the Q♦ from the neighboring column.",
+      "title": "Calculation Solitaire for iPhone and iPad | Quack Games"
     },
     "osmosis": {
       "name": "Quack Osmosis Solitaire",

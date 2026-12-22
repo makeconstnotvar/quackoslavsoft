@@ -18,7 +18,9 @@
     "solitaires": "Jogos de paciência",
     "interface": "Idiomas do jogo",
     "language_count": "{count} idiomas",
-    "free_ios": "Grátis para iPhone e iPad"
+    "free_ios": "Grátis para iPhone e iPad",
+    "ios_games": "Paciências para iPhone e iPad",
+    "move": "Exemplo de jogada"
   },
   "games": {
     "spider": {
@@ -46,7 +48,15 @@
         "Naipes e dificuldade",
         "Dois naipes e combo de 2×",
         "Seis baralhos ilustrados"
-      ]
+      ],
+      "strategy": {
+        "heading": "Com quantos naipes jogar Paciência Spider?",
+        "paragraphs": [
+          "Um naipe. Você pode mover qualquer sequência decrescente de uma só vez. É um bom jeito de aprender a esvaziar colunas.",
+          "Dois naipes. Tanto o 7♥ quanto o 7♠ cabem sobre o 8♠. Escolha o 7♠ se quiser mover as duas cartas juntas depois.",
+          "Quatro naipes. Reserve uma coluna vazia para separar sequências de naipes diferentes. Leve o 7♥ que está sobre o 8♠ para essa coluna e abra espaço para o 7♠."
+        ]
+      }
     },
     "durak": {
       "name": "Quack Durak",
@@ -125,7 +135,13 @@
       "rules": [
         "Entre colunas, mova uma carta por vez. Coloque-a sobre a carta do mesmo naipe de valor imediatamente superior. Uma coluna vazia aceita qualquer carta.",
         "Vire uma carta do monte por vez. A carta do topo do descarte pode ser jogada. Você só pode percorrer o monte uma vez."
-      ]
+      ],
+      "screens": [
+        "Três ases livres",
+        "Dois ases para o 2♣"
+      ],
+      "move": "Leve o A♥ da primeira coluna para uma das bases. Coloque o 2♥ da segunda coluna sobre ele. Assim, o 10♠ fica livre.",
+      "title": "Paciência Quarenta Ladrões para iPhone e iPad | Quack Games"
     },
     "canfield": {
       "name": "Quack Canfield",
@@ -151,7 +167,13 @@
       "rules": [
         "Retire uma carta visível que esteja um valor acima ou abaixo da carta do topo do descarte. O naipe pode ser qualquer um.",
         "Quando os movimentos acabarem, vire outra carta do monte. Como só dá para passar pelo monte uma vez, aproveite as sequências longas antes de comprar."
-      ]
+      ],
+      "screens": [
+        "5♥ ao lado do 6♣",
+        "Um rei sobre um ás"
+      ],
+      "move": "Jogue o 5♥ sobre o 4♥. Agora escolha o 6♣ logo à direita do cinco. A carta que os dois cobriam vira para cima.",
+      "title": "Paciência Três Picos para iPhone e iPad | Quack Games"
     },
     "pyramid": {
       "name": "Quack Pirâmide",
@@ -164,7 +186,13 @@
       "rules": [
         "Escolha duas cartas livres que somem treze. O ás vale um, o valete onze e a dama doze. Uma carta da pirâmide pode formar par com a do topo do descarte.",
         "Para liberar uma carta da pirâmide, retire as duas que estão sobre ela. Quando o monte acabar, você pode virar o descarte para passar por ele de novo. Dá para fazer isso duas vezes."
-      ]
+      ],
+      "screens": [
+        "Pares livres na base da pirâmide",
+        "Um valete e um dois somam 13"
+      ],
+      "move": "Junte as cartas das pontas da fileira de baixo, o 8♦ e o 5♣. Depois, forme um par com o 2♦ e o J♦. Isso libera o 7♠ e o 9♣ na fileira de cima.",
+      "title": "Paciência Pirâmide para iPhone e iPad | Quack Games"
     },
     "montana": {
       "name": "Quack Montana",
@@ -193,17 +221,24 @@
       ]
     },
     "poker-square": {
-      "name": "Quack Pôquer Quadrado",
+      "name": "Quack Quadrado de Pôquer",
       "keyword": "paciência Pôquer Quadrado",
       "card": "Coloque 25 cartas para pontuar em cinco linhas e cinco colunas de pôquer.",
-      "intro": "No Quack Pôquer Quadrado, cada carta conta para duas mãos. Preencha um tabuleiro de cinco por cinco e some pelo menos cem pontos.",
+      "intro": "No Quack Quadrado de Pôquer, cada carta conta para duas mãos. Preencha um tabuleiro de cinco por cinco e some pelo menos cem pontos.",
       "example": "Se você já junta copas em uma linha e tem um nove em uma coluna, coloque o nove de copas no cruzamento, se a casa estiver livre.",
       "question": "O ás pode entrar em uma sequência no Pôquer Quadrado?",
       "answer": "Sim. O ás pode aparecer antes do dois ou depois do rei. Uma sequência vale quinze pontos. Uma sequência do mesmo naipe vale setenta e cinco.",
       "rules": [
         "Ponha a carta aberta em qualquer casa vazia. Cada linha e cada coluna formam uma mão de pôquer de cinco cartas.",
         "Só vale a melhor combinação de cada linha ou coluna. Uma trinca vale dez pontos, um flush vale vinte e um full house vale vinte e cinco."
-      ]
+      ],
+      "alias": "Quack Pôquer Quadrado",
+      "screens": [
+        "Duas casas vazias à direita",
+        "Cinco cartas de copas valem 20 pontos"
+      ],
+      "move": "Coloque o 10♣ no canto inferior direito. A última linha rende 5 pontos pelos dois pares de cartas, reis e seis. O placar passa de 21 para 26.",
+      "title": "Paciência Quadrado de Pôquer para iPhone e iPad | Quack Games"
     },
     "accordion": {
       "name": "Quack Acordeão",
@@ -216,7 +251,13 @@
       "rules": [
         "Mova uma pilha para a vizinha à esquerda ou para a terceira à esquerda, pulando exatamente duas pilhas. As cartas do topo da origem e do destino precisam ter o mesmo naipe ou valor.",
         "Depois da jogada, as cartas da direita ocupam o espaço livre. A carta que você moveu fica no topo da pilha resultante."
-      ]
+      ],
+      "screens": [
+        "Vizinhas em fileiras diferentes",
+        "Um sete e um três do mesmo naipe"
+      ],
+      "move": "Mova o 2♣ do início da segunda fileira para cima do 8♣ no fim da primeira. As duas cartas são vizinhas. O 5♦ passa a abrir a segunda fileira.",
+      "title": "Paciência Acordeão para iPhone e iPad | Quack Games"
     },
     "la-belle-lucie": {
       "name": "Quack La Belle Lucie",
@@ -242,7 +283,13 @@
       "rules": [
         "Complete 13 cartas em cada base, de qualquer naipe. Se a soma passar de treze, subtraia treze para voltar ao início da contagem.",
         "Você pode guardar uma carta do monte em uma das quatro colunas de apoio. Mais tarde, só a carta do topo de cada coluna pode seguir para uma base."
-      ]
+      ],
+      "screens": [
+        "A terceira pilha pede um nove",
+        "Do dois ao quatro de dois em dois"
+      ],
+      "move": "Leve o 9♦ da coluna da direita até o 6♠ da terceira pilha. Como essa pilha avança de três em três, você já pode jogar a Q♦ da coluna ao lado.",
+      "title": "Paciência Cálculo para iPhone e iPad | Quack Games"
     },
     "osmosis": {
       "name": "Quack Osmose",

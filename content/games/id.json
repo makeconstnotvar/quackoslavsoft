@@ -17,7 +17,9 @@
     "solitaires": "Permainan solitaire lainnya",
     "interface": "Bahasa aplikasi",
     "language_count": "{count} bahasa",
-    "free_ios": "Gratis untuk iPhone dan iPad"
+    "free_ios": "Gratis untuk iPhone dan iPad",
+    "ios_games": "Solitaire untuk iPhone dan iPad",
+    "move": "Contoh langkah"
   },
   "games": {
     "spider": {
@@ -44,7 +46,15 @@
         "Jenis kartu dan tingkat kesulitan",
         "Dua jenis kartu dan kombo 2×",
         "Enam desain kartu"
-      ]
+      ],
+      "strategy": {
+        "heading": "Berapa jenis kartu yang sebaiknya dipilih di Spider Solitaire?",
+        "paragraphs": [
+          "Satu jenis. Kamu bisa memindahkan seluruh urutan menurun sekaligus. Mulai di sini untuk belajar mengosongkan kolom.",
+          "Dua jenis. Kamu bisa menaruh 7♥ atau 7♠ di atas 8♠. Pilih 7♠ jika nanti kamu ingin memindahkan kedua kartu itu bersamaan.",
+          "Empat jenis. Sisakan satu kolom kosong untuk memisahkan urutan yang terdiri dari beberapa jenis kartu. Misalnya, pindahkan 7♥ dari atas 8♠ ke kolom kosong agar ada tempat untuk 7♠."
+        ]
+      }
     },
     "durak": {
       "name": "Quack Durak",
@@ -122,7 +132,13 @@
       ],
       "example": "Kartu teratas buangan adalah tujuh. Jika enam, delapan, dan sembilan terbuka di meja, mainkan delapan lebih dulu. Setelah itu, kamu bisa memainkan sembilan.",
       "question": "Bisakah raja diletakkan di atas as dalam Tiga Puncak?",
-      "answer": "Bisa. Setelah as, kamu bisa memainkan raja atau dua. Setelah raja, kamu juga bisa memainkan ratu."
+      "answer": "Bisa. Setelah as, kamu bisa memainkan raja atau dua. Setelah raja, kamu juga bisa memainkan ratu.",
+      "screens": [
+        "Dua kartu enam dan 5♥ di baris bawah",
+        "Raja di atas as"
+      ],
+      "move": "Letakkan 5♥ di atas 4♥. Dari dua kartu enam, pilih 6♣ tepat di sebelah kanan 5♥. Kartu yang tertutup oleh keduanya akan terbuka.",
+      "title": "Solitaire Tiga Puncak untuk iPhone dan iPad | Quack Games"
     },
     "pyramid": {
       "name": "Quack Piramida",
@@ -135,7 +151,13 @@
       ],
       "example": "Kartu teratas buangan adalah as. Di piramida, ada ratu dan as yang bisa dimainkan. Pasangkan ratu dengan as dari buangan agar kartu di bawah as itu terbuka.",
       "question": "Apa pasangan raja di Solitaire Piramida?",
-      "answer": "Raja sudah bernilai 13. Begitu bisa dimainkan, langsung singkirkan raja tanpa pasangan."
+      "answer": "Raja sudah bernilai 13. Begitu bisa dimainkan, langsung singkirkan raja tanpa pasangan.",
+      "screens": [
+        "Pasangan di dasar piramida",
+        "Jack dan dua berjumlah 13"
+      ],
+      "move": "Pasangkan 8♦ dan 5♣ di kedua ujung baris paling bawah. Lalu pasangkan 2♦ dengan J♦. Sekarang 7♠ dan 9♣ di baris atasnya terbuka.",
+      "title": "Solitaire Piramida untuk iPhone dan iPad | Quack Games"
     },
     "montana": {
       "name": "Quack Montana",
@@ -161,7 +183,13 @@
       ],
       "example": "Jika ada dua jack yang sama dan keduanya cocok di tumpukan tujuan, pilih yang bisa membuka kartu yang kamu butuhkan atau mengosongkan satu kolom.",
       "question": "Bisakah tumpukan ambil dibuka dua kali di Empat Puluh Pencuri?",
-      "answer": "Tumpukan ambil hanya bisa dibuka satu kali dari awal hingga akhir. Setelah kartu terakhir dibuka, kamu masih bisa memainkan kartu dari kolom dan kartu teratas buangan."
+      "answer": "Tumpukan ambil hanya bisa dibuka satu kali dari awal hingga akhir. Setelah kartu terakhir dibuka, kamu masih bisa memainkan kartu dari kolom dan kartu teratas buangan.",
+      "screens": [
+        "Tiga as siap dimainkan",
+        "Dua pilihan as untuk 2♣"
+      ],
+      "move": "Pindahkan A♥ dari kolom pertama ke salah satu tumpukan tujuan. Taruh 2♥ dari kolom kedua di atasnya. Kartu 10♠ di bawahnya kini terbuka.",
+      "title": "Solitaire Empat Puluh Pencuri untuk iPhone dan iPad | Quack Games"
     },
     "canfield": {
       "name": "Quack Canfield",
@@ -200,7 +228,13 @@
       ],
       "example": "Jika mendapat sembilan hati, cari baris yang berisi kartu hati dan kolom yang sudah berisi sembilan. Petak di perpotongannya bisa memperkuat kedua kombinasi.",
       "question": "Berapa nilai kombinasi terkuat di Poker Solitaire?",
-      "answer": "Flush bernilai 20 poin, full house 25, four of a kind 50, straight flush 75, dan royal flush 100."
+      "answer": "Flush bernilai 20 poin, full house 25, four of a kind 50, straight flush 75, dan royal flush 100.",
+      "screens": [
+        "Dua petak kosong di sebelah kanan",
+        "Lima kartu hati bernilai 20 poin"
+      ],
+      "move": "Letakkan 10♣ di sudut kanan bawah. Sepasang raja dan sepasang enam di baris terbawah bernilai 5 poin. Skormu naik dari 21 menjadi 26.",
+      "title": "Poker Solitaire untuk iPhone dan iPad | Quack Games"
     },
     "accordion": {
       "name": "Quack Akordeon",
@@ -213,7 +247,13 @@
       ],
       "example": "Jika dua kartu empat dipisahkan oleh tepat dua tumpukan, pindahkan empat di kanan ke atas empat di kiri.",
       "question": "Bisakah saya memindahkan kartu ke baris lain di Akordeon?",
-      "answer": "Bisa. Tumpukan terakhir di satu baris dan tumpukan pertama di baris berikutnya bersebelahan dalam satu deretan panjang."
+      "answer": "Bisa. Tumpukan terakhir di satu baris dan tumpukan pertama di baris berikutnya bersebelahan dalam satu deretan panjang.",
+      "screens": [
+        "Kartu bersebelahan di dua baris",
+        "Tujuh dan tiga dengan jenis yang sama"
+      ],
+      "move": "Pindahkan 2♣ di awal baris kedua ke atas 8♣ di ujung baris pertama. Kedua kartu itu dihitung berdampingan. Kini 5♦ bergeser ke awal baris kedua.",
+      "title": "Solitaire Akordeon untuk iPhone dan iPad | Quack Games"
     },
     "la-belle-lucie": {
       "name": "Quack La Belle Lucie",
@@ -239,7 +279,13 @@
       ],
       "example": "Kartu teratas di tumpukan tujuan pertama adalah empat, dan ada tujuh di ujung kolom sementara. Taruh enam di atas tujuh. Saat lima muncul, mainkan lima, enam, dan tujuh secara berurutan.",
       "question": "Kartu apa yang mengikuti ratu di tumpukan yang nilainya naik dua tingkat?",
-      "answer": "As. Nilai ratu adalah 12. Jika ditambah 2, hasilnya 14. Kurangi 14 dengan 13 untuk mendapatkan 1."
+      "answer": "As. Nilai ratu adalah 12. Jika ditambah 2, hasilnya 14. Kurangi 14 dengan 13 untuk mendapatkan 1.",
+      "screens": [
+        "Tumpukan ketiga menunggu kartu sembilan",
+        "Dari dua ke empat dengan menambah dua"
+      ],
+      "move": "Pindahkan 9♦ dari kolom paling kanan ke atas 6♠ di tumpukan ketiga. Nilai kartu di tumpukan ini naik tiga setiap langkah, jadi kamu bisa langsung memainkan Q♦ dari kolom sebelah.",
+      "title": "Solitaire Kalkulasi untuk iPhone dan iPad | Quack Games"
     },
     "osmosis": {
       "name": "Quack Osmosis",

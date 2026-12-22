@@ -20,16 +20,28 @@
   <url><loc>https://quackoslavsoft.ru/games/klondike/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/freecell/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/yukon/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/tripeaks/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/pyramid/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/tripeaks/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/tripeaks-table.webp?v=85bb9c81b2f7</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/tripeaks-rules.webp?v=e01e117df9a1</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/pyramid/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/pyramid-table.webp?v=99e3a31ef732</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/pyramid-rules.webp?v=fe488c8c63fd</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/montana/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/forty-thieves/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/forty-thieves/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/forty-thieves-table.webp?v=c4d59d63cf38</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/forty-thieves-rules.webp?v=daffc62f6ce8</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/canfield/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/monte-carlo/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/poker-square/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/accordion/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/poker-square/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/poker-square-table.webp?v=1633f4eacb90</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/poker-square-rules.webp?v=d9a37f1d7f76</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/accordion/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/accordion-table.webp?v=e51d1e627530</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/accordion-rules.webp?v=9bad32afcd0f</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/la-belle-lucie/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/calculation/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/calculation/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/calculation-table.webp?v=1a1da68d77a2</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/calculation-rules.webp?v=b429607cd157</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/osmosis/</loc></url>
   <url><loc>https://quackoslavsoft.ru/en/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/en/</loc></url>
@@ -51,16 +63,28 @@
   <url><loc>https://quackoslavsoft.ru/games/en/klondike/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/en/freecell/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/en/yukon/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/tripeaks/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/pyramid/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/en/tripeaks/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/tripeaks-table.webp?v=c830e9690774</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/tripeaks-rules.webp?v=39361516d4ab</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/en/pyramid/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/pyramid-table.webp?v=0c575b44ec7b</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/pyramid-rules.webp?v=30afd0e16d4a</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/en/montana/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/forty-thieves/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/en/forty-thieves/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/forty-thieves-table.webp?v=46fc4296437c</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/forty-thieves-rules.webp?v=88c829438bb1</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/en/canfield/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/en/monte-carlo/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/poker-square/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/accordion/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/en/poker-square/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/poker-square-table.webp?v=dd900dbb2749</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/poker-square-rules.webp?v=3d8a9608432b</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/en/accordion/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/accordion-table.webp?v=c96d7fea151e</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/accordion-rules.webp?v=c7dc14352229</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/en/la-belle-lucie/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/calculation/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/en/calculation/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/calculation-table.webp?v=7150a93c2b89</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/calculation-rules.webp?v=33faae3aa20b</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/en/osmosis/</loc></url>
   <url><loc>https://quackoslavsoft.ru/es/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/es/</loc></url>
@@ -82,16 +106,28 @@
   <url><loc>https://quackoslavsoft.ru/games/es/klondike/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/es/freecell/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/es/yukon/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/tripeaks/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/pyramid/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/es/tripeaks/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/tripeaks-table.webp?v=1d495fa04b34</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/tripeaks-rules.webp?v=162914b100bd</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/es/pyramid/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/pyramid-table.webp?v=87823834bcc9</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/pyramid-rules.webp?v=918bbacbc8b6</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/es/montana/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/forty-thieves/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/es/forty-thieves/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/forty-thieves-table.webp?v=13cb49ac3c1c</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/forty-thieves-rules.webp?v=e3049c69be6b</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/es/canfield/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/es/monte-carlo/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/poker-square/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/accordion/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/es/poker-square/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/poker-square-table.webp?v=c3298eba33b7</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/poker-square-rules.webp?v=06f88c97cd62</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/es/accordion/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/accordion-table.webp?v=b68afd7ff45f</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/accordion-rules.webp?v=e0fae92f1fb4</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/es/la-belle-lucie/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/calculation/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/es/calculation/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/calculation-table.webp?v=8d16cbfe9ed3</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/calculation-rules.webp?v=77df1af3a1da</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/es/osmosis/</loc></url>
   <url><loc>https://quackoslavsoft.ru/pt-br/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/pt-br/</loc></url>
@@ -113,16 +149,28 @@
   <url><loc>https://quackoslavsoft.ru/games/pt-br/klondike/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/pt-br/freecell/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/pt-br/yukon/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/tripeaks/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/pyramid/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/tripeaks/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/tripeaks-table.webp?v=3c4cd483b829</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/tripeaks-rules.webp?v=9d69fc39f325</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/pyramid/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/pyramid-table.webp?v=cdbf22ed549b</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/pyramid-rules.webp?v=91ac84075e44</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/pt-br/montana/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/forty-thieves/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/forty-thieves/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/forty-thieves-table.webp?v=454b1dc6483f</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/forty-thieves-rules.webp?v=391fb261456b</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/pt-br/canfield/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/pt-br/monte-carlo/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/poker-square/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/accordion/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/poker-square/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/poker-square-table.webp?v=37960e8d3261</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/poker-square-rules.webp?v=739e233a0711</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/accordion/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/accordion-table.webp?v=5fb4019e2df6</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/accordion-rules.webp?v=b0db4f263a4c</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/pt-br/la-belle-lucie/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/calculation/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/calculation/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/calculation-table.webp?v=4f7e64a9ddcb</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/calculation-rules.webp?v=1add946e9c9c</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/pt-br/osmosis/</loc></url>
   <url><loc>https://quackoslavsoft.ru/fr/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/fr/</loc></url>
@@ -144,16 +192,28 @@
   <url><loc>https://quackoslavsoft.ru/games/fr/klondike/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/fr/freecell/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/fr/yukon/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/tripeaks/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/pyramid/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/fr/tripeaks/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/tripeaks-table.webp?v=475063a61921</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/tripeaks-rules.webp?v=9f7ce565e6cf</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/fr/pyramid/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/pyramid-table.webp?v=20eeab54c079</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/pyramid-rules.webp?v=7cccbcbf43bc</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/fr/montana/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/forty-thieves/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/fr/forty-thieves/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/forty-thieves-table.webp?v=d0a778fd9a23</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/forty-thieves-rules.webp?v=e79a0f21f15e</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/fr/canfield/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/fr/monte-carlo/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/poker-square/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/accordion/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/fr/poker-square/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/poker-square-table.webp?v=cc1da43e6d6c</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/poker-square-rules.webp?v=61b15e8fb597</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/fr/accordion/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/accordion-table.webp?v=7ff5be6e5967</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/accordion-rules.webp?v=87098138c960</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/fr/la-belle-lucie/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/calculation/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/fr/calculation/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/calculation-table.webp?v=fc256a3c3d35</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/calculation-rules.webp?v=79fba661481f</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/fr/osmosis/</loc></url>
   <url><loc>https://quackoslavsoft.ru/de/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/de/</loc></url>
@@ -175,16 +235,28 @@
   <url><loc>https://quackoslavsoft.ru/games/de/klondike/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/de/freecell/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/de/yukon/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/tripeaks/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/pyramid/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/de/tripeaks/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/tripeaks-table.webp?v=d28f1613753b</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/tripeaks-rules.webp?v=b247b1cbcf1a</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/de/pyramid/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/pyramid-table.webp?v=a9776ed68bc0</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/pyramid-rules.webp?v=8e66ecbabb49</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/de/montana/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/forty-thieves/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/de/forty-thieves/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/forty-thieves-table.webp?v=d52594a502ee</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/forty-thieves-rules.webp?v=d1627ed6c2ff</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/de/canfield/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/de/monte-carlo/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/poker-square/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/accordion/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/de/poker-square/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/poker-square-table.webp?v=38775b413ee6</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/poker-square-rules.webp?v=234b23f703cb</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/de/accordion/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/accordion-table.webp?v=b2ebe8cb6d8f</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/accordion-rules.webp?v=ed6587d32aec</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/de/la-belle-lucie/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/calculation/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/de/calculation/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/calculation-table.webp?v=8648debaf06f</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/calculation-rules.webp?v=92acd918a4fa</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/de/osmosis/</loc></url>
   <url><loc>https://quackoslavsoft.ru/it/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/it/</loc></url>
@@ -206,16 +278,28 @@
   <url><loc>https://quackoslavsoft.ru/games/it/klondike/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/it/freecell/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/it/yukon/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/it/tripeaks/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/it/pyramid/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/tripeaks/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/tripeaks-table.webp?v=8ae098f3ec12</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/tripeaks-rules.webp?v=28b2cda39796</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/pyramid/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/pyramid-table.webp?v=65234326ba90</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/pyramid-rules.webp?v=41c68574eb14</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/it/montana/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/it/forty-thieves/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/forty-thieves/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/forty-thieves-table.webp?v=a94a21005891</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/forty-thieves-rules.webp?v=ee1af05428e7</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/it/canfield/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/it/monte-carlo/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/it/poker-square/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/it/accordion/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/poker-square/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/poker-square-table.webp?v=5e16e91ca260</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/poker-square-rules.webp?v=c443d764e1f5</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/accordion/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/accordion-table.webp?v=f359bb46145a</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/accordion-rules.webp?v=72156c56acc3</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/it/la-belle-lucie/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/it/calculation/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/calculation/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/calculation-table.webp?v=a50965a5c025</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/calculation-rules.webp?v=6223211c9dcd</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/it/osmosis/</loc></url>
   <url><loc>https://quackoslavsoft.ru/tr/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/tr/</loc></url>
@@ -237,16 +321,28 @@
   <url><loc>https://quackoslavsoft.ru/games/tr/klondike/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/tr/freecell/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/tr/yukon/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/tr/tripeaks/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/tr/pyramid/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/tripeaks/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/tripeaks-table.webp?v=584e369d9523</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/tripeaks-rules.webp?v=a99ffd27b736</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/pyramid/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/pyramid-table.webp?v=56210e7fd1f4</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/pyramid-rules.webp?v=431c221cf823</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/tr/montana/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/tr/forty-thieves/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/forty-thieves/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/forty-thieves-table.webp?v=040c4540309d</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/forty-thieves-rules.webp?v=51f5413428a5</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/tr/canfield/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/tr/monte-carlo/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/tr/poker-square/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/tr/accordion/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/poker-square/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/poker-square-table.webp?v=ce3ee93a1b15</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/poker-square-rules.webp?v=8bcb4d914bdb</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/accordion/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/accordion-table.webp?v=d1095e605b33</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/accordion-rules.webp?v=c7e47ae30acd</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/tr/la-belle-lucie/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/tr/calculation/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/calculation/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/calculation-table.webp?v=4bd9f9ea89d7</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/calculation-rules.webp?v=75e41ebe2d59</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/tr/osmosis/</loc></url>
   <url><loc>https://quackoslavsoft.ru/id/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/id/</loc></url>
@@ -268,16 +364,28 @@
   <url><loc>https://quackoslavsoft.ru/games/id/klondike/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/id/freecell/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/id/yukon/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/id/tripeaks/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/id/pyramid/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/tripeaks/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/tripeaks-table.webp?v=7526fbb5b0af</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/tripeaks-rules.webp?v=1f257cf52abf</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/pyramid/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/pyramid-table.webp?v=5c7227b9bd52</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/pyramid-rules.webp?v=d1e4722560f0</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/id/montana/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/id/forty-thieves/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/forty-thieves/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/forty-thieves-table.webp?v=2057aa8c7e79</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/forty-thieves-rules.webp?v=af55d28b5e15</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/id/canfield/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/id/monte-carlo/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/id/poker-square/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/id/accordion/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/poker-square/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/poker-square-table.webp?v=6a336196868c</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/poker-square-rules.webp?v=e13343a616bc</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/accordion/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/accordion-table.webp?v=84b5b75263f6</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/accordion-rules.webp?v=63522dd0b675</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/id/la-belle-lucie/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/id/calculation/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/calculation/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/calculation-table.webp?v=26a3b1afcc21</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/calculation-rules.webp?v=3498c24329ff</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/id/osmosis/</loc></url>
   <url><loc>https://quackoslavsoft.ru/zh-cn/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/zh-cn/</loc></url>
@@ -299,16 +407,28 @@
   <url><loc>https://quackoslavsoft.ru/games/zh-cn/klondike/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/zh-cn/freecell/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/zh-cn/yukon/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/tripeaks/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/pyramid/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/tripeaks/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/tripeaks-table.webp?v=972ac3423d00</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/tripeaks-rules.webp?v=e5c46740cedb</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/pyramid/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/pyramid-table.webp?v=6d24481bd7ab</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/pyramid-rules.webp?v=0130703b6964</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/zh-cn/montana/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/forty-thieves/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/forty-thieves/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/forty-thieves-table.webp?v=e732ed0cb7ca</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/forty-thieves-rules.webp?v=1fa7f3ae905b</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/zh-cn/canfield/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/zh-cn/monte-carlo/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/poker-square/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/accordion/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/poker-square/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/poker-square-table.webp?v=cdbc7550417d</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/poker-square-rules.webp?v=4181c2512e94</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/accordion/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/accordion-table.webp?v=de70650706c7</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/accordion-rules.webp?v=47a49defbdfa</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/zh-cn/la-belle-lucie/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/calculation/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/calculation/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/calculation-table.webp?v=23b2e1ea4421</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/calculation-rules.webp?v=4f113970531b</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/zh-cn/osmosis/</loc></url>
   <url><loc>https://quackoslavsoft.ru/ja/</loc></url>
   <url><loc>https://quackoslavsoft.ru/quack-shift/ja/</loc></url>
@@ -330,15 +450,27 @@
   <url><loc>https://quackoslavsoft.ru/games/ja/klondike/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/ja/freecell/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/ja/yukon/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/tripeaks/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/pyramid/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/ja/tripeaks/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/tripeaks-table.webp?v=4989052ec95d</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/tripeaks-rules.webp?v=76858ffcc4ec</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/ja/pyramid/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/pyramid-table.webp?v=bd405d232840</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/pyramid-rules.webp?v=c493597ad92d</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/ja/montana/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/forty-thieves/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/ja/forty-thieves/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/forty-thieves-table.webp?v=6ac261897991</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/forty-thieves-rules.webp?v=70f61242a2fd</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/ja/canfield/</loc></url>
   <url><loc>https://quackoslavsoft.ru/games/ja/monte-carlo/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/poker-square/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/accordion/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/ja/poker-square/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/poker-square-table.webp?v=da771d4b8214</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/poker-square-rules.webp?v=23eb2eb10e41</image:loc></image:image></url>
+  <url><loc>https://quackoslavsoft.ru/games/ja/accordion/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/accordion-table.webp?v=6abc119ae3b3</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/accordion-rules.webp?v=82c749d9c01b</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/ja/la-belle-lucie/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/calculation/</loc></url>
+  <url><loc>https://quackoslavsoft.ru/games/ja/calculation/</loc>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/calculation-table.webp?v=6e4e007f5176</image:loc></image:image>
+    <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/calculation-rules.webp?v=1b1f0df97015</image:loc></image:image></url>
   <url><loc>https://quackoslavsoft.ru/games/ja/osmosis/</loc></url>
 </urlset>

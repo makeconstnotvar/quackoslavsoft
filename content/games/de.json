@@ -18,7 +18,9 @@
     "solitaires": "Weitere Patiencen",
     "interface": "Sprache der Spieloberfläche",
     "language_count": "{count} Sprachen",
-    "free_ios": "Kostenlos für iPhone und iPad"
+    "free_ios": "Kostenlos für iPhone und iPad",
+    "ios_games": "Patiencen für iPhone und iPad",
+    "move": "Beispielzug"
   },
   "games": {
     "spider": {
@@ -46,7 +48,15 @@
         "Farben und Schwierigkeit",
         "Zwei Farben, Kombo ×2",
         "Sechs Kartendesigns"
-      ]
+      ],
+      "strategy": {
+        "heading": "Mit wie vielen Farben spielt man Spider-Solitär?",
+        "paragraphs": [
+          "Eine Farbe. Du kannst jede absteigende Folge auf einmal verschieben. So übst du, Spalten freizuspielen.",
+          "Zwei Farben. Auf die 8♠ passen sowohl die 7♥ als auch die 7♠. Wähle die 7♠, wenn du beide Karten später zusammen verschieben möchtest.",
+          "Vier Farben. Halte eine Spalte frei, um gemischte Folgen zu trennen. Liegt die 7♥ auf der 8♠, kannst du sie in die freie Spalte legen und so Platz für die 7♠ schaffen."
+        ]
+      }
     },
     "durak": {
       "name": "Quack Durak",
@@ -129,7 +139,13 @@
       ],
       "example": "Auf eine Sieben passen eine Sechs und eine Acht. Liegt die Neun ebenfalls frei, beginne mit der Acht und spiele danach die Neun.",
       "question": "Welche Karten passen auf ein Ass?",
-      "answer": "Sowohl die Zwei als auch der König passen auf ein Ass. Dadurch kann eine Folge am Übergang zwischen König und Ass weiterlaufen."
+      "answer": "Sowohl die Zwei als auch der König passen auf ein Ass. Dadurch kann eine Folge am Übergang zwischen König und Ass weiterlaufen.",
+      "screens": [
+        "Zwei Sechsen und die 5♥ ganz unten",
+        "König auf Ass"
+      ],
+      "move": "Lege die 5♥ auf die 4♥. Wähle von den beiden Sechsen die 6♣ direkt rechts neben der Fünf. Jetzt wird die Karte darunter aufgedeckt.",
+      "title": "TriPeaks – Solitär für iPhone und iPad | Quack Games"
     },
     "pyramid": {
       "name": "Quack Pyramide",
@@ -143,7 +159,13 @@
       ],
       "example": "Liegt ein Ass auf der Ablage und sind in der Pyramide ein Ass und eine Dame frei, verbinde die Dame mit dem Ass auf der Ablage. Das deckt die nächste Karte des Stapels auf.",
       "question": "Wie entferne ich einen König?",
-      "answer": "Wähle einen freien König einzeln aus. Das gilt auch für den König oben auf der Ablage."
+      "answer": "Wähle einen freien König einzeln aus. Das gilt auch für den König oben auf der Ablage.",
+      "screens": [
+        "Freie Paare am Fuß der Pyramide",
+        "Bube und Zwei ergeben 13"
+      ],
+      "move": "Nimm die beiden äußeren Karten der untersten Reihe als Paar weg, die 8♦ und die 5♣. Kombiniere dann die 2♦ mit dem J♦. So liegen die 7♠ und die 9♣ in der Reihe darüber frei.",
+      "title": "Pyramide – Solitär für iPhone und iPad | Quack Games"
     },
     "montana": {
       "name": "Quack Montana",
@@ -171,7 +193,13 @@
       ],
       "example": "Wenn beide Kopien derselben Karte auf einen Zielstapel passen, spiele diejenige, unter der du eine dringend benötigte Karte freilegst.",
       "question": "Darf ich eine fertig gelegte Folge zusammen verschieben?",
-      "answer": "Du kannst nur eine Karte pro Zug verschieben. Eine zusammenhängende Folge musst du Karte für Karte auflösen."
+      "answer": "Du kannst nur eine Karte pro Zug verschieben. Eine zusammenhängende Folge musst du Karte für Karte auflösen.",
+      "screens": [
+        "Drei freie Asse",
+        "Zwei passende Asse für die 2♣"
+      ],
+      "move": "Lege das A♥ aus der ersten Spalte auf einen Grundstapel. Lege die 2♥ aus der zweiten Spalte darauf. Damit wird die 10♠ frei.",
+      "title": "Vierzig Räuber – Solitär für iPhone und iPad | Quack Games"
     },
     "canfield": {
       "name": "Quack Canfield",
@@ -213,7 +241,13 @@
       ],
       "example": "Hast du vier Pik-Karten in einer Zeile, halte das letzte Feld für eine fünfte Pik-Karte frei. Lege andere Karten so ab, dass sie in ihren Spalten Paare bilden können.",
       "question": "Spielt die Reihenfolge der Karten bei einer Straße eine Rolle?",
-      "answer": "Die Karten dürfen in beliebiger Reihenfolge liegen. Ihre fünf Ränge müssen aufeinanderfolgen. Das Ass kann vor der Zwei oder nach dem König stehen."
+      "answer": "Die Karten dürfen in beliebiger Reihenfolge liegen. Ihre fünf Ränge müssen aufeinanderfolgen. Das Ass kann vor der Zwei oder nach dem König stehen.",
+      "screens": [
+        "Zwei freie Felder rechts",
+        "Fünf Herzen bringen 20 Punkte"
+      ],
+      "move": "Setze die 10♣ in die rechte untere Ecke. Die beiden Paare aus Königen und Sechsen in der untersten Reihe bringen 5 Punkte. Dein Punktestand steigt von 21 auf 26.",
+      "title": "Poker-Quadrat – Solitär für iPhone und iPad | Quack Games"
     },
     "accordion": {
       "name": "Quack Akkordeon",
@@ -227,7 +261,13 @@
       ],
       "example": "Liegen drei Stapel zwischen zwei Karten derselben Farbe, suche einen Zug, der einen der mittleren Stapel aus der Lücke entfernt. Dann ist der Sprung über zwei Stapel möglich.",
       "question": "Kann ich auch nach rechts stapeln?",
-      "answer": "Du kannst nur nach links stapeln, entweder zum direkten Nachbarn oder drei Plätze weiter."
+      "answer": "Du kannst nur nach links stapeln, entweder zum direkten Nachbarn oder drei Plätze weiter.",
+      "screens": [
+        "Zwei Nachbarn in verschiedenen Zeilen",
+        "Sieben und Drei in Herz"
+      ],
+      "move": "Ziehe die 2♣ vom Anfang der zweiten Zeile auf die 8♣ am Ende der ersten. Die Karten liegen direkt nebeneinander. Die 5♦ rückt an den Anfang der zweiten Zeile.",
+      "title": "Akkordeon – Solitär für iPhone und iPad | Quack Games"
     },
     "la-belle-lucie": {
       "name": "Quack La Belle Lucie",
@@ -255,7 +295,13 @@
       ],
       "example": "Alle vier Folgen enden mit einem König. Kommt ein König früh, lege ihn in eine freie Spalte. So kannst du Karten, die du früher brauchst, darauf ablegen.",
       "question": "Welche Karte folgt bei der Schrittweite zwei auf eine Dame?",
-      "answer": "Auf die Dame mit dem Wert zwölf folgt ein Ass. Zwölf plus zwei ergibt 14. Nach dem Abziehen von 13 bleibt eins."
+      "answer": "Auf die Dame mit dem Wert zwölf folgt ein Ass. Zwölf plus zwei ergibt 14. Nach dem Abziehen von 13 bleibt eins.",
+      "screens": [
+        "Eine Neun für den dritten Stapel",
+        "Von der Zwei zur Vier in Zweierschritten"
+      ],
+      "move": "Lege die 9♦ aus der rechten Spalte auf die 6♠ im dritten Stapel. Hier geht es in Dreierschritten weiter, also passt als Nächstes die Q♦ aus der Nachbarspalte.",
+      "title": "Calculation – Solitär für iPhone und iPad | Quack Games"
     },
     "osmosis": {
       "name": "Quack Osmosis",

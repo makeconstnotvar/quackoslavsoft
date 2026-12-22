@@ -18,7 +18,9 @@
     "solitaires": "D’autres solitaires",
     "interface": "Langues du jeu",
     "language_count": "{count} langues",
-    "free_ios": "Gratuit sur iPhone et iPad"
+    "free_ios": "Gratuit sur iPhone et iPad",
+    "ios_games": "Solitaires pour iPhone et iPad",
+    "move": "Exemple de coup"
   },
   "games": {
     "spider": {
@@ -46,7 +48,15 @@
         "Couleurs et difficulté",
         "Deux couleurs et combo ×2",
         "Six jeux illustrés"
-      ]
+      ],
+      "strategy": {
+        "heading": "Combien de couleurs choisir au Spider ?",
+        "paragraphs": [
+          "Une couleur. Vous pouvez déplacer toute suite décroissante en bloc. C’est l’idéal pour apprendre à libérer des colonnes.",
+          "Deux couleurs. Le 7♥ et le 7♠ peuvent tous les deux se poser sur le 8♠. Choisissez le 7♠ pour pouvoir ensuite déplacer les deux cartes ensemble.",
+          "Quatre couleurs. Gardez une colonne vide pour séparer les suites de couleurs différentes. Par exemple, déplacez le 7♥ posé sur le 8♠ vers cette colonne afin de faire place au 7♠."
+        ]
+      }
     },
     "durak": {
       "name": "Quack Dourak",
@@ -115,7 +125,7 @@
       "answer": "Toutes les cartes sont déjà dans les colonnes. Pour retourner une carte cachée, déplacez le groupe qui la recouvre."
     },
     "tripeaks": {
-      "name": "Quack TriPeaks",
+      "name": "Quack Trois Pics",
       "card": "Videz les trois sommets en jouant au rang juste au-dessus ou au-dessous de la défausse.",
       "intro": "Dans TriPeaks, 28 cartes forment trois sommets. Chaque carte jouée devient le point de départ du coup suivant et peut en dégager une autre.",
       "rules": [
@@ -125,7 +135,14 @@
       ],
       "example": "La défausse montre un sept. Si un six, un huit et un neuf sont libres, jouez le huit pour pouvoir enchaîner avec le neuf.",
       "question": "Peut-on jouer un roi sur un as ?",
-      "answer": "Oui. L’as peut être suivi d’un roi ou d’un deux. Sur un roi, on peut aussi poser une dame."
+      "answer": "Oui. L’as peut être suivi d’un roi ou d’un deux. Sur un roi, on peut aussi poser une dame.",
+      "alias": "Quack TriPeaks",
+      "screens": [
+        "Deux six et le 5♥ en bas du tableau",
+        "Un roi sur un as"
+      ],
+      "move": "Posez le 5♥ sur le 4♥. Des deux six, choisissez le 6♣ juste à droite du cinq. La carte cachée sous le cinq et le six se retourne.",
+      "title": "Solitaire Trois Pics sur iPhone et iPad | Quack Games"
     },
     "pyramid": {
       "name": "Quack Pyramide",
@@ -138,7 +155,13 @@
       ],
       "example": "Si la défausse montre un as et que la dame est libre, utilisez l’as de la défausse pour accéder à la carte suivante.",
       "question": "Quelle carte faut-il associer au roi ?",
-      "answer": "Le roi vaut déjà 13. Vous pouvez le retirer seul dès qu’il est accessible."
+      "answer": "Le roi vaut déjà 13. Vous pouvez le retirer seul dès qu’il est accessible.",
+      "screens": [
+        "Paires libres à la base de la pyramide",
+        "Un valet et un deux font 13"
+      ],
+      "move": "Associez le 8♦ et le 5♣ aux deux extrémités de la rangée du bas. Réunissez ensuite le 2♦ et le J♦. Vous dégagez ainsi le 7♠ et le 9♣ de la rangée supérieure.",
+      "title": "Solitaire Pyramide sur iPhone et iPad | Quack Games"
     },
     "montana": {
       "name": "Quack Montana",
@@ -154,7 +177,7 @@
       "answer": "Les suites correctes qui commencent par un deux restent en place, avec un trou juste après chacune. Le reste est mélangé. Vous pouvez redistribuer deux fois."
     },
     "forty-thieves": {
-      "name": "Quack Les Quarante Voleurs",
+      "name": "Quack Quarante voleurs",
       "card": "Répartissez deux jeux de cartes en huit piles avec un seul passage dans la pioche.",
       "intro": "Les Quarante Voleurs se jouent avec 104 cartes. Chacune des quatre couleurs remplit deux piles, de l’as au roi.",
       "rules": [
@@ -164,7 +187,14 @@
       ],
       "example": "Si les deux valets identiques peuvent rejoindre leur pile, choisissez celui qui dégage une carte utile ou libère une colonne.",
       "question": "Peut-on reprendre la pioche depuis le début ?",
-      "answer": "Vous disposez d’un seul passage. Une fois la pioche épuisée, il reste possible de jouer depuis les colonnes et le dessus de la défausse."
+      "answer": "Vous disposez d’un seul passage. Une fois la pioche épuisée, il reste possible de jouer depuis les colonnes et le dessus de la défausse.",
+      "alias": "Quack Les Quarante Voleurs",
+      "screens": [
+        "Trois as disponibles",
+        "Deux as pour le 2♣"
+      ],
+      "move": "Placez l’A♥ de la première colonne sur une pile du haut. Posez dessus le 2♥ de la deuxième colonne. Vous libérez ainsi le 10♠.",
+      "title": "Solitaire Quarante voleurs sur iPhone et iPad | Quack Games"
     },
     "canfield": {
       "name": "Quack Canfield",
@@ -193,7 +223,7 @@
       "answer": "Oui. Deux cartes de même rang forment une paire si leurs cases se touchent par un coin."
     },
     "poker-square": {
-      "name": "Quack Carré de poker",
+      "name": "Quack Poker solitaire",
       "card": "Remplissez une grille de cinq cases sur cinq pour former des mains de poker en ligne et en colonne.",
       "intro": "Au Carré de poker, chaque carte compte dans deux mains. Une fois les 25 cases remplies, le total des cinq lignes et des cinq colonnes doit atteindre 100 points.",
       "rules": [
@@ -203,7 +233,14 @@
       ],
       "example": "Un neuf de cœur peut compléter une couleur en ligne et créer une paire dans une colonne qui contient déjà un neuf. Cherchez leur point de croisement.",
       "question": "Combien valent les meilleures combinaisons ?",
-      "answer": "Une couleur vaut 20 points, un full 25, un carré 50, une quinte flush 75 et une quinte flush royale 100."
+      "answer": "Une couleur vaut 20 points, un full 25, un carré 50, une quinte flush 75 et une quinte flush royale 100.",
+      "alias": "Quack Carré de poker",
+      "screens": [
+        "Deux cases libres à droite",
+        "Cinq cœurs valent 20 points"
+      ],
+      "move": "Placez le 10♣ en bas à droite. La double paire de rois et de six de la dernière ligne rapporte 5 points. Votre score passe de 21 à 26.",
+      "title": "Poker solitaire sur iPhone et iPad | Quack Games"
     },
     "accordion": {
       "name": "Quack Accordéon",
@@ -216,7 +253,13 @@
       ],
       "example": "Si deux quatre sont séparés par exactement deux piles, posez le quatre de droite sur celui de gauche.",
       "question": "Peut-on faire un saut d’une rangée à l’autre ?",
-      "answer": "Oui. La fin d’une rangée et le début de la suivante se touchent dans la ligne de jeu."
+      "answer": "Oui. La fin d’une rangée et le début de la suivante se touchent dans la ligne de jeu.",
+      "screens": [
+        "Deux cartes voisines sur deux lignes",
+        "Un sept et un trois de la même couleur"
+      ],
+      "move": "Déplacez le 2♣ du début de la deuxième ligne sur le 8♣ à la fin de la première. Ces deux cartes se suivent. Le 5♦ passe en tête de la deuxième ligne.",
+      "title": "Solitaire Accordéon sur iPhone et iPad | Quack Games"
     },
     "la-belle-lucie": {
       "name": "Quack La Belle Lucie",
@@ -242,7 +285,13 @@
       ],
       "example": "Si la première pile montre un quatre et qu’une colonne se termine par un sept, posez un six sur ce sept. Dès que le cinq sort, vous pourrez enchaîner les trois cartes.",
       "question": "Que joue-t-on après une dame dans la pile qui avance de deux ?",
-      "answer": "Un as. La dame vaut 12 et 12 plus 2 donne 14. En retranchant 13, il reste 1."
+      "answer": "Un as. La dame vaut 12 et 12 plus 2 donne 14. En retranchant 13, il reste 1.",
+      "screens": [
+        "Un neuf attendu sur la troisième pile",
+        "Du deux au quatre par pas de deux"
+      ],
+      "move": "Posez le 9♦ de la colonne de droite sur le 6♠ de la troisième pile. Cette pile progresse de trois en trois. Vous pouvez donc y ajouter la Q♦ de la colonne voisine.",
+      "title": "Solitaire Calcul sur iPhone et iPad | Quack Games"
     },
     "osmosis": {
       "name": "Quack Osmose",

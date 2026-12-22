@@ -17,11 +17,13 @@
     "solitaires": "Diğer solitaire oyunları",
     "interface": "Uygulama dilleri",
     "language_count": "{count} dil",
-    "free_ios": "iPhone ve iPad için ücretsiz"
+    "free_ios": "iPhone ve iPad için ücretsiz",
+    "ios_games": "iPhone ve iPad için solitaire oyunları",
+    "move": "Örnek hamle"
   },
   "games": {
     "spider": {
-      "name": "Quack Örümcek Solitaire",
+      "name": "Quack Örümcek",
       "card": "Bir, iki veya dört kart türüyle oyna. Papazdan asa doğru sekiz dizi tamamla.",
       "intro": "İki desteyle klasik Örümcek Solitaire’i çevrimdışı ve reklamsız oyna. Bir, iki veya dört kart türü ve üç zorluk seviyesinden birini seç. Her dağılımın bir çözümü var.",
       "rules": [
@@ -44,7 +46,16 @@
         "Kart türü sayısı ve zorluk",
         "İki türle 2× kombo",
         "Altı farklı deste"
-      ]
+      ],
+      "strategy": {
+        "heading": "Örümcek Solitaire’de kaç kart türü seçmeli?",
+        "paragraphs": [
+          "Tek tür. Azalan sıradaki her diziyi tek hamlede taşıyabilirsin. Sütunları boşaltmayı öğrenmek için buradan başla.",
+          "İki tür. 8♠ üzerine hem 7♥ hem de 7♠ koyabilirsin. Daha sonra iki kartı birlikte taşımak istiyorsan 7♠ seç.",
+          "Dört tür. Farklı türlerdeki kartları ayırmak için bir sütunu boş tut. Örneğin 8♠ üzerindeki 7♥ kartını boş sütuna taşıyarak 7♠ için yer açabilirsin."
+        ]
+      },
+      "alias": "Quack Örümcek Solitaire"
     },
     "durak": {
       "name": "Quack Durak",
@@ -122,7 +133,13 @@
       ],
       "example": "Iskartada yedili, masada ise açık bir altılı, sekizli ve dokuzlu varsa önce sekizliyi oyna. Böylece ardından dokuzluyu da oynayabilirsin.",
       "question": "Üç Tepe’de asın üzerine papaz koyabilir miyim?",
-      "answer": "Evet. Asın üzerine papaz veya ikili koyabilirsin. Papazdan sonra da as ya da kız oynayabilirsin."
+      "answer": "Evet. Asın üzerine papaz veya ikili koyabilirsin. Papazdan sonra da as ya da kız oynayabilirsin.",
+      "screens": [
+        "Alt sıradaki iki altılı ve 5♥",
+        "Asın üstüne papaz"
+      ],
+      "move": "4♥ üzerine 5♥ koy. İki altılı arasından beşlinin hemen sağındaki 6♣ kartını seç. Böylece ikisinin örttüğü kart açılır.",
+      "title": "Üç Tepe Solitaire · iPhone ve iPad | Quack Games"
     },
     "pyramid": {
       "name": "Quack Piramit",
@@ -135,7 +152,13 @@
       ],
       "example": "Iskartada bir as, piramitte de açık bir kız ve bir as varsa kızı ıskartadaki asla eşleştir. Böylece ıskartada alttaki kart açılır.",
       "question": "Piramit’te papaz hangi kartla eşleşir?",
-      "answer": "Papazın kendi değeri zaten 13’tür. Üzeri açılınca tek başına kaldırabilirsin."
+      "answer": "Papazın kendi değeri zaten 13’tür. Üzeri açılınca tek başına kaldırabilirsin.",
+      "screens": [
+        "Piramidin tabanındaki açık çiftler",
+        "Vale ile ikilinin toplamı 13"
+      ],
+      "move": "Alt sıranın iki ucundaki 8♦ ile 5♣ kartlarını eşleştir. Sonra 2♦ ile J♦ kartlarını kaldır. Bir üst sıradaki 7♠ ve 9♣ açığa çıkar.",
+      "title": "Piramit Solitaire · iPhone ve iPad | Quack Games"
     },
     "montana": {
       "name": "Quack Montana",
@@ -161,7 +184,13 @@
       ],
       "example": "Aynı hedef yığınına koyabileceğin iki vale varsa işe yarar bir kartı açacak veya bir sütunu boşaltacak olanı seç.",
       "question": "Kırk Haramiler’de çekme destesini iki kez dolaşabilir miyim?",
-      "answer": "Çekme destesini bir kez dolaşabilirsin. Son kartı açtıktan sonra da sütunlardaki kartları ve ıskartanın en üstündeki kartı oynayabilirsin."
+      "answer": "Çekme destesini bir kez dolaşabilirsin. Son kartı açtıktan sonra da sütunlardaki kartları ve ıskartanın en üstündeki kartı oynayabilirsin.",
+      "screens": [
+        "Üç açık as",
+        "2♣ için iki farklı as"
+      ],
+      "move": "İlk sütundaki A♥ kartını üstteki hedef yığınlarından birine taşı. Üzerine ikinci sütundaki 2♥ kartını koy. Böylece 10♠ açığa çıkar.",
+      "title": "Kırk Haramiler Solitaire · iPhone ve iPad | Quack Games"
     },
     "canfield": {
       "name": "Quack Canfield",
@@ -200,7 +229,13 @@
       ],
       "example": "Kupa dokuzlusunu çektiğinde kupa topladığın bir sıra ve içinde dokuzlu olan bir sütun ara. Kesiştikleri kareye oynarsan iki eli de güçlendirebilirsin.",
       "question": "Poker Karesi’nde en güçlü eller kaç puan getirir?",
-      "answer": "Floş 20, ful 25, kare 50, sıralı floş 75 ve floş royal 100 puan getirir."
+      "answer": "Floş 20, ful 25, kare 50, sıralı floş 75 ve floş royal 100 puan getirir.",
+      "screens": [
+        "Sağda iki boş kare",
+        "Beş kupa 20 puan getirir"
+      ],
+      "move": "10♣ kartını sağ alt köşeye yerleştir. Alt sıradaki papaz çifti ile altılı çifti birlikte 5 puan getirir. Puanın 21’den 26’ya çıkar.",
+      "title": "Poker Karesi Solitaire · iPhone ve iPad | Quack Games"
     },
     "accordion": {
       "name": "Quack Akordeon",
@@ -213,7 +248,13 @@
       ],
       "example": "İki dörtlünün arasında tam iki yığın varsa sağdaki dörtlüyü soldaki dörtlünün üzerine taşıyabilirsin.",
       "question": "Akordeon’da bir sıradan diğerine hamle yapabilir miyim?",
-      "answer": "Evet. Bir sıranın son yığınıyla sonraki sıranın ilk yığını aynı dizide yan yana sayılır."
+      "answer": "Evet. Bir sıranın son yığınıyla sonraki sıranın ilk yığını aynı dizide yan yana sayılır.",
+      "screens": [
+        "Farklı sıralarda iki komşu kart",
+        "Aynı türden bir yedili ve bir üçlü"
+      ],
+      "move": "İkinci sıranın başındaki 2♣ kartını ilk sıranın sonundaki 8♣ kartının üzerine taşı. Bu iki kart yan yana sayılır. İkinci sıranın başına 5♦ gelir.",
+      "title": "Akordeon Solitaire · iPhone ve iPad | Quack Games"
     },
     "la-belle-lucie": {
       "name": "Quack La Belle Lucie",
@@ -239,7 +280,13 @@
       ],
       "example": "İlk hedef yığınının üstünde dörtlü, geçici bir sütunun sonunda da yedili varsa altılıyı yedilinin üzerine koy. Beşli geldiğinde önce onu, ardından altılıyı ve yediliyi oynayabilirsin.",
       "question": "İkişer artan hedef yığınında kızdan sonra ne gelir?",
-      "answer": "As gelir. Kızın değeri 12’dir. İki ekleyince 14 olur. 13 çıkarınca geriye 1 kalır."
+      "answer": "As gelir. Kızın değeri 12’dir. İki ekleyince 14 olur. 13 çıkarınca geriye 1 kalır.",
+      "screens": [
+        "Üçüncü yığına bir dokuzlu gerekiyor",
+        "İkişer artışla ikiliden dörtlüye"
+      ],
+      "move": "Sağ sütundaki 9♦ kartını üçüncü yığındaki 6♠ kartının üzerine koy. Bu yığında değerler üçer arttığı için şimdi yan sütundaki Q♦ kartını oynayabilirsin.",
+      "title": "Hesap Solitaire · iPhone ve iPad | Quack Games"
     },
     "osmosis": {
       "name": "Quack Ozmoz",

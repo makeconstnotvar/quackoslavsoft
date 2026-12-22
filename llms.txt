@@ -4,8 +4,8 @@
 
 ## Games catalogs and localized rules
 
-- [Карточные игры и пасьянсы (Русский)](https://quackoslavsoft.ru/games/)
-- [Card games and solitaire (English)](https://quackoslavsoft.ru/games/en/)
+- [Карточные игры и пасьянсы без рекламы (Русский)](https://quackoslavsoft.ru/games/)
+- [Ad-free card games and solitaire (English)](https://quackoslavsoft.ru/games/en/)
 - [Juegos de cartas y solitarios (Español)](https://quackoslavsoft.ru/games/es/)
 - [Jogos de cartas e paciências (Português (Brasil))](https://quackoslavsoft.ru/games/pt-br/)
 - [Jeux de cartes et solitaires (Français)](https://quackoslavsoft.ru/games/fr/)
@@ -28,6 +28,12 @@ Earn points for uncovering cards, linking cards of the same suit and completing 
 Each win adds 0.1 to the multiplier for your next game, up to 2×. You can replay a deal three times per streak in total. The first replay costs 10% of your saved points, the second 20% and the third 35%.
 Winning the same deal after one, two or three replays earns 80%, 60% or 40% of its usual reward, respectively.
 
+Should you play Spider Solitaire with one, two or four suits?
+
+One suit. You can move any descending run as a unit. Start here to practise clearing columns.
+Two suits. Both the 7♥ and the 7♠ fit on the 8♠. Pick the 7♠ if you want to move the two cards together later.
+Four suits. Keep a column empty to split mixed runs. For example, move the 7♥ off the 8♠ into the empty column to make room for the 7♠.
+
 - [Quack Spider Solitaire on the App Store](https://apps.apple.com/app/id6843645378)
 - [Quack Паук (Русский)](https://quackoslavsoft.ru/games/spider/)
 - [Quack Spider Solitaire (English)](https://quackoslavsoft.ru/games/en/spider/)
@@ -36,7 +42,7 @@ Winning the same deal after one, two or three replays earns 80%, 60% or 40% of i
 - [Quack Spider (Français)](https://quackoslavsoft.ru/games/fr/spider/)
 - [Quack Spider-Solitär (Deutsch)](https://quackoslavsoft.ru/games/de/spider/)
 - [Quack Spider (Italiano)](https://quackoslavsoft.ru/games/it/spider/)
-- [Quack Örümcek Solitaire (Türkçe)](https://quackoslavsoft.ru/games/tr/spider/)
+- [Quack Örümcek (Türkçe)](https://quackoslavsoft.ru/games/tr/spider/)
 - [Quack Spider (Bahasa Indonesia)](https://quackoslavsoft.ru/games/id/spider/)
 - [Quack 蜘蛛纸牌 (简体中文)](https://quackoslavsoft.ru/games/zh-cn/spider/)
 - [Quack スパイダーソリティア (日本語)](https://quackoslavsoft.ru/games/ja/spider/)
@@ -70,16 +76,16 @@ Play offline at your own pace. Your game is saved on your device. Tap Resume to 
 - [Quack Klondike Solitaire](https://quackoslavsoft.ru/games/en/klondike/) — Build four suits from ace to king, drawing one card at a time or three.
 - [Quack FreeCell](https://quackoslavsoft.ru/games/en/freecell/) — Sort an open deal using four temporary spaces for single cards.
 - [Quack Yukon Solitaire](https://quackoslavsoft.ru/games/en/yukon/) — Move groups of face-up cards to uncover the cards below them.
-- [Quack TriPeaks Solitaire](https://quackoslavsoft.ru/games/en/tripeaks/) — Clear three peaks by playing cards one rank above or below the top of the waste. [App Store](https://apps.apple.com/app/id6844260984)
-- [Quack Pyramid Solitaire](https://quackoslavsoft.ru/games/en/pyramid/) — Match cards that add up to 13 and remove kings on their own. [App Store](https://apps.apple.com/app/id6844261044)
+- [Quack TriPeaks](https://quackoslavsoft.ru/games/en/tripeaks/) — Clear three peaks by playing cards one rank above or below the top of the waste. [Example](https://quackoslavsoft.ru/games/media/en/tripeaks-table.webp?v=c830e9690774) — Play the 5♥ on the 4♥. Of the two sixes, pick the 6♣ just to the right of the five. This turns over the card they were both covering. [App Store](https://apps.apple.com/app/id6844260984)
+- [Quack Pyramid](https://quackoslavsoft.ru/games/en/pyramid/) — Match cards that add up to 13 and remove kings on their own. [Example](https://quackoslavsoft.ru/games/media/en/pyramid-table.webp?v=0c575b44ec7b) — Pair the cards at the ends of the bottom row, the 8♦ and the 5♣. Then match the 2♦ with the J♦. This uncovers the 7♠ and 9♣ in the next row. [App Store](https://apps.apple.com/app/id6844261044)
 - [Quack Montana Solitaire](https://quackoslavsoft.ru/games/en/montana/) — Use four gaps to put each suit into a row from two to king.
-- [Quack Forty Thieves](https://quackoslavsoft.ru/games/en/forty-thieves/) — Work through two decks, moving one card at a time and using a single pass through the stock. [App Store](https://apps.apple.com/app/id6844260584)
+- [Quack Forty Thieves](https://quackoslavsoft.ru/games/en/forty-thieves/) — Work through two decks, moving one card at a time and using a single pass through the stock. [Example](https://quackoslavsoft.ru/games/media/en/forty-thieves-table.webp?v=46fc4296437c) — Move the A♥ from the first column to a foundation. Put the 2♥ from the second column on top of it. This frees the 10♠. [App Store](https://apps.apple.com/app/id6844260584)
 - [Quack Canfield Solitaire](https://quackoslavsoft.ru/games/en/canfield/) — Build four suits from a shared starting rank while working through a separate reserve.
 - [Quack Monte Carlo Solitaire](https://quackoslavsoft.ru/games/en/monte-carlo/) — Clear matching neighbors from a five-by-five grid.
-- [Quack Poker Square](https://quackoslavsoft.ru/games/en/poker-square/) — Fill a five-by-five grid to make strong poker hands across rows and columns. [App Store](https://apps.apple.com/app/id6844261052)
-- [Quack Accordion Solitaire](https://quackoslavsoft.ru/games/en/accordion/) — Compress a line of 52 cards into one pile by matching ranks or suits. [App Store](https://apps.apple.com/app/id6844261114)
+- [Quack Poker Squares](https://quackoslavsoft.ru/games/en/poker-square/) — Fill a five-by-five grid to make strong poker hands across rows and columns. [Example](https://quackoslavsoft.ru/games/media/en/poker-square-table.webp?v=dd900dbb2749) — Place the 10♣ in the bottom right corner. The two pairs in the bottom row, kings and sixes, score 5 points. Your score goes from 21 to 26. [App Store](https://apps.apple.com/app/id6844261052)
+- [Quack Accordion](https://quackoslavsoft.ru/games/en/accordion/) — Compress a line of 52 cards into one pile by matching ranks or suits. [Example](https://quackoslavsoft.ru/games/media/en/accordion-table.webp?v=c96d7fea151e) — Move the 2♣ at the start of the second row onto the 8♣ at the end of the first. They count as neighbors. The 5♦ slides into the first spot in the second row. [App Store](https://apps.apple.com/app/id6844261114)
 - [Quack La Belle Lucie](https://quackoslavsoft.ru/games/en/la-belle-lucie/) — Build four suits from ace to king by rearranging the top cards of open fans.
-- [Quack Calculation Solitaire](https://quackoslavsoft.ru/games/en/calculation/) — Build four sequences using steps of one, two, three, and four. [App Store](https://apps.apple.com/app/id6844261237)
+- [Quack Calculation](https://quackoslavsoft.ru/games/en/calculation/) — Build four sequences using steps of one, two, three, and four. [Example](https://quackoslavsoft.ru/games/media/en/calculation-table.webp?v=7150a93c2b89) — Place the 9♦ from the rightmost column on the 6♠ in the third pile. Count up three more ranks and you can add the Q♦ from the neighboring column. [App Store](https://apps.apple.com/app/id6844261237)
 - [Quack Osmosis Solitaire](https://quackoslavsoft.ru/games/en/osmosis/) — Build four suits by letting each rank pass from one foundation to the next.
 
 ## macOS apps and support

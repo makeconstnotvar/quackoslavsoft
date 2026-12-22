@@ -6,8 +6,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f4ec">
   <meta name="robots" content="max-image-preview:large">
-  <title>Quack 三峰接龙 · 玩法与技巧</title>
-  <meta name="description" content="从弃牌堆最上面的牌接起，一步步拆掉三座牌峰。">
+  <title>三峰接龙玩法和技巧｜单人纸牌游戏 | Quack Games</title>
+  <meta name="description" content="三峰接龙要把桌上的 28 张牌全部移进弃牌堆。一次接得越长，就能少翻几张牌。">
   <link rel="canonical" href="https://quackoslavsoft.ru/games/zh-cn/tripeaks/">
   <link rel="alternate" hreflang="ru" href="https://quackoslavsoft.ru/games/tripeaks/">
   <link rel="alternate" hreflang="en" href="https://quackoslavsoft.ru/games/en/tripeaks/">
@@ -28,8 +28,8 @@
   <meta property="og:site_name" content="Quackoslav Software">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:url" content="https://quackoslavsoft.ru/games/zh-cn/tripeaks/">
-  <meta property="og:title" content="Quack 三峰接龙 · 玩法与技巧">
-  <meta property="og:description" content="从弃牌堆最上面的牌接起，一步步拆掉三座牌峰。">
+  <meta property="og:title" content="三峰接龙玩法和技巧｜单人纸牌游戏 | Quack Games">
+  <meta property="og:description" content="三峰接龙要把桌上的 28 张牌全部移进弃牌堆。一次接得越长，就能少翻几张牌。">
   <meta property="og:image" content="https://quackoslavsoft.ru/games/media/tripeaks.webp">
   <meta property="og:image:alt" content="Quack 三峰接龙">
   <meta name="twitter:card" content="summary">
@@ -57,9 +57,10 @@
       "fr",
       "de",
       "it",
-      "zh-Hans",
+      "tr",
+      "id",
       "ja",
-      "uk"
+      "zh-Hans"
     ],
     "publisher": {
       "@type": "Organization",
@@ -69,7 +70,14 @@
       "logo": "https://quackoslavsoft.ru/assets/quackoslav-logo.png",
       "email": "support@quackoslavsoft.ru"
     },
-    "alternateName": "Quack TriPeaks Solitaire"
+    "alternateName": [
+      "Quack TriPeaks"
+    ],
+    "screenshot": [
+      "https://quackoslavsoft.ru/games/media/zh-cn/tripeaks-table.webp?v=972ac3423d00",
+      "https://quackoslavsoft.ru/games/media/zh-cn/tripeaks-rules.webp?v=e5c46740cedb"
+    ],
+    "playMode": "https://schema.org/SinglePlayer"
   },
   "breadcrumb": {
     "@type": "BreadcrumbList",
@@ -87,6 +95,13 @@
         "item": "https://quackoslavsoft.ru/games/zh-cn/tripeaks/"
       }
     ]
+  },
+  "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "contentUrl": "https://quackoslavsoft.ru/games/media/zh-cn/tripeaks-table.webp?v=972ac3423d00",
+    "caption": "底排的两张 6 和一张 5♥",
+    "width": 804,
+    "height": 1743
   }
 }
   </script>
@@ -120,13 +135,30 @@
   <main class="container games-main" id="main">
     <article>
       <nav class="game-breadcrumb" aria-label="全部游戏"><a href="/games/zh-cn/">全部游戏</a></nav>
-      <header class="game-heading">
-        <div>
-          <h1>Quack 三峰接龙</h1>
+      <header class="showcase">
+        <div class="showcase-copy">
+          <div class="showcase-title">
+            <img class="game-cover" src="/games/media/tripeaks.webp" alt="" width="320" height="320">
+            <h1>Quack 三峰接龙</h1>
+          </div>
           <p class="hero-lead">三峰接龙要把桌上的 28 张牌全部移进弃牌堆。一次接得越长，就能少翻几张牌。</p>
-          <dl class="game-facts"><dt>应用支持的语言</dt><dd>10 种语言</dd></dl>
+          <div class="game-actions"><a class="button button-quiet" href="#game-rules">游戏规则</a></div>
+          <dl class="game-facts"><dt>应用支持的语言</dt><dd>11 种语言</dd></dl>
         </div>
-        <img class="game-cover" src="/games/media/tripeaks.webp" alt="" width="320" height="320">
+        <div class="screen-pair">
+          <figure>
+            <a href="/games/media/zh-cn/tripeaks-table.webp?v=972ac3423d00"><img class="game-screen" src="/games/media/zh-cn/tripeaks-table.webp?v=972ac3423d00" alt="Quack 三峰接龙 · 底排的两张 6 和一张 5♥" width="804" height="1743" fetchpriority="high"></a>
+            <figcaption>底排的两张 6 和一张 5♥</figcaption>
+          </figure>
+          <figure>
+            <a href="/games/media/zh-cn/tripeaks-rules.webp?v=e5c46740cedb"><img class="game-screen" src="/games/media/zh-cn/tripeaks-rules.webp?v=e5c46740cedb" alt="Quack 三峰接龙 · 在 A 上接 K" width="804" height="1743" decoding="async"></a>
+            <figcaption>在 A 上接 K</figcaption>
+          </figure>
+        </div>
+        <section class="illustrated-tip" aria-labelledby="game-tip">
+          <h2 id="game-tip">走法示例</h2>
+          <p>先在 4♥ 上接 5♥。两张 6 中，选紧挨着 5♥ 右边的 6♣。这两张牌一起压住的那张暗牌就会翻开。</p>
+        </section>
       </header>
       <div class="game-guide">
         <div class="game-prose">
@@ -137,8 +169,8 @@
             <li>一张牌被下面两张牌盖住时，要先移走那两张牌。桌面没牌可接时，从牌堆翻一张，用新翻出的牌接着玩。</li>
             </ol>
           </section>
-          <section aria-labelledby="game-tip">
-            <h2 id="game-tip">实用技巧</h2>
+          <section aria-labelledby="game-tactics">
+            <h2 id="game-tactics">实用技巧</h2>
             <p>如果弃牌堆顶部是 7，桌上露着 6、8、9，可以先接 8 再接 9，省一次翻牌。</p>
           </section>
           <section aria-labelledby="game-question">
@@ -154,7 +186,7 @@
         <li>
           <a class="game-row" href="/games/zh-cn/pyramid/">
             <img src="/games/media/pyramid.webp" alt="" width="72" height="72" loading="lazy">
-            <div><h3>Quack 金字塔接龙</h3><p>配出点数之和为 13 的牌，把金字塔和牌堆里的牌都收掉。</p></div>
+            <div><h3>Quack 金字塔</h3><p>配出点数之和为 13 的牌，把金字塔和牌堆里的牌都收掉。</p></div>
           </a>
         </li>
         <li>

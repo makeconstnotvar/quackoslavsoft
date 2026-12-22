@@ -10,11 +10,11 @@ import json
 import re
 import subprocess
 from tempfile import NamedTemporaryFile
-from urllib.parse import unquote, urljoin, urlsplit
+from urllib.parse import parse_qs, unquote, urljoin, urlsplit
 from urllib.robotparser import RobotFileParser
 from xml.etree import ElementTree
 
-from site_config import (APP_STORE_IDS, FEATURED, LANGUAGES, ORIGIN, ROOT, game_path,
+from site_config import (APP_STORE_IDS, FEATURED, LANGUAGES, ORIGIN, ROOT, SCREENS, game_path,
                          publisher, route_path, store_id, store_page)
 
 BOTS = ('Googlebot', 'bingbot', 'YandexBot', 'OAI-SearchBot', 'Claude-SearchBot',
@@ -59,7 +59,10 @@ class Page(HTMLParser):
         elif tag == 'a' and 'href' in attrs:
             self.links.add(attrs['href'])
             if attrs['href'].startswith('https://apps.apple.com/'):
-                self.store_links.append((self._previous_link, urlsplit(attrs['href']).path.split('/')[-1]))
+                target = urlsplit(attrs['href'])
+                query = parse_qs(target.query)
+                self.store_links.append((self._previous_link, target.path.split('/')[-1],
+                                         query.get('ct', []), query.get('pt', [])))
             self._previous_link = attrs['href']
         elif tag == 'img' and 'game-screen' in attrs.get('class', '').split():
             self.screens.append((attrs.get('src', ''), attrs.get('alt', '').strip()))
@@ -102,15 +105,17 @@ def local_file(path):
 
 def check_screens(url, page, images):
     path = urlsplit(url).path
-    if not path.startswith('/games/') or path.rstrip('/').split('/')[-1] not in FEATURED:
-        return not images
+    slug = path.rstrip('/').split('/')[-1]
+    if not path.startswith('/games/') or slug not in SCREENS:
+        return not images and not page.screens
     screens = [urljoin(url, src) for src, _ in page.screens]
-    if len(screens) != 4 or len(set(screens)) != 4 or screens != images:
+    if len(screens) != len(SCREENS[slug]) or len(set(screens)) != len(screens) or screens != images:
         return False
     if not all(urlsplit(src).path.lower().endswith('.webp') and alt for src, alt in page.screens):
         return False
     game = page.schemas[0].get('mainEntity') if len(page.schemas) == 1 else None
-    return isinstance(game, dict) and game.get('screenshot') == screens
+    return (isinstance(game, dict) and game.get('screenshot') == screens
+            and page.schemas[0].get('primaryImageOfPage', {}).get('contentUrl') == screens[0])
 
 
 def check_store(path, page):
@@ -120,20 +125,24 @@ def check_store(path, page):
     app_id = store_id(lang, slug) if path == game_path(lang, slug) else None
     if page.apple_banners != ([f'app-id={app_id}'] if app_id else []):
         return False
+    def target(key, source):
+        token = key.replace('-', '_') + '_' + source
+        return ('id' + APP_STORE_IDS[key], [token], ['129492543'])
+
     if path == route_path('home', lang):
-        games = FEATURED
+        games, source = FEATURED, 'home'
     elif path == game_path(lang):
-        games = APP_STORE_IDS
+        games, source = APP_STORE_IDS, 'catalog'
     elif path.startswith('/games/') and not path.endswith('/privacy/'):
         if len(page.schemas) != 1:
             return False
         game = page.schemas[0].get('mainEntity', {})
         return (game.get('@type') == 'VideoGame'
                 and game.get('installUrl') == (store_page(slug) if app_id else None)
-                and [target for _, target in page.store_links] == (['id' + app_id] if app_id else []))
+                and [link[1:] for link in page.store_links] == ([target(slug, 'game')] if app_id else []))
     else:
         return True
-    expected = [(game_path(lang, key), 'id' + APP_STORE_IDS[key]) for key in games if store_id(lang, key)]
+    expected = [(game_path(lang, key), *target(key, source)) for key in games if store_id(lang, key)]
     return sorted(page.store_links) == sorted(expected)
 
 
@@ -200,7 +209,7 @@ def main():
         pages[url] = Page(index.read_text(encoding='utf-8'))
         images = [item.text for item in entry.findall('image:image/image:loc', NS)]
         if not check_screens(url, pages[url], images):
-            problems.append(f'{url}: expected four matching WebP images with alt text in HTML, schema and sitemap for featured games only')
+            problems.append(f'{url}: expected matching game screenshots and alt text in HTML, schema and sitemap')
     for missing in sorted(indexes):
         problems.append(f'{missing.relative_to(ROOT)}: missing from sitemap')
 

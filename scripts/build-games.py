@@ -6,7 +6,7 @@ import json
 from html import escape
 from xml.sax.saxutils import escape as xml_escape
 
-from site_config import (APP_STORE_IDS, FEATURED, LANGUAGES, ORIGIN, ROBOTS, ROOT, ROUTES,
+from site_config import (APP_STORE_IDS, FEATURED, LANGUAGES, ORIGIN, ROBOTS, ROOT, ROUTES, SCREENS,
                          game_path, locale_path, publisher, route_path, store_id, store_link,
                          store_page, versioned)
 
@@ -20,10 +20,6 @@ GAMES = {
     'accordion': ('monte-carlo', 'la-belle-lucie', 'montana'),
     'la-belle-lucie': ('forty-thieves', 'accordion', 'osmosis'),
     'calculation': ('osmosis', 'poker-square', 'montana'), 'osmosis': ('calculation', 'canfield', 'la-belle-lucie'),
-}
-SCREENS = {
-    'spider': ('table', 'menu', 'combo', 'cards'),
-    'durak': ('attack', 'opponents', 'defense', 'decks'),
 }
 
 
@@ -118,7 +114,7 @@ def game_row(locale, slug, game, *, catalog=False):
     featured = catalog and slug in FEATURED
     loading = '' if featured else ' loading="lazy"'
     heading = 'h2' if featured else 'h3'
-    store = store_link(locale, slug, game['name'], compact=True) if catalog else ''
+    store = store_link(locale, slug, game['name'], source='catalog') if catalog else ''
     return f'''        <li>
           <a class="game-row" href="{game_path(locale, slug)}">
             <img src="{icon(slug)}" alt="" width="72" height="72"{loading}>
@@ -130,29 +126,37 @@ def game_row(locale, slug, game, *, catalog=False):
 def catalog_page(locale, ui, games):
     title = ui['catalog_title']
     description = ui['catalog_description']
+    other = [s for s in GAMES if s not in FEATURED]
+    available = [s for s in other if store_id(locale, s)]
+    guides = [s for s in other if s not in available]
+    order = [*FEATURED, *available, *guides]
     data = {
         '@type': 'CollectionPage', 'name': title, 'description': description, 'publisher': publisher(),
         'url': ORIGIN + game_path(locale), 'inLanguage': locale,
         'mainEntity': {'@type': 'ItemList', 'itemListElement': [
             {'@type': 'ListItem', 'position': i, 'name': games[slug]['name'], 'url': ORIGIN + game_path(locale, slug)}
-            for i, slug in enumerate(GAMES, 1)
+            for i, slug in enumerate(order, 1)
         ]},
     }
     lead = '\n'.join(game_row(locale, slug, games[slug], catalog=True) for slug in FEATURED)
-    entries = '\n'.join(game_row(locale, slug, games[slug], catalog=True) for slug in GAMES if slug not in FEATURED)
+    sections = []
+    for key, slugs in [('ios_games', available), ('solitaires', guides)]:
+        if not slugs:
+            continue
+        entries = '\n'.join(game_row(locale, slug, games[slug], catalog=True) for slug in slugs)
+        sections.append(f'''    <section class="games-section" aria-labelledby="{key}-title">
+      <h2 id="{key}-title">{escape(ui[key])}</h2>
+      <ul class="game-list">
+{entries}
+      </ul>
+    </section>''')
     body = f'''    <header class="games-intro">
       <h1>{escape(title)}</h1>
       <p class="hero-lead">{escape(ui['catalog_intro'])}</p>
     </header>
     <ul class="game-list game-list-featured" aria-label="Quack Games">
 {lead}
-    </ul>
-    <section class="games-section" aria-labelledby="solitaires-title">
-      <h2 id="solitaires-title">{escape(ui['solitaires'])}</h2>
-      <ul class="game-list">
-{entries}
-      </ul>
-    </section>'''
+    </ul>''' + '\n' + '\n'.join(sections)
     return page(locale, '', ui, f'{title} · Quackoslav Software', description, '/assets/quackoslav-social.png', data, body)
 
 
@@ -161,24 +165,24 @@ def screen_paths(locale, slug):
         return []
     paths = [f'/games/media/{locale.lower()}/{slug}-{scene}.webp' for scene in SCREENS[slug]]
     # Keep the original publicly linked URLs for the two Russian table shots.
-    if locale == 'ru':
+    if locale == 'ru' and slug in FEATURED:
         paths[0] = f'/games/media/{slug}-table.webp'
     return [versioned(path) for path in paths]
 
 
-def screen_pair(game, shots, start):
+def screen_pair(game, shots, start, height):
     figures = []
     for i in (start, start + 1):
         caption = escape(game['screens'][i])
         loading = 'fetchpriority="high"' if i == 0 else ('loading="lazy"' if start else 'decoding="async"')
         figures.append(f'''          <figure>
-            <a href="{shots[i]}"><img class="game-screen" src="{shots[i]}" alt="{escape(game['name'])} · {caption}" width="804" height="1748" {loading}></a>
+            <a href="{shots[i]}"><img class="game-screen" src="{shots[i]}" alt="{escape(game['name'])} · {caption}" width="804" height="{height}" {loading}></a>
             <figcaption>{caption}</figcaption>
           </figure>''')
     return '<div class="screen-pair">\n' + '\n'.join(figures) + '\n        </div>'
 
 
-def featured_header(slug, game, shots, actions, facts, ui):
+def illustrated_header(slug, game, pictures, actions, facts, ui):
     preview = f'\n          <p class="game-preview">{escape(game["preview"])}</p>' if game.get('preview') else ''
     return f'''      <header class="showcase">
         <div class="showcase-copy">
@@ -190,10 +194,10 @@ def featured_header(slug, game, shots, actions, facts, ui):
           {actions}
           {facts}{preview}
         </div>
-        {screen_pair(game, shots, 0)}
+        {pictures}
         <section class="illustrated-tip" aria-labelledby="game-tip">
-          <h2 id="game-tip">{escape(ui['tip'])}</h2>
-          <p>{escape(game['example'])}</p>
+          <h2 id="game-tip">{escape(ui['move'] if 'move' in game else ui['tip'])}</h2>
+          <p>{escape(game.get('move', game['example']))}</p>
         </section>
       </header>'''
 
@@ -211,8 +215,9 @@ def detail_page(locale, slug, ui, games, english, interface_languages):
         'description': description, 'url': url, 'image': ORIGIN + icon(slug), 'genre': kind,
         'inLanguage': languages, 'publisher': publisher(),
     }
-    if name != english['name']:
-        app['alternateName'] = english['name']
+    aliases = [alias for alias in (game.get('alias'), english['name']) if alias and alias != name]
+    if aliases:
+        app['alternateName'] = list(dict.fromkeys(aliases))
     breadcrumb = {'@type': 'BreadcrumbList', 'itemListElement': [
         {'@type': 'ListItem', 'position': 1, 'name': ui['nav'], 'item': ORIGIN + game_path(locale)},
         {'@type': 'ListItem', 'position': 2, 'name': name, 'item': url},
@@ -224,7 +229,7 @@ def detail_page(locale, slug, ui, games, english, interface_languages):
     related = '\n'.join(game_row(locale, other, games[other]) for other in GAMES[slug])
     shots = screen_paths(locale, slug)
     facts = f'<dl class="game-facts"><dt>{escape(ui["interface"])}</dt><dd>{escape(language_count)}</dd></dl>'
-    store = store_link(locale, slug, name)
+    store = store_link(locale, slug, name, source='game')
     actions = ''
     if store or shots:
         rules_link = f'<a class="button button-quiet" href="#game-rules">{escape(ui["rules"])}</a>'
@@ -235,17 +240,13 @@ def detail_page(locale, slug, ui, games, english, interface_languages):
                    isAccessibleForFree=True)
         facts = f'<p class="store-availability">{escape(ui["free_ios"])}</p>\n          {facts}'
     if shots:
+        height = 1748 if slug in FEATURED else 1743
         if len(game['screens']) != len(shots) or not all(game['screens']):
             raise ValueError(f'{locale}/{slug}: missing screenshot captions')
         app.update(screenshot=[ORIGIN + shot for shot in shots], playMode='https://schema.org/SinglePlayer')
         data['primaryImageOfPage'] = {'@type': 'ImageObject', 'contentUrl': ORIGIN + shots[0],
-                                      'caption': game['screens'][0], 'width': 804, 'height': 1748}
-        header = featured_header(slug, game, shots, actions, facts, ui)
-        paragraphs = '\n            '.join(f'<p>{escape(text)}</p>' for text in game['features'])
-        extra = f'''          <section aria-labelledby="game-features">
-            <h2 id="game-features">{escape(game['feature_title'])}</h2>
-            {paragraphs}
-          </section>'''
+                                      'caption': game['screens'][0], 'width': 804, 'height': height}
+        header = illustrated_header(slug, game, screen_pair(game, shots, 0, height), actions, facts, ui)
     else:
         header = f'''      <header class="game-heading">
         <div>
@@ -255,15 +256,26 @@ def detail_page(locale, slug, ui, games, english, interface_languages):
         </div>
         <img class="game-cover" src="{icon(slug)}" alt="" width="320" height="320">
       </header>'''
-        extra = f'''          <section aria-labelledby="game-tip">
-            <h2 id="game-tip">{escape(ui['tip'])}</h2>
-            <p>{escape(game['example'])}</p>
-          </section>'''
-    second_pair = '        ' + screen_pair(game, shots, 2) + '\n' if shots else ''
+    sections = []
+    if 'strategy' in game:
+        sections.append(('game-strategy', game['strategy']['heading'], game['strategy']['paragraphs']))
+    if 'features' in game:
+        sections.append(('game-features', game['feature_title'], game['features']))
+    else:
+        sections.append(('game-tactics' if shots else 'game-tip', ui['tip'], [game['example']]))
+    extra = ''
+    for anchor, title, texts in sections:
+        paragraphs = '\n            '.join(f'<p>{escape(text)}</p>' for text in texts)
+        extra += f'''          <section aria-labelledby="{anchor}">
+            <h2 id="{anchor}">{escape(title)}</h2>
+            {paragraphs}
+          </section>
+'''
+    second_pair = '        ' + screen_pair(game, shots, 2, height) + '\n' if len(shots) == 4 else ''
     body = f'''    <article>
       <nav class="game-breadcrumb" aria-label="{escape(ui['nav'])}"><a href="{game_path(locale)}">{escape(ui['nav'])}</a></nav>
 {header}
-      <div class="game-guide{' game-guide-illustrated' if shots else ''}">
+      <div class="game-guide{' game-guide-illustrated' if second_pair else ''}">
         <div class="game-prose">
           <section aria-labelledby="game-rules">
             <h2 id="game-rules">{escape(ui['rules'])}</h2>
@@ -271,8 +283,7 @@ def detail_page(locale, slug, ui, games, english, interface_languages):
 {rules}
             </ol>
           </section>
-{extra}
-          <section aria-labelledby="game-question">
+{extra}          <section aria-labelledby="game-question">
             <h2 id="game-question">{escape(game['question'])}</h2>
             <p>{escape(game['answer'])}</p>
           </section>
@@ -316,6 +327,8 @@ def llms(catalog):
         sections += ['', f'## {featured["name"]}', '', featured['intro'], '',
                      f'[First screenshot]({ORIGIN}{screen_paths("en", slug)[0]})', '', featured['example'], '',
                      *featured['features'], '']
+        if 'strategy' in featured:
+            sections += [featured['strategy']['heading'], '', *featured['strategy']['paragraphs'], '']
         if slug in APP_STORE_IDS:
             sections += [f'- [{featured["name"]} on the App Store]({store_page(slug)})']
         sections += [f'- [{content["games"][slug]["name"]} ({LANGUAGES[locale][0]})]({ORIGIN}{game_path(locale, slug)})'
@@ -326,6 +339,8 @@ def llms(catalog):
             continue
         game = catalog['en']['games'][slug]
         sections.append(f'- [{game["name"]}]({ORIGIN}{game_path("en", slug)}) — {game["card"]}')
+        if 'move' in game:
+            sections[-1] += f' [Example]({ORIGIN}{screen_paths("en", slug)[0]}) — {game["move"]}'
         if slug in APP_STORE_IDS:
             sections[-1] += f' [App Store]({store_page(slug)})'
     sections += ['', '## macOS apps and support', '',

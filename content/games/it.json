@@ -17,7 +17,9 @@
     "solitaires": "Altri solitari",
     "interface": "Lingue dell’app",
     "language_count": "{count} lingue",
-    "free_ios": "Gratis per iPhone e iPad"
+    "free_ios": "Gratis per iPhone e iPad",
+    "ios_games": "Solitari per iPhone e iPad",
+    "move": "Esempio di mossa"
   },
   "games": {
     "spider": {
@@ -44,7 +46,15 @@
         "Semi e difficoltà",
         "Due semi e combo ×2",
         "Sei mazzi illustrati"
-      ]
+      ],
+      "strategy": {
+        "heading": "Quanti semi scegliere a Spider?",
+        "paragraphs": [
+          "Un seme. Puoi spostare in blocco qualsiasi sequenza decrescente. Inizia da qui per imparare a liberare le colonne.",
+          "Due semi. Sull’8♠ puoi mettere sia il 7♥ sia il 7♠. Scegli il 7♠ se vuoi spostare le due carte insieme in seguito.",
+          "Quattro semi. Tieni libera una colonna per separare le sequenze di semi diversi. Per esempio, sposta il 7♥ che si trova sull’8♠ nella colonna vuota per fare spazio al 7♠."
+        ]
+      }
     },
     "durak": {
       "name": "Quack Durak",
@@ -122,7 +132,13 @@
       ],
       "example": "In cima agli scarti c’è un sette. Se sul tavolo sono liberi un sei, un otto e un nove, parti dall’otto. Così potrai giocare anche il nove.",
       "question": "A Tre picchi posso giocare un re su un asso?",
-      "answer": "Sì. Sull’asso puoi giocare un re o un due. Dopo il re puoi giocare anche una donna."
+      "answer": "Sì. Sull’asso puoi giocare un re o un due. Dopo il re puoi giocare anche una donna.",
+      "screens": [
+        "Due sei e il 5♥ nell’ultima fila",
+        "Un re su un asso"
+      ],
+      "move": "Metti il 5♥ sul 4♥. Fra i due sei, scegli il 6♣ subito a destra del cinque. Si scopre così la carta nascosta sotto il cinque e il sei.",
+      "title": "Solitario Tre picchi per iPhone e iPad | Quack Games"
     },
     "pyramid": {
       "name": "Quack Piramide",
@@ -135,7 +151,13 @@
       ],
       "example": "Se in cima agli scarti c’è un asso e nella piramide sono liberi una donna e un asso, abbina la donna all’asso degli scarti. Così scopri la carta sottostante.",
       "question": "A quale carta si abbina il re a Piramide?",
-      "answer": "Il re vale già 13. Appena è libero, puoi rimuoverlo da solo."
+      "answer": "Il re vale già 13. Appena è libero, puoi rimuoverlo da solo.",
+      "screens": [
+        "Coppie libere alla base della piramide",
+        "Un fante e un due fanno 13"
+      ],
+      "move": "Abbina le due carte alle estremità della fila in basso, l’8♦ e il 5♣. Poi accoppia il 2♦ con il J♦. Così liberi il 7♠ e il 9♣ nella fila sopra.",
+      "title": "Solitario Piramide per iPhone e iPad | Quack Games"
     },
     "montana": {
       "name": "Quack Montana",
@@ -161,7 +183,13 @@
       ],
       "example": "Se hai due fanti identici da mandare su una base, scegli quello che libera una carta utile o svuota una colonna.",
       "question": "A Quaranta ladroni posso scorrere il mazzo due volte?",
-      "answer": "Puoi scorrere il mazzo una volta sola. Dopo l’ultima pesca puoi ancora giocare le carte delle colonne e quella in cima agli scarti."
+      "answer": "Puoi scorrere il mazzo una volta sola. Dopo l’ultima pesca puoi ancora giocare le carte delle colonne e quella in cima agli scarti.",
+      "screens": [
+        "Tre assi liberi",
+        "Due assi per il 2♣"
+      ],
+      "move": "Porta l’A♥ della prima colonna su una delle basi. Mettici sopra il 2♥ della seconda colonna. Così liberi il 10♠.",
+      "title": "Solitario Quaranta ladroni per iPhone e iPad | Quack Games"
     },
     "canfield": {
       "name": "Quack Canfield",
@@ -200,7 +228,13 @@
       ],
       "example": "Se peschi il nove di cuori, cerca una riga con più carte di cuori e una colonna in cui c’è già un nove. La casella all’incrocio potrebbe migliorare entrambe le mani.",
       "question": "Quanto valgono le mani migliori nel Solitario di poker?",
-      "answer": "Il colore vale 20 punti, il full 25, il poker 50, la scala colore 75 e la scala reale 100."
+      "answer": "Il colore vale 20 punti, il full 25, il poker 50, la scala colore 75 e la scala reale 100.",
+      "screens": [
+        "Due caselle libere a destra",
+        "Cinque cuori valgono 20 punti"
+      ],
+      "move": "Metti il 10♣ nell’angolo in basso a destra. La doppia coppia di re e sei nell’ultima riga vale 5 punti. Il punteggio sale da 21 a 26.",
+      "title": "Solitario di poker per iPhone e iPad | Quack Games"
     },
     "accordion": {
       "name": "Quack Fisarmonica",
@@ -213,7 +247,13 @@
       ],
       "example": "Se fra due quattro ci sono esattamente due mazzetti, puoi spostare il quattro di destra su quello di sinistra.",
       "question": "A Fisarmonica posso passare da una riga all’altra?",
-      "answer": "Sì. L’ultimo mazzetto di una riga e il primo della successiva sono vicini perché fanno parte di un’unica fila."
+      "answer": "Sì. L’ultimo mazzetto di una riga e il primo della successiva sono vicini perché fanno parte di un’unica fila.",
+      "screens": [
+        "Carte vicine su due righe diverse",
+        "Un sette e un tre dello stesso seme"
+      ],
+      "move": "Sposta il 2♣ all’inizio della seconda riga sull’8♣ alla fine della prima. Le due carte sono adiacenti. Il 5♦ diventa la prima carta della seconda riga.",
+      "title": "Solitario Fisarmonica per iPhone e iPad | Quack Games"
     },
     "la-belle-lucie": {
       "name": "Quack La Belle Lucie",
@@ -239,7 +279,13 @@
       ],
       "example": "Se sulla prima base c’è un quattro e in cima a una colonna di riserva c’è un sette, metti un sei su quel sette. Quando arriva il cinque, puoi giocare sulla base il cinque, il sei e il sette in ordine.",
       "question": "Che cosa viene dopo la donna sulla base che procede di due in due?",
-      "answer": "L’asso. La donna vale 12 e aggiungendo 2 ottieni 14. Sottrai 13 e resta 1."
+      "answer": "L’asso. La donna vale 12 e aggiungendo 2 ottieni 14. Sottrai 13 e resta 1.",
+      "screens": [
+        "Un nove per la terza pila",
+        "Dal due al quattro a passi di due"
+      ],
+      "move": "Sposta il 9♦ dalla colonna di destra sul 6♠ della terza pila. Qui si procede di tre in tre, quindi puoi aggiungere subito la Q♦ della colonna accanto.",
+      "title": "Solitario Calcolo per iPhone e iPad | Quack Games"
     },
     "osmosis": {
       "name": "Quack Osmosi",
