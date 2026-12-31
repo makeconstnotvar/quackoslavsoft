@@ -128,21 +128,30 @@
     "forty-thieves": {
       "name": "Quack Quarenta Ladrões",
       "keyword": "paciência Quarenta Ladrões",
-      "card": "Organize dois baralhos em oito bases com uma única passada pelo monte.",
-      "intro": "Quack Quarenta Ladrões coloca 104 cartas em jogo. Monte duas sequências completas de cada naipe, do ás ao rei.",
-      "example": "Antes de comprar outra carta, veja se pode jogar a que está no descarte. Assim, a carta que estava logo abaixo volta a ficar disponível.",
-      "question": "Quantas bases o Quarenta Ladrões tem?",
-      "answer": "São oito bases, duas para cada naipe. Assim você pode colocar as duas cópias de cada carta em sequências diferentes.",
+      "card": "Entre duas cartas iguais, escolha a que libera uma carta útil. Você só pode percorrer o monte uma vez.",
+      "intro": "Quarenta Ladrões é um jogo de paciência com dois baralhos. Jogue offline e sem anúncios. Todas as 512 distribuições têm solução.",
+      "example": "Você tem dois 6♦ e só um 7♦. O primeiro 6♦ cobre o 9♣ e o segundo, o A♥. Coloque o segundo 6♦ sobre o 7♦. Assim você pode começar uma base com o A♥ e logo em seguida jogar o 2♥ sobre ele.",
+      "question": "O que fazer se eu não souber como continuar?",
+      "answer": "Peça uma dica ou desfaça uma jogada para tentar outro caminho. Você também pode recomeçar com as mesmas cartas nas mesmas posições. A partida é salva automaticamente no dispositivo.",
       "rules": [
-        "Entre colunas, mova uma carta por vez. Coloque-a sobre a carta do mesmo naipe de valor imediatamente superior. Uma coluna vazia aceita qualquer carta.",
-        "Vire uma carta do monte por vez. A carta do topo do descarte pode ser jogada. Você só pode percorrer o monte uma vez."
+        "A partida começa com 40 cartas viradas para cima em dez colunas de quatro. Distribua as 104 cartas em oito bases, duas por naipe, do ás ao rei.",
+        "Mova uma carta por vez. Nas colunas, forme sequências do mesmo naipe em ordem decrescente. Uma coluna vazia aceita qualquer carta livre.",
+        "Você tem uma única passagem pelo monte de 64 cartas. Vire uma carta por vez. Só a carta do topo do descarte fica disponível para jogar."
       ],
       "screens": [
-        "Três ases livres",
-        "Dois ases para o 2♣"
+        "A mesa após 77 jogadas",
+        "Menu principal",
+        "Copas de Era de Ouro",
+        "Dama de copas de Bazar noturno em destaque"
       ],
-      "move": "Leve o A♥ da primeira coluna para uma das bases. Coloque o 2♥ da segunda coluna sobre ele. Assim, o 10♠ fica livre.",
-      "title": "Paciência Quarenta Ladrões para iPhone e iPad | Quack Games"
+      "move": "Na primeira imagem, coloque o 4♥ da nona coluna sobre o 3♥ da fileira superior. Acrescente o 5♥, o 6♥ e o 7♥, um de cada vez. Agora você pode colocar o 4♦ da primeira coluna sobre o 5♦ que acabou de liberar.",
+      "title": "Paciência Quarenta Ladrões para iPhone e iPad | Quack Games",
+      "feature_title": "Novidades da versão 1.3.0",
+      "features": [
+        "Escolha entre seis baralhos e nove versos. Os dois novos baralhos, Bazar noturno e Era de Ouro, somam 104 ilustrações e têm três modos de exibição cada um. Em “Frentes e versos”, toque em uma carta para ampliá-la.",
+        "Deixe o monte à esquerda ou à direita. Em “Regras e dicas”, toque em “Ver jogada” para acompanhar um exemplo animado."
+      ],
+      "preview": "As imagens mostram a versão 1.3.0. A versão disponível na App Store pode ser diferente."
     },
     "canfield": {
       "name": "Quack Canfield",

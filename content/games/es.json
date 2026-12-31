@@ -128,22 +128,31 @@
     "forty-thieves": {
       "name": "Quack Cuarenta ladrones",
       "keyword": "solitario Cuarenta Ladrones",
-      "card": "Ordena dos barajas en ocho bases con una sola pasada por el mazo.",
-      "intro": "Quack Cuarenta Ladrones pone en juego 104 cartas. Reúne dos series completas de cada palo, del as al rey.",
-      "example": "Antes de sacar otra carta, mira si puedes jugar la que ya está en el descarte. Al retirarla, podrás volver a usar la que queda debajo.",
-      "question": "¿Cuántas bases hay en el solitario Cuarenta Ladrones?",
-      "answer": "Hay ocho bases, dos por cada palo. Así puedes colocar las dos copias de cada carta en series distintas.",
+      "card": "Entre dos cartas iguales, elige la que deje libre una carta útil. Solo puedes recorrer el mazo una vez.",
+      "intro": "Cuarenta ladrones es un solitario de dos barajas. Juega sin conexión y sin anuncios. Los 512 repartos tienen solución.",
+      "example": "Tienes dos 6♦ y un solo 7♦. El primer seis tapa el 9♣ y el segundo, el A♥. Coloca el segundo 6♦ sobre el 7♦. Así podrás empezar una base con el A♥ y añadir enseguida el 2♥.",
+      "question": "¿Qué hago si me atasco?",
+      "answer": "Pide una pista o deshaz una jugada para probar otro camino. También puedes repetir el mismo reparto desde el principio. La partida se guarda automáticamente en tu dispositivo.",
       "rules": [
-        "Entre columnas, mueve una sola carta por jugada. Colócala sobre la carta del mismo palo que tenga justo un valor más. En una columna vacía cabe cualquier carta.",
-        "Voltea una carta del mazo cada vez. Puedes jugar la carta que esté arriba del descarte. El mazo se recorre una sola vez."
+        "Empiezas con 40 cartas boca arriba en diez columnas de cuatro. Reúne las 104 cartas en ocho bases, dos por palo, del as al rey.",
+        "Mueve una sola carta cada vez. En las columnas, forma series descendentes del mismo palo. En una columna vacía puedes colocar cualquier carta libre.",
+        "Roba de una en una las 64 cartas del mazo. Solo puedes recorrerlo una vez. Del descarte solo puedes jugar la carta de arriba."
       ],
       "alias": "Quack Cuarenta Ladrones",
       "screens": [
-        "Tres ases libres",
-        "Dos ases para el 2♣"
+        "La mesa tras 77 jugadas",
+        "Menú principal",
+        "Corazones de Edad de Oro",
+        "Reina de corazones de Bazar nocturno en primer plano"
       ],
-      "move": "Sube el A♥ de la primera columna a una de las pilas de arriba. Coloca encima el 2♥ de la segunda columna. Así queda libre el 10♠.",
-      "title": "Solitario Cuarenta ladrones para iPhone y iPad | Quack Games"
+      "move": "En la primera imagen, sube el 4♥ de la novena columna al 3♥ de la fila superior. Añade el 5♥, el 6♥ y el 7♥, uno a uno. Ahora puedes colocar el 4♦ de la primera columna sobre el 5♦ que acaba de quedar libre.",
+      "title": "Solitario Cuarenta ladrones para iPhone y iPad | Quack Games",
+      "feature_title": "Novedades de la versión 1.3.0",
+      "features": [
+        "Elige entre seis barajas y nueve dorsos. Las dos barajas nuevas, Bazar nocturno y Edad de Oro, suman 104 ilustraciones y tienen tres modos de visualización cada una. En «Caras y dorsos», toca una carta para ampliarla.",
+        "Coloca el mazo a la izquierda o a la derecha. En «Reglas y consejos», toca «Ver jugada» para seguir un ejemplo animado."
+      ],
+      "preview": "Las imágenes corresponden a la versión 1.3.0. La versión disponible en el App Store puede variar."
     },
     "canfield": {
       "name": "Quack Canfield",

@@ -175,22 +175,30 @@
     },
     "forty-thieves": {
       "name": "Quack Quaranta ladroni",
-      "card": "Usa due mazzi e sposta una carta alla volta. Puoi scorrere il mazzo di pesca una sola volta.",
-      "intro": "A Quaranta ladroni si usano 104 carte e otto basi. Per ciascun seme ci sono due basi da completare dall’asso al re.",
+      "card": "Tra due carte identiche, scegli quella che libera una carta utile. Puoi scorrere il mazzo di pesca una sola volta.",
+      "intro": "Quaranta ladroni è un solitario a due mazzi. Gioca offline, senza pubblicità. Ognuna delle 512 distribuzioni ha una soluzione.",
       "rules": [
-        "Nelle colonne disponi le carte in ordine decrescente rispettando il seme.",
-        "Sposta una sola carta libera alla volta. Puoi iniziare una colonna vuota con qualsiasi carta.",
-        "Gira una carta del mazzo alla volta. Quando giochi la carta in cima agli scarti, liberi quella sotto."
+        "Le 40 carte scoperte formano dieci colonne da quattro. Disponi tutte le 104 carte su otto basi, due per seme, dall’asso al re.",
+        "Sposta una carta alla volta. Nelle colonne forma sequenze decrescenti dello stesso seme. In una colonna vuota puoi mettere qualsiasi carta libera.",
+        "Gira le 64 carte del mazzo di pesca una alla volta. Hai a disposizione un solo giro. Degli scarti puoi giocare solo la carta in cima."
       ],
-      "example": "Se hai due fanti identici da mandare su una base, scegli quello che libera una carta utile o svuota una colonna.",
-      "question": "A Quaranta ladroni posso scorrere il mazzo due volte?",
-      "answer": "Puoi scorrere il mazzo una volta sola. Dopo l’ultima pesca puoi ancora giocare le carte delle colonne e quella in cima agli scarti.",
+      "example": "Hai due 6♦ e un solo 7♦. Il primo sei copre il 9♣, il secondo l’A♥. Sposta il secondo 6♦ sul 7♦. Così puoi iniziare una base con l’A♥ e aggiungere subito il 2♥.",
+      "question": "Cosa faccio se rimango bloccato?",
+      "answer": "Chiedi un suggerimento o annulla una mossa per provare un’altra strada. Puoi anche ricominciare con la stessa disposizione iniziale. La partita si salva automaticamente sul dispositivo.",
       "screens": [
-        "Tre assi liberi",
-        "Due assi per il 2♣"
+        "Il tavolo dopo 77 mosse",
+        "Menu principale",
+        "I cuori di Età dell’oro",
+        "La donna di cuori di Bazar notturno in primo piano"
       ],
-      "move": "Porta l’A♥ della prima colonna su una delle basi. Mettici sopra il 2♥ della seconda colonna. Così liberi il 10♠.",
-      "title": "Solitario Quaranta ladroni per iPhone e iPad | Quack Games"
+      "move": "Nella prima immagine, sposta il 4♥ della nona colonna sul 3♥ in alto. Aggiungi il 5♥, il 6♥ e il 7♥, uno alla volta. Ora puoi mettere il 4♦ della prima colonna sul 5♦ appena liberato.",
+      "title": "Solitario Quaranta ladroni per iPhone e iPad | Quack Games",
+      "feature_title": "Novità della versione 1.3.0",
+      "features": [
+        "Scegli fra sei mazzi e nove dorsi. I due nuovi mazzi, Bazar notturno ed Età dell’oro, raccolgono in tutto 104 illustrazioni e offrono tre modalità di visualizzazione ciascuno. In «Carte e dorsi» tocca una carta per ingrandirla.",
+        "Puoi tenere il mazzo di pesca a sinistra o a destra. In «Regole e consigli» tocca «Mostra mossa» per vedere un esempio animato."
+      ],
+      "preview": "Le immagini mostrano la versione 1.3.0. La versione disponibile sull’App Store può essere diversa."
     },
     "canfield": {
       "name": "Quack Canfield",

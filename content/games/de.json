@@ -185,22 +185,30 @@
     "forty-thieves": {
       "name": "Quack Vierzig Räuber",
       "keyword": "Vierzig Räuber",
-      "card": "Sortiere zwei Decks in acht Zielstapel. Den Vorrat kannst du nur einmal durchgehen.",
-      "intro": "Vierzig Räuber ist eine Patience mit 104 Karten. Du legst pro Zug nur eine Karte um und baust für jede Farbe zwei Stapel vom Ass bis zum König.",
+      "card": "Zwei gleiche Karten passen. Welche legst du zuerst um? Den Vorrat kannst du nur einmal durchgehen.",
+      "intro": "Vierzig Räuber ist ein Solitärspiel mit zwei Kartensätzen. Spiele offline und ohne Werbung. Für jede der 512 Partien gibt es eine geprüfte Lösung.",
       "rules": [
-        "Beginne jeden der acht Zielstapel mit einem Ass. Lege darauf nur Karten derselben Farbe und jeweils den nächsthöheren Rang.",
-        "Verschiebbare Karten liegen am Ende der Spalten oder oben auf der Ablage. Innerhalb der Spalten baust du absteigend und in derselben Farbe. In eine leere Spalte darf jede einzelne Karte.",
-        "Decke den Vorrat Karte für Karte auf. Nach einem Durchgang kannst du nur noch mit den Karten aus den Spalten oder von der Ablage weiterspielen."
+        "Zu Beginn liegen 40 Karten offen in zehn Spalten mit je vier Karten. Verteile alle 104 Karten auf acht Zielstapel. Baue pro Farbe zwei Stapel vom Ass bis zum König auf.",
+        "Verschiebe immer nur eine Karte. Lege sie in den Spalten auf die nächsthöhere Karte derselben Farbe, etwa die 6♣ auf die 7♣. In eine leere Spalte passt jede freie Karte.",
+        "Decke die 64 Karten des Vorrats einzeln auf. Du hast nur einen Durchgang. Danach kannst du noch mit den Karten aus den Spalten und der obersten Karte der Ablage weiterspielen."
       ],
-      "example": "Wenn beide Kopien derselben Karte auf einen Zielstapel passen, spiele diejenige, unter der du eine dringend benötigte Karte freilegst.",
-      "question": "Darf ich eine fertig gelegte Folge zusammen verschieben?",
-      "answer": "Du kannst nur eine Karte pro Zug verschieben. Eine zusammenhängende Folge musst du Karte für Karte auflösen.",
+      "example": "Du hast zwei Karo-Sechsen und nur eine 7♦. Unter der ersten Sechs liegt die 9♣, unter der zweiten das A♥. Lege die zweite Sechs auf die Sieben. Jetzt kannst du mit dem A♥ einen Zielstapel beginnen und gleich die 2♥ darauflegen.",
+      "question": "Was kann ich tun, wenn ich feststecke?",
+      "answer": "Nimm einige Züge zurück oder spiele dieselbe Partie von vorn. Tippe auf „Tipp“, um einen möglichen Zug zu sehen. Das Spiel speichert deinen Fortschritt automatisch auf deinem Gerät. Nach einer Pause kannst du an derselben Stelle weiterspielen.",
       "screens": [
-        "Drei freie Asse",
-        "Zwei passende Asse für die 2♣"
+        "Spieltisch nach 77 Zügen",
+        "Hauptmenü",
+        "Herzkarten aus „Goldenes Zeitalter“",
+        "Herzdame aus „Nachtbasar“"
       ],
-      "move": "Lege das A♥ aus der ersten Spalte auf einen Grundstapel. Lege die 2♥ aus der zweiten Spalte darauf. Damit wird die 10♠ frei.",
-      "title": "Vierzig Räuber – Solitär für iPhone und iPad | Quack Games"
+      "move": "Lege die 4♥ aus der neunten Spalte auf die 3♥ in der oberen Reihe. Lege dann nacheinander die 5♥, die 6♥ und die 7♥ darauf. Auf die frei gewordene 5♦ passt jetzt die 4♦ aus der ersten Spalte.",
+      "title": "Vierzig Räuber – Solitär für iPhone und iPad | Quack Games",
+      "feature_title": "Neu in Version 1.3.0",
+      "features": [
+        "Wähle aus sechs Kartensätzen und neun Rückseiten. Die beiden neuen Kartensätze „Nachtbasar“ und „Goldenes Zeitalter“ bieten zusammen 104 Illustrationen und je drei Ansichten. Wähle unter „Vorder- und Rückseiten“ eine Farbe und tippe auf eine Karte, um sie zu vergrößern.",
+        "Der Nachziehstapel lässt sich links oder rechts platzieren. Öffne „Regeln und Tipps“ und tippe auf „Zug zeigen“, um zu sehen, wie du im Beispiel mit den beiden Sechsen das Ass freilegst."
+      ],
+      "preview": "Die Bilder zeigen Version 1.3.0. Im App Store ist möglicherweise noch eine frühere Version verfügbar."
     },
     "canfield": {
       "name": "Quack Canfield",

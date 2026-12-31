@@ -271,10 +271,11 @@ def detail_page(locale, slug, ui, games, english, interface_languages):
     sections = []
     if 'strategy' in game:
         sections.append(('game-strategy', game['strategy']['heading'], game['strategy']['paragraphs']))
+    # A separate illustrated move leaves the example available as a tactics tip.
+    if not shots or 'move' in game:
+        sections.append(('game-tactics' if shots else 'game-tip', ui['tip'], [game['example']]))
     if 'features' in game:
         sections.append(('game-features', game['feature_title'], game['features']))
-    else:
-        sections.append(('game-tactics' if shots else 'game-tip', ui['tip'], [game['example']]))
     extra = ''
     for anchor, title, texts in sections:
         paragraphs = '\n            '.join(f'<p>{escape(text)}</p>' for text in texts)

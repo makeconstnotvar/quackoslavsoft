@@ -34,8 +34,9 @@ SCREENS = {
     'caravan': ('island', 'crocodile'),
     'spider': ('table', 'menu', 'combo', 'cards'),
     'durak': ('attack', 'opponents', 'defense', 'decks'),
+    'forty-thieves': ('table', 'menu', 'album', 'queen'),
     **{slug: ('table', 'rules') for slug in (
-        'tripeaks', 'pyramid', 'forty-thieves', 'poker-square', 'accordion', 'calculation',
+        'tripeaks', 'pyramid', 'poker-square', 'accordion', 'calculation',
     )},
 }
 APP_STORE_IDS = {

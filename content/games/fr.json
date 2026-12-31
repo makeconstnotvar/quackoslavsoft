@@ -179,23 +179,31 @@
     },
     "forty-thieves": {
       "name": "Quack Quarante voleurs",
-      "card": "Répartissez deux jeux de cartes en huit piles avec un seul passage dans la pioche.",
-      "intro": "Les Quarante Voleurs se jouent avec 104 cartes. Chacune des quatre couleurs remplit deux piles, de l’as au roi.",
+      "card": "Entre deux cartes identiques, choisissez celle qui libère une carte utile. Vous n’avez qu’un tour de pioche.",
+      "intro": "Jouez aux Quarante voleurs, un solitaire à deux jeux de cartes, hors ligne et sans publicité. Chacune des 512 donnes a une solution.",
       "rules": [
-        "Dans les colonnes, empilez les cartes en ordre décroissant et dans la même couleur.",
-        "Déplacez une seule carte à la fois. Une colonne vide accueille n’importe quelle carte.",
-        "Piochez une carte à la fois. Jouez la carte du dessus de la défausse pour accéder à la précédente."
+        "Les 40 cartes visibles forment dix colonnes de quatre. Réunissez les 104 cartes sur huit piles, de l’as au roi, à raison de deux piles par couleur.",
+        "Déplacez une seule carte à la fois. Dans les colonnes, formez des suites décroissantes de même couleur. Une colonne vide accueille toute carte libre.",
+        "Parcourez une seule fois les 64 cartes de la pioche, une à une. Seule la carte du dessus de la défausse est disponible."
       ],
-      "example": "Si les deux valets identiques peuvent rejoindre leur pile, choisissez celui qui dégage une carte utile ou libère une colonne.",
-      "question": "Peut-on reprendre la pioche depuis le début ?",
-      "answer": "Vous disposez d’un seul passage. Une fois la pioche épuisée, il reste possible de jouer depuis les colonnes et le dessus de la défausse.",
+      "example": "Vous avez deux 6♦ pour un seul 7♦. Le premier cache le 9♣, le second l’A♥. Posez le second 6♦ sur le 7♦ pour commencer une pile avec l’A♥ et y ajouter aussitôt le 2♥.",
+      "question": "Que faire si la partie se bloque ?",
+      "answer": "Demandez un indice ou annulez un coup pour essayer une autre approche. Vous pouvez aussi rejouer la même donne depuis le début. La partie s’enregistre automatiquement sur votre appareil.",
       "alias": "Quack Les Quarante Voleurs",
       "screens": [
-        "Trois as disponibles",
-        "Deux as pour le 2♣"
+        "La table après 77 coups",
+        "Menu principal",
+        "Les cœurs du jeu Âge d’or",
+        "La dame de cœur de Bazar de nuit en gros plan"
       ],
-      "move": "Placez l’A♥ de la première colonne sur une pile du haut. Posez dessus le 2♥ de la deuxième colonne. Vous libérez ainsi le 10♠.",
-      "title": "Solitaire Quarante voleurs sur iPhone et iPad | Quack Games"
+      "move": "Sur la première image, déplacez le 4♥ de la neuvième colonne sur le 3♥ du haut. Ajoutez le 5♥, le 6♥ puis le 7♥, un par un. Vous pouvez maintenant poser le 4♦ de la première colonne sur le 5♦ ainsi dégagé.",
+      "title": "Solitaire Quarante voleurs sur iPhone et iPad | Quack Games",
+      "feature_title": "Nouveautés de la version 1.3.0",
+      "features": [
+        "Choisissez parmi six jeux de cartes et neuf dos. Les deux nouveaux jeux, Bazar de nuit et Âge d’or, réunissent 104 illustrations et proposent chacun trois modes d’affichage. Dans « Cartes et dos », touchez une carte pour l’agrandir.",
+        "Placez la pioche à gauche ou à droite. Dans « Règles et conseils », touchez « Voir le coup » pour suivre un exemple animé."
+      ],
+      "preview": "Les captures montrent la version 1.3.0. La version disponible sur l’App Store peut être différente."
     },
     "canfield": {
       "name": "Quack Canfield",

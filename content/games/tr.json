@@ -176,22 +176,30 @@
     },
     "forty-thieves": {
       "name": "Quack Kırk Haramiler",
-      "card": "İki destedeki kartları tek tek taşı. Çekme destesini yalnızca bir kez dolaşabilirsin.",
-      "intro": "Kırk Haramiler’de 104 kart ve sekiz hedef yığını vardır. Her kart türü için iki ayrı yığında astan papaza kadar birer dizi oluştur.",
+      "card": "Aynı karttan iki tane varsa hangisini oynamak sana yeni bir hamle kazandırır? Çekme destesini yalnızca bir kez geçebilirsin.",
+      "intro": "İki desteyle oynanan Kırk Haramiler Solitaire’i çevrimdışı ve reklamsız oyna. 512 farklı dağılımın her birinin çözümü var.",
       "rules": [
-        "Sütunlarda aynı türden kartları büyükten küçüğe diz.",
-        "Her hamlede tek bir açık kart taşı. Boş bir sütuna istediğin kartı koyabilirsin.",
-        "Desteden birer kart aç. Iskartanın en üstündeki kartı oynadığında alttaki kart açılır."
+        "Başlangıçta 10 sütunda dörder açık kart, toplam 40 kart vardır. 104 kartı astan papaza doğru sekiz hedef yığınında topla. Her kart türü için iki yığın oluştur.",
+        "Her hamlede tek kart taşı. Sütunlarda kartları aynı türden bir üst değerdeki kartın üzerine koy. Boş bir sütuna istediğin açık kartı taşıyabilirsin.",
+        "Çekme destesindeki 64 kartı tek tek aç. Desteyi yalnızca bir kez geçebilirsin. Iskartanın en üstündeki kartı oynayabilirsin."
       ],
-      "example": "Aynı hedef yığınına koyabileceğin iki vale varsa işe yarar bir kartı açacak veya bir sütunu boşaltacak olanı seç.",
-      "question": "Kırk Haramiler’de çekme destesini iki kez dolaşabilir miyim?",
-      "answer": "Çekme destesini bir kez dolaşabilirsin. Son kartı açtıktan sonra da sütunlardaki kartları ve ıskartanın en üstündeki kartı oynayabilirsin.",
+      "example": "İki 6♦ var ama yalnızca bir 7♦ açık. İlk altılının altında 9♣, ikincisinin altında A♥ var. İkinci altılıyı 7♦ üzerine koy. Böylece A♥ ile bir hedef yığını başlatıp üzerine 2♥ koyabilirsin.",
+      "question": "Hamle bulamazsam ne yapabilirim?",
+      "answer": "İpucu alabilir, son hamleni geri alabilir veya aynı dağılımla baştan başlayabilirsin. Oyun cihazına otomatik olarak kaydedilir.",
       "screens": [
-        "Üç açık as",
-        "2♣ için iki farklı as"
+        "77 hamleden sonra oyun masası",
+        "Ana menü",
+        "Altın Çağ destesinin kupaları",
+        "Gece Pazarı destesinden kupa kızının yakın planı"
       ],
-      "move": "İlk sütundaki A♥ kartını üstteki hedef yığınlarından birine taşı. Üzerine ikinci sütundaki 2♥ kartını koy. Böylece 10♠ açığa çıkar.",
-      "title": "Kırk Haramiler Solitaire · iPhone ve iPad | Quack Games"
+      "move": "Dokuzuncu sütundaki 4♥ kartını üst sıradaki 3♥ üzerine koy. Ardından aynı yığına sırasıyla 5♥, 6♥ ve 7♥ kartlarını taşı. Açığa çıkan 5♦ üzerine ilk sütundaki 4♦ kartını koy.",
+      "title": "Kırk Haramiler Solitaire · iPhone ve iPad | Quack Games",
+      "feature_title": "1.3.0 sürümündeki yenilikler",
+      "features": [
+        "Altı deste ve dokuz kart arkası arasından seçim yap. İki yeni deste, Gece Pazarı ve Altın Çağ, toplam 104 farklı çizim içeriyor. İkisinde de üç görünüm seçeneği var. “Kart yüzleri ve arkaları” bölümünde bir karta dokunarak resmi büyütebilirsin.",
+        "Çekme destesini sola veya sağa yerleştirebilirsin. “Kurallar ve ipuçları” bölümünde “Hamleyi göster” düğmesine dokunarak kartların nasıl hareket ettiğini izle."
+      ],
+      "preview": "Görseller 1.3.0 sürümüne aittir. App Store’daki sürüm farklı olabilir."
     },
     "canfield": {
       "name": "Quack Canfield",

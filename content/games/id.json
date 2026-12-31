@@ -175,22 +175,30 @@
     },
     "forty-thieves": {
       "name": "Quack Empat Puluh Pencuri",
-      "card": "Susun dua set kartu dengan memindahkan satu kartu tiap langkah. Tumpukan ambil hanya bisa dibuka sekali.",
-      "intro": "Empat Puluh Pencuri (Forty Thieves) memakai 104 kartu dan delapan tumpukan tujuan. Setiap jenis kartu memiliki dua tumpukan yang masing-masing dimulai dari as dan berakhir dengan raja.",
+      "card": "Dari dua kartu yang sama, pilih yang membuka jalan untuk langkah berikutnya. Kartu cadangan hanya bisa dibuka satu putaran.",
+      "intro": "Mainkan Empat Puluh Pencuri, solitaire dengan dua dek kartu, secara offline tanpa iklan. Semua 512 susunan awal bisa diselesaikan.",
       "rules": [
-        "Susun kartu sejenis di tiap kolom secara berurutan dari nilai tinggi ke rendah.",
-        "Pindahkan satu kartu terbuka tiap langkah. Kartu apa saja bisa mengawali kolom kosong.",
-        "Buka kartu satu per satu dari tumpukan ambil. Mainkan kartu teratas buangan agar kartu di bawahnya terbuka."
+        "Di awal permainan, 40 kartu terbuka tersusun dalam 10 kolom, masing-masing berisi empat kartu. Susun semua 104 kartu dari as hingga raja di delapan fondasi, dua untuk setiap jenis kartu.",
+        "Pindahkan satu kartu tiap langkah. Di kolom, taruh kartu di atas kartu sejenis yang nilainya satu tingkat lebih tinggi. Kolom kosong bisa diisi kartu apa pun yang bisa dimainkan.",
+        "Buka 64 kartu cadangan satu per satu. Kamu hanya punya satu putaran. Dari tumpukan buangan, hanya kartu teratas yang bisa dimainkan."
       ],
-      "example": "Jika ada dua jack yang sama dan keduanya cocok di tumpukan tujuan, pilih yang bisa membuka kartu yang kamu butuhkan atau mengosongkan satu kolom.",
-      "question": "Bisakah tumpukan ambil dibuka dua kali di Empat Puluh Pencuri?",
-      "answer": "Tumpukan ambil hanya bisa dibuka satu kali dari awal hingga akhir. Setelah kartu terakhir dibuka, kamu masih bisa memainkan kartu dari kolom dan kartu teratas buangan.",
+      "example": "Ada dua 6♦, tapi hanya satu 7♦ yang terbuka. Kartu 6♦ pertama menutupi 9♣ dan yang kedua menutupi A♥. Taruh 6♦ kedua di atas 7♦. Pindahkan A♥ ke fondasi kosong, lalu taruh 2♥ di atasnya.",
+      "question": "Bagaimana kalau aku kehabisan langkah?",
+      "answer": "Minta petunjuk, urungkan langkah terakhir, atau mainkan lagi susunan yang sama dari awal. Permainan tersimpan otomatis di perangkatmu.",
       "screens": [
-        "Tiga as siap dimainkan",
-        "Dua pilihan as untuk 2♣"
+        "Meja setelah 77 langkah",
+        "Menu utama",
+        "Kartu hati dari dek Zaman Keemasan",
+        "Ratu hati dari dek Pasar Malam diperbesar"
       ],
-      "move": "Pindahkan A♥ dari kolom pertama ke salah satu tumpukan tujuan. Taruh 2♥ dari kolom kedua di atasnya. Kartu 10♠ di bawahnya kini terbuka.",
-      "title": "Solitaire Empat Puluh Pencuri untuk iPhone dan iPad | Quack Games"
+      "move": "Pindahkan 4♥ dari kolom kesembilan ke atas 3♥ di baris atas. Tambahkan 5♥, 6♥, lalu 7♥ satu per satu ke fondasi yang sama. Sekarang kamu bisa menaruh 4♦ dari kolom pertama di atas 5♦ yang baru terbuka.",
+      "title": "Solitaire Empat Puluh Pencuri untuk iPhone dan iPad | Quack Games",
+      "feature_title": "Yang baru di versi 1.3.0",
+      "features": [
+        "Pilih dari enam dek dan sembilan desain punggung kartu. Dua dek baru, Pasar Malam dan Zaman Keemasan, punya total 104 ilustrasi. Masing-masing menawarkan tiga pilihan tampilan. Di “Muka dan belakang kartu”, ketuk kartu untuk memperbesar gambarnya.",
+        "Kamu bisa menaruh tumpukan kartu cadangan di kiri atau kanan. Di “Aturan dan tips”, ketuk “Lihat langkah” untuk menonton animasi contoh langkah."
+      ],
+      "preview": "Gambar menampilkan versi 1.3.0. Versi di App Store mungkin berbeda."
     },
     "canfield": {
       "name": "Quack Canfield",
