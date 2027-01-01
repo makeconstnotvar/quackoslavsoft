@@ -12,12 +12,12 @@
     "card_game": "İskambil oyunu",
     "related": "Diğer iskambil oyunları",
     "catalog_title": "İskambil ve solitaire oyunları",
-    "catalog_intro": "On beş farklı solitaire oyununu keşfet veya bilgisayara karşı klasik Durak oyna. Kuralları ve örnek bir hamleyi görmek için bir oyun seç.",
-    "catalog_description": "Quack Games kataloğunda Örümcek Solitaire, Klondike, Durak ve daha birçok iskambil oyununun kurallarını örnek hamleler ve taktik önerileriyle öğren.",
+    "catalog_intro": "Örümcek Solitaire ve Durak’ı çevrimdışı, reklamsız oyna. Örnek hamlelerle 15 solitaire oyununun kurallarını öğren.",
+    "catalog_description": "Bilgisayara karşı Durak oynamayı öğren. Örümcek Solitaire, Klondike ve FreeCell dâhil 15 solitaire oyununun kurallarını ve örnek hamlelerini incele.",
     "solitaires": "Diğer solitaire oyunları",
     "interface": "Uygulama dilleri",
-    "language_count": "{count} dil",
     "free_ios": "iPhone ve iPad için ücretsiz",
+    "free_android": "iPhone, iPad ve Android için ücretsiz",
     "ios_games": "iPhone ve iPad için solitaire oyunları",
     "move": "Örnek hamle",
     "arcades": "Arcade oyunları"
@@ -26,7 +26,7 @@
     "spider": {
       "name": "Quack Örümcek",
       "card": "Bir, iki veya dört kart türüyle oyna. Papazdan asa doğru sekiz dizi tamamla.",
-      "intro": "İki desteyle klasik Örümcek Solitaire’i çevrimdışı ve reklamsız oyna. Bir, iki veya dört kart türü ve üç zorluk seviyesinden birini seç. Her dağılımın bir çözümü var.",
+      "intro": "Örümcek Solitaire’i iki desteyle çevrimdışı ve reklamsız oyna. Kart türü sayısını (bir, iki veya dört) ve üç zorluk seviyesinden birini seç. Her dağılımın bir çözümü var.",
       "rules": [
         "Açık bir kartı veya aynı türden azalan bir diziyi bir değer büyük bir kartın üzerine ya da boş bir sütuna taşı.",
         "Aynı türden kartları papazdan asa kadar sıraladığında dizi masadan kalkar. Kazanmak için sekiz dizi tamamla.",
@@ -35,8 +35,8 @@
       "example": "İlk görselde yedinci sütunda karo papazından karo ikilisine kadar tüm kartlar sıralı. İlk sütundaki karo asını bu ikilinin üzerine taşı. Böylece tüm dizi masadan kalkar ve asın altındaki kart açılır.",
       "question": "Örümcek Solitaire’de boş sütun varken kart dağıtabilir miyim?",
       "answer": "Normalde kart dağıtmadan önce boş sütunları doldurman gerekir. Ayarlardan “Boş sütun varken de dağıt” seçeneğini açabilirsin. Masada ondan az kart kaldığında boş sütunları doldurmana gerek kalmaz. Yine de destede tam bir sıra dağıtacak kadar kart olmalı.",
-      "title": "iPhone ve iPad için reklamsız Örümcek Solitaire | Quack Games",
-      "feature_title": "Puanlar ve kişisel rekorlar",
+      "title": "Örümcek Solitaire – iPhone ve iPad için reklamsız | Quack Games",
+      "feature_title": "Puanlama ve art arda galibiyet bonusları",
       "features": [
         "Kapalı kartları açarak, aynı türden kartları sırayla birbirine ekleyerek ve papazdan asa kadar bir diziyi tamamlayarak puan kazanırsın. Art arda puan kazandıkça kombo çarpanın yükselir. Oyunu kısa sürede ve az hamleyle bitirmek, ayrıca farklı türlerdeki dizileri belirli bir sırayla tamamlamak sana bonus puan kazandırır.",
         "Her galibiyet bir sonraki oyunun çarpanını 0,1 artırır. Çarpan en fazla 2× olur. Seri boyunca aynı dağılımla yeniden başlamak için toplam üç hakkın var. İlk tekrar biriken puanlarının %10’una, ikincisi %20’sine, üçüncüsü ise %35’ine mal olur.",
@@ -56,12 +56,22 @@
           "Dört tür. Farklı türlerdeki kartları ayırmak için bir sütunu boş tut. Örneğin 8♠ üzerindeki 7♥ kartını boş sütuna taşıyarak 7♠ için yer açabilirsin."
         ]
       },
-      "alias": "Quack Örümcek Solitaire"
+      "alias": "Quack Örümcek Solitaire",
+      "faq": [
+        [
+          "Örümcek Solitaire’e internet olmadan devam edebilir miyim?",
+          "Evet. Oyun kartların dizilişini otomatik olarak cihazına kaydeder. Çevrimdışıyken de kaldığın yerden devam edebilirsin. Genel sıralamaya katılmak için internet bağlantısı gerekir."
+        ],
+        [
+          "Örümcek Solitaire’de papazı nereye taşıyabilirim?",
+          "Papazı yalnızca boş bir sütuna taşıyabilirsin. Papaz en büyük kart olduğu için asın üzerine konmaz. Bir sütunun sonunda sırasıyla maça papazı, kızı ve valesi varsa üçünü birlikte taşıyabilirsin."
+        ]
+      ]
     },
     "durak": {
       "name": "Quack Durak",
       "card": "36 kartlık desteyle bilgisayara karşı teke tek oyna. Beş zorluk seviyesinden birini seç.",
-      "intro": "36 kartlık desteyle bilgisayara karşı çevrimdışı Durak oyna. Beş zorluk seviyesinden birini seç. En üst seviyedeki rakip hem oyun dışı kalan kartları hem de masadan aldığın kartları hatırlar.",
+      "intro": "Durak’ta 36 kartlık desteyle bilgisayara karşı çevrimdışı oynarsın. Beş zorluk seviyesi var. En zor seviyede rakibin oyun dışı kalan kartları ve masadan aldığın kartları hatırlar.",
       "rules": [
         "Her oyuncuya altı kart dağıtılır. Destenin altındaki açık kart kozun türünü belirler.",
         "Atağı aynı türden daha büyük bir kartla ya da kozla karşıla. Bir kozu ancak daha büyük bir koz keser.",
@@ -70,7 +80,7 @@
       "example": "İlk görselde rakip kupa valesini bir papazla kapattı. Artık elindeki iki papazdan birini ekleyebilirsin. Koz karo olduğu için maça papazını oyna ve karo papazını savunmaya sakla.",
       "question": "Durak’ta bir sonraki atağı kim yapar?",
       "answer": "Atak sona erdiğinde savunan oyuncu tüm kartları karşılamışsa sıradaki atağı o yapar. Masadaki kartları eline alırsa sıra yine rakibindedir. Önce atağı yapan, ardından savunan oyuncu elini altı karta tamamlayana veya deste bitene kadar kart çeker.",
-      "title": "Bilgisayara karşı Durak – kurallar ve taktikler | Quack Games",
+      "title": "Durak nasıl oynanır? Kurallar ve taktikler | Quack Games",
       "feature_title": "Kontroller ve kart tasarımları",
       "features": [
         "Kart oynamak için karta dokun, yukarı kaydır ya da masaya sürükle. Resimli kurallarda atağa ne zaman kart ekleyebileceğini ve kozlarını nasıl saklayabileceğini görebilirsin.",
@@ -82,7 +92,17 @@
         "Üç karta karşı savunma",
         "Deste seçimi"
       ],
-      "preview": "Görseller 1.1.0 sürümüne aittir. App Store’daki sürüm farklı olabilir."
+      "preview": "Görseller 1.1.0 sürümüne aittir.",
+      "faq": [
+        [
+          "Durak’ta çevrimdışı oynadığım parti kaydedilir mi?",
+          "Evet. Bilgisayara karşı oynamak için kayıt olman veya internete bağlanman gerekmez. Oyun otomatik olarak cihazına kaydedilir. Geri döndüğünde kaldığın yerden devam edebilirsin."
+        ],
+        [
+          "Durak’ta altılı ası yenebilir mi?",
+          "Evet, altılı kozsa ve as başka bir türdense ası kesebilir. Örneğin koz karoysa karo altılısı maça asını keser. Koz asını hiçbir kart yenemez."
+        ]
+      ]
     },
     "klondike": {
       "name": "Quack Klondike",
@@ -95,7 +115,8 @@
       ],
       "example": "Aynı sekizlinin üzerine iki farklı yedili koyabiliyorsan önce altlarında neler olduğuna bak. Kapalı bir kartın üzerindeki yediliyi taşırsan yeni bir kart açarsın.",
       "question": "Klondike’ta üçer kart çekerek nasıl oynanır?",
-      "answer": "Desteden ıskartaya üçer kart açarsın. Yalnızca en üstteki kartı oynayabilirsin. Alttaki karta ulaşmak için üstteki kartı oyna veya desteyi bir kez daha dolaş."
+      "answer": "Desteden ıskartaya üçer kart açarsın. Yalnızca en üstteki kartı oynayabilirsin. Alttaki karta ulaşmak için üstteki kartı oyna veya desteyi bir kez daha dolaş.",
+      "title": "Klondike Solitaire – birer veya üçer kart çekme | Quack Games"
     },
     "freecell": {
       "name": "Quack FreeCell",
@@ -108,7 +129,8 @@
       ],
       "example": "Son boş hücreyi kullanmadan önce masadaki aslara bak. Bir asın üzerindeki diziyi taşımak için o hücreye ihtiyacın olabilir.",
       "question": "FreeCell’de kaç kartı birlikte taşıyabilirim?",
-      "answer": "Boş sütun yoksa bir boş hücreyle iki kart, iki boş hücreyle üç kart taşıyabilirsin. Kartları taşıyacağın sütun dışındaki her boş sütun bu sayıyı ikiye katlar."
+      "answer": "Boş sütun yoksa bir boş hücreyle iki kart, iki boş hücreyle üç kart taşıyabilirsin. Kartları taşıyacağın sütun dışındaki her boş sütun bu sayıyı ikiye katlar.",
+      "title": "FreeCell kuralları – kaç kart birlikte taşınabilir? | Quack Games"
     },
     "yukon": {
       "name": "Quack Yukon",
@@ -121,7 +143,8 @@
       ],
       "example": "Kırmızı bir yediliyi, altındaki kız ve üçlüyle birlikte siyah bir sekizlinin üzerine taşıyabilirsin. Arada kalan kartları açmak için böyle hamleler ara.",
       "question": "Yukon’da çekme destesi var mı?",
-      "answer": "Destedeki bütün kartlar oyunun başında sütunlara dağıtılır. Kapalı bir kartı açmak için üzerindeki grubu taşıyabileceğin bir yer bul."
+      "answer": "Destedeki bütün kartlar oyunun başında sütunlara dağıtılır. Kapalı bir kartı açmak için üzerindeki grubu taşıyabileceğin bir yer bul.",
+      "title": "Yukon Solitaire – kart grupları nasıl taşınır? | Quack Games"
     },
     "tripeaks": {
       "name": "Quack Üç Tepe",
@@ -172,7 +195,8 @@
       ],
       "example": "Kupa yedilisinden sonraki kare boşsa oraya kupa sekizlisini taşı. Hamleden önce sekizlinin boşaltacağı karenin önünde hangi kartın olduğuna bak.",
       "question": "Montana’da yeniden dağıtınca hangi kartlar yerinde kalır?",
-      "answer": "Her sıranın başında ikiliyle başlayan doğru dizi yerinde kalır. Hemen ardından bir kare boş bırakılır. Kalan kartlar karıştırılır. İki kez yeniden dağıtabilirsin."
+      "answer": "Her sıranın başında ikiliyle başlayan doğru dizi yerinde kalır. Hemen ardından bir kare boş bırakılır. Kalan kartlar karıştırılır. İki kez yeniden dağıtabilirsin.",
+      "title": "Montana Solitaire – kurallar ve yeniden dağıtım | Quack Games"
     },
     "forty-thieves": {
       "name": "Quack Kırk Haramiler",
@@ -199,7 +223,7 @@
         "Altı deste ve dokuz kart arkası arasından seçim yap. İki yeni deste, Gece Pazarı ve Altın Çağ, toplam 104 farklı çizim içeriyor. İkisinde de üç görünüm seçeneği var. “Kart yüzleri ve arkaları” bölümünde bir karta dokunarak resmi büyütebilirsin.",
         "Çekme destesini sola veya sağa yerleştirebilirsin. “Kurallar ve ipuçları” bölümünde “Hamleyi göster” düğmesine dokunarak kartların nasıl hareket ettiğini izle."
       ],
-      "preview": "Görseller 1.3.0 sürümüne aittir. App Store’daki sürüm farklı olabilir."
+      "preview": "Görseller 1.3.0 sürümüne aittir."
     },
     "canfield": {
       "name": "Quack Canfield",
@@ -212,7 +236,8 @@
       ],
       "example": "Siyah onlunun üzerine hem yedekteki hem de ıskartadaki bir dokuzluyu koyabiliyorsan yedektekini seç. Böylece altında hangi kartın olduğunu görürsün.",
       "question": "İlk hedef yığını kızla başlarsa hangi kartla biter?",
-      "answer": "Kızdan sonra papaz, ardından as gelir. Aynı türden kartları sırayla ekleyerek yığını valeyle tamamla."
+      "answer": "Kızdan sonra papaz, ardından as gelir. Aynı türden kartları sırayla ekleyerek yığını valeyle tamamla.",
+      "title": "Canfield Solitaire – yedek kartlar nasıl kullanılır? | Quack Games"
     },
     "monte-carlo": {
       "name": "Quack Monte Carlo",
@@ -225,7 +250,8 @@
       ],
       "example": "Dört dokuzlu yan yana duruyorsa önce sıranın bir ucundaki çifti kaldır. Böylece kalan iki dokuzlu da yan yana kalır.",
       "question": "Monte Carlo’da çapraz duran kartlar komşu sayılır mı?",
-      "answer": "Evet. Kareleri bir köşede birleşen iki kart aynı değerdeyse ikisini birlikte kaldırabilirsin."
+      "answer": "Evet. Kareleri bir köşede birleşen iki kart aynı değerdeyse ikisini birlikte kaldırabilirsin.",
+      "title": "Monte Carlo Solitaire – hangi kartlar eşleşir? | Quack Games"
     },
     "poker-square": {
       "name": "Quack Poker Karesi",
@@ -276,7 +302,8 @@
       ],
       "example": "Kupa beşlisini kupa altılısının üzerine koymadan önce altılının altında kupa dörtlüsü olup olmadığına bak. Hedef yığınına önce dörtlüyü göndermen gerekir.",
       "question": "La Belle Lucie’de yeniden dağıtınca ne olur?",
-      "answer": "Hedef yığınları yerinde kalır. Yelpazelerde kalan kartlar karıştırılıp en fazla üçer kartlık gruplar hâlinde yeniden dağıtılır. İki kez yeniden dağıtabilirsin."
+      "answer": "Hedef yığınları yerinde kalır. Yelpazelerde kalan kartlar karıştırılıp en fazla üçer kartlık gruplar hâlinde yeniden dağıtılır. İki kez yeniden dağıtabilirsin.",
+      "title": "La Belle Lucie – yelpazelerle nasıl oynanır? | Quack Games"
     },
     "calculation": {
       "name": "Quack Hesap",
@@ -308,7 +335,8 @@
       ],
       "example": "İlk hedef yığını yediliyle başladıysa diğer üç yediliyi ara. Her biri kendi türü için yeni bir hedef yığını açar.",
       "question": "Ozmoz’da üzeri kapalı bir kart da yeni bir hamleye izin verir mi?",
-      "answer": "Evet. Örneğin ikinci yığında sinek topluyorsan ilk yığında bir beşli bulunması yeterli. Üstüne başka kartlar konmuş olsa bile ikinci yığına sinek beşlisini ekleyebilirsin."
+      "answer": "Evet. Örneğin ikinci yığında sinek topluyorsan ilk yığında bir beşli bulunması yeterli. Üstüne başka kartlar konmuş olsa bile ikinci yığına sinek beşlisini ekleyebilirsin.",
+      "title": "Ozmoz Solitaire – hedef yığınları nasıl tamamlanır? | Quack Games"
     },
     "caravan": {
       "name": "Quack Ördek Kervanı",

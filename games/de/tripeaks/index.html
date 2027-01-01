@@ -23,8 +23,8 @@
   <link rel="alternate" hreflang="ja" href="https://quackoslavsoft.ru/games/ja/tripeaks/">
   <link rel="alternate" hreflang="x-default" href="https://quackoslavsoft.ru/games/en/tripeaks/">
   <link rel="icon" type="image/png" href="/assets/quackoslav-favicon.png">
-  <link rel="stylesheet" href="/styles.css?v=75c476b9ef80">
-  <link rel="stylesheet" href="/games/games.css?v=11b45b24c7ed">
+  <link rel="stylesheet" href="/styles.css?v=57d70f6beb75">
+  <link rel="stylesheet" href="/games/games.css?v=eff305730c73">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Quackoslav Software">
   <meta property="og:locale" content="de_DE">
@@ -71,14 +71,25 @@
       "logo": "https://quackoslavsoft.ru/assets/quackoslav-logo.png",
       "email": "support@quackoslavsoft.ru"
     },
-    "installUrl": "https://apps.apple.com/app/id6844260984",
-    "operatingSystem": "iOS, iPadOS",
+    "operatingSystem": [
+      "iOS",
+      "iPadOS"
+    ],
     "gamePlatform": [
       "iPhone",
       "iPad"
     ],
     "applicationCategory": "GameApplication",
+    "installUrl": "https://apps.apple.com/app/id6844260984",
     "isAccessibleForFree": true,
+    "offers": [
+      {
+        "@type": "Offer",
+        "price": 0,
+        "url": "https://apps.apple.com/app/id6844260984",
+        "name": "App Store"
+      }
+    ],
     "screenshot": [
       "https://quackoslavsoft.ru/games/media/de/tripeaks-table.webp?v=d28f1613753b",
       "https://quackoslavsoft.ru/games/media/de/tripeaks-rules.webp?v=b247b1cbcf1a"
@@ -108,6 +119,9 @@
     "caption": "Zwei Sechsen und die 5♥ ganz unten",
     "width": 804,
     "height": 1743
+  },
+  "isPartOf": {
+    "@id": "https://quackoslavsoft.ru/#website"
   }
 }
   </script>
@@ -144,21 +158,21 @@
       <header class="showcase">
         <div class="showcase-copy">
           <div class="showcase-title">
-            <img class="game-cover" src="/games/media/tripeaks.webp" alt="" width="320" height="320">
+            <img class="game-cover" src="/games/media/tripeaks.webp" srcset="/games/media/preview/6751d31f43fb-160.webp 160w, /games/media/tripeaks.webp 320w" sizes="80px" alt="" width="320" height="320">
             <h1>Quack TriPeaks</h1>
           </div>
           <p class="hero-lead">Beim TriPeaks-Solitär räumst du 28 Karten in Form von drei Gipfeln ab. Jeder Zug richtet sich nach der obersten Karte der Ablage.</p>
           <div class="game-actions"><a class="button button-primary" href="https://apps.apple.com/app/apple-store/id6844260984?pt=129492543&amp;ct=tripeaks_game&amp;mt=8" aria-label="Quack TriPeaks · App Store">App Store</a><a class="button button-quiet" href="#game-rules">So wird gespielt</a></div>
           <p class="store-availability">Kostenlos für iPhone und iPad</p>
-          <dl class="game-facts"><dt>Sprache der Spieloberfläche</dt><dd>11 Sprachen</dd></dl>
+          <details class="game-facts languages"><summary>Sprache der Spieloberfläche (11)</summary><p><span lang="ru">Русский</span> · <span lang="en">English</span> · <span lang="es">Español</span> · <span lang="pt-BR">Português (Brasil)</span> · <span lang="fr">Français</span> · <span lang="de">Deutsch</span> · <span lang="it">Italiano</span> · <span lang="tr">Türkçe</span> · <span lang="id">Bahasa Indonesia</span> · <span lang="ja">日本語</span> · <span lang="zh-Hans">简体中文</span></p></details>
         </div>
         <div class="screen-pair">
           <figure>
-            <a href="/games/media/de/tripeaks-table.webp?v=d28f1613753b"><img class="game-screen" src="/games/media/de/tripeaks-table.webp?v=d28f1613753b" alt="Quack TriPeaks · Zwei Sechsen und die 5♥ ganz unten" width="804" height="1743" fetchpriority="high"></a>
+            <a href="/games/media/de/tripeaks-table.webp?v=d28f1613753b"><img class="game-screen" src="/games/media/de/tripeaks-table.webp?v=d28f1613753b" srcset="/games/media/preview/d28f1613753b-540.webp 540w, /games/media/de/tripeaks-table.webp?v=d28f1613753b 804w" sizes="(max-width: 580px) calc(50vw - 21px), (max-width: 850px) 265px, min(22vw, 255px)" alt="Quack TriPeaks · Zwei Sechsen und die 5♥ ganz unten" width="804" height="1743" fetchpriority="high"></a>
             <figcaption>Zwei Sechsen und die 5♥ ganz unten</figcaption>
           </figure>
           <figure>
-            <a href="/games/media/de/tripeaks-rules.webp?v=b247b1cbcf1a"><img class="game-screen" src="/games/media/de/tripeaks-rules.webp?v=b247b1cbcf1a" alt="Quack TriPeaks · König auf Ass" width="804" height="1743" decoding="async"></a>
+            <a href="/games/media/de/tripeaks-rules.webp?v=b247b1cbcf1a"><img class="game-screen" src="/games/media/de/tripeaks-rules.webp?v=b247b1cbcf1a" srcset="/games/media/preview/b247b1cbcf1a-540.webp 540w, /games/media/de/tripeaks-rules.webp?v=b247b1cbcf1a 804w" sizes="(max-width: 580px) calc(50vw - 21px), (max-width: 850px) 265px, min(22vw, 255px)" alt="Quack TriPeaks · König auf Ass" width="804" height="1743" decoding="async"></a>
             <figcaption>König auf Ass</figcaption>
           </figure>
         </div>
@@ -193,23 +207,24 @@
       <ul class="game-list game-list-related">
         <li>
           <a class="game-row" href="/games/de/pyramid/">
-            <img src="/games/media/pyramid.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/pyramid.webp" srcset="/games/media/preview/6a2e6d717d53-160.webp 160w, /games/media/pyramid.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack Pyramide</h3><p>Räume die Pyramide ab, indem du Paare mit dem Gesamtwert 13 findest.</p></div>
           </a>
         </li>
         <li>
           <a class="game-row" href="/games/de/monte-carlo/">
-            <img src="/games/media/monte-carlo.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/monte-carlo.webp" srcset="/games/media/preview/ea70994e25a7-160.webp 160w, /games/media/monte-carlo.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack Monte Carlo</h3><p>Entferne benachbarte Paare mit demselben Rang von einem Feld mit fünf mal fünf Karten.</p></div>
           </a>
         </li>
         <li>
           <a class="game-row" href="/games/de/klondike/">
-            <img src="/games/media/klondike.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/klondike.webp" srcset="/games/media/preview/e8c4daaccae6-160.webp 160w, /games/media/klondike.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack Klondike</h3><p>Sortiere alle vier Farben vom Ass bis zum König. Ziehe dabei eine oder drei Karten auf einmal.</p></div>
           </a>
         </li>
       </ul>
+      <a class="choose-link" href="/games/de/#choose">Welche Solitärvariante passt zu mir?</a>
     </section>
   </main>
   <footer class="site-footer">

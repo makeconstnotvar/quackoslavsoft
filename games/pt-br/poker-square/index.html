@@ -23,8 +23,8 @@
   <link rel="alternate" hreflang="ja" href="https://quackoslavsoft.ru/games/ja/poker-square/">
   <link rel="alternate" hreflang="x-default" href="https://quackoslavsoft.ru/games/en/poker-square/">
   <link rel="icon" type="image/png" href="/assets/quackoslav-favicon.png">
-  <link rel="stylesheet" href="/styles.css?v=75c476b9ef80">
-  <link rel="stylesheet" href="/games/games.css?v=11b45b24c7ed">
+  <link rel="stylesheet" href="/styles.css?v=57d70f6beb75">
+  <link rel="stylesheet" href="/games/games.css?v=eff305730c73">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Quackoslav Software">
   <meta property="og:locale" content="pt_BR">
@@ -75,14 +75,25 @@
       "Quack Pôquer Quadrado",
       "Quack Poker Squares"
     ],
-    "installUrl": "https://apps.apple.com/app/id6844261052",
-    "operatingSystem": "iOS, iPadOS",
+    "operatingSystem": [
+      "iOS",
+      "iPadOS"
+    ],
     "gamePlatform": [
       "iPhone",
       "iPad"
     ],
     "applicationCategory": "GameApplication",
+    "installUrl": "https://apps.apple.com/app/id6844261052",
     "isAccessibleForFree": true,
+    "offers": [
+      {
+        "@type": "Offer",
+        "price": 0,
+        "url": "https://apps.apple.com/app/id6844261052",
+        "name": "App Store"
+      }
+    ],
     "screenshot": [
       "https://quackoslavsoft.ru/games/media/pt-br/poker-square-table.webp?v=37960e8d3261",
       "https://quackoslavsoft.ru/games/media/pt-br/poker-square-rules.webp?v=739e233a0711"
@@ -112,6 +123,9 @@
     "caption": "Duas casas vazias à direita",
     "width": 804,
     "height": 1743
+  },
+  "isPartOf": {
+    "@id": "https://quackoslavsoft.ru/#website"
   }
 }
   </script>
@@ -148,21 +162,21 @@
       <header class="showcase">
         <div class="showcase-copy">
           <div class="showcase-title">
-            <img class="game-cover" src="/games/media/poker-square.webp" alt="" width="320" height="320">
+            <img class="game-cover" src="/games/media/poker-square.webp" srcset="/games/media/preview/d76c93d3f5cf-160.webp 160w, /games/media/poker-square.webp 320w" sizes="80px" alt="" width="320" height="320">
             <h1>Quack Quadrado de Pôquer</h1>
           </div>
           <p class="hero-lead">No Quack Quadrado de Pôquer, cada carta conta para duas mãos. Preencha um tabuleiro de cinco por cinco e some pelo menos cem pontos.</p>
           <div class="game-actions"><a class="button button-primary" href="https://apps.apple.com/app/apple-store/id6844261052?pt=129492543&amp;ct=poker_square_game&amp;mt=8" aria-label="Quack Quadrado de Pôquer · App Store">App Store</a><a class="button button-quiet" href="#game-rules">Como jogar</a></div>
           <p class="store-availability">Grátis para iPhone e iPad</p>
-          <dl class="game-facts"><dt>Idiomas do jogo</dt><dd>11 idiomas</dd></dl>
+          <details class="game-facts languages"><summary>Idiomas do jogo (11)</summary><p><span lang="ru">Русский</span> · <span lang="en">English</span> · <span lang="es">Español</span> · <span lang="pt-BR">Português (Brasil)</span> · <span lang="fr">Français</span> · <span lang="de">Deutsch</span> · <span lang="it">Italiano</span> · <span lang="tr">Türkçe</span> · <span lang="id">Bahasa Indonesia</span> · <span lang="ja">日本語</span> · <span lang="zh-Hans">简体中文</span></p></details>
         </div>
         <div class="screen-pair">
           <figure>
-            <a href="/games/media/pt-br/poker-square-table.webp?v=37960e8d3261"><img class="game-screen" src="/games/media/pt-br/poker-square-table.webp?v=37960e8d3261" alt="Quack Quadrado de Pôquer · Duas casas vazias à direita" width="804" height="1743" fetchpriority="high"></a>
+            <a href="/games/media/pt-br/poker-square-table.webp?v=37960e8d3261"><img class="game-screen" src="/games/media/pt-br/poker-square-table.webp?v=37960e8d3261" srcset="/games/media/preview/37960e8d3261-540.webp 540w, /games/media/pt-br/poker-square-table.webp?v=37960e8d3261 804w" sizes="(max-width: 580px) calc(50vw - 21px), (max-width: 850px) 265px, min(22vw, 255px)" alt="Quack Quadrado de Pôquer · Duas casas vazias à direita" width="804" height="1743" fetchpriority="high"></a>
             <figcaption>Duas casas vazias à direita</figcaption>
           </figure>
           <figure>
-            <a href="/games/media/pt-br/poker-square-rules.webp?v=739e233a0711"><img class="game-screen" src="/games/media/pt-br/poker-square-rules.webp?v=739e233a0711" alt="Quack Quadrado de Pôquer · Cinco cartas de copas valem 20 pontos" width="804" height="1743" decoding="async"></a>
+            <a href="/games/media/pt-br/poker-square-rules.webp?v=739e233a0711"><img class="game-screen" src="/games/media/pt-br/poker-square-rules.webp?v=739e233a0711" srcset="/games/media/preview/739e233a0711-540.webp 540w, /games/media/pt-br/poker-square-rules.webp?v=739e233a0711 804w" sizes="(max-width: 580px) calc(50vw - 21px), (max-width: 850px) 265px, min(22vw, 255px)" alt="Quack Quadrado de Pôquer · Cinco cartas de copas valem 20 pontos" width="804" height="1743" decoding="async"></a>
             <figcaption>Cinco cartas de copas valem 20 pontos</figcaption>
           </figure>
         </div>
@@ -196,23 +210,24 @@
       <ul class="game-list game-list-related">
         <li>
           <a class="game-row" href="/games/pt-br/monte-carlo/">
-            <img src="/games/media/monte-carlo.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/monte-carlo.webp" srcset="/games/media/preview/ea70994e25a7-160.webp 160w, /games/media/monte-carlo.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack Monte Carlo</h3><p>Retire pares de cartas vizinhas e aproxime as que sobrarem para achar novos pares.</p></div>
           </a>
         </li>
         <li>
           <a class="game-row" href="/games/pt-br/calculation/">
-            <img src="/games/media/calculation.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/calculation.webp" srcset="/games/media/preview/5163a3d751e1-160.webp 160w, /games/media/calculation.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack Cálculo</h3><p>Monte quatro sequências que avançam de um em um, de dois em dois, de três em três e de quatro em quatro.</p></div>
           </a>
         </li>
         <li>
-          <a class="game-row" href="/games/pt-br/osmosis/">
-            <img src="/games/media/osmosis.webp" alt="" width="72" height="72" loading="lazy">
-            <div><h3>Quack Osmose</h3><p>Para completar um naipe, acompanhe os valores que já apareceram na base anterior.</p></div>
+          <a class="game-row" href="/games/pt-br/durak/">
+            <img src="/games/media/durak.webp" srcset="/games/media/preview/89df9b0582d2-160.webp 160w, /games/media/durak.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
+            <div><h3>Quack Durak</h3><p>No Durak, jogo de cartas russo, use os trunfos para se defender e esvazie a mão antes do computador.</p></div>
           </a>
         </li>
       </ul>
+      <a class="choose-link" href="/games/pt-br/#choose">Qual jogo de paciência escolher?</a>
     </section>
   </main>
   <footer class="site-footer">

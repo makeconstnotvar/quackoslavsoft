@@ -11,13 +11,16 @@
 .games-intro .hero-lead, .game-heading .hero-lead { max-width: 62ch; margin: 0; }
 .game-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; padding: 0; margin: 0; list-style: none; }
 .game-list > li { display: flex; min-width: 0; border-bottom: 1px solid var(--line); align-items: center; container-type: inline-size; flex-wrap: wrap; }
-.game-list .game-row:has(+ .store-link) { flex: 1 1 0; min-width: 0; }
-.game-list .store-link { margin-inline: 10px 4px; }
-.game-list-featured .store-link { margin-inline: 0 18px; --offset: 122px; }
+.game-list .game-row:has(+ :is(.store-link, .store-pair)) { flex: 1 1 0; min-width: 0; }
+.game-list li > :is(.store-link, .store-pair) { margin-inline: 10px 4px; }
+.game-list-featured li > :is(.store-link, .store-pair) { margin-inline: 0 18px; --offset: 122px; }
 @container (max-width: 450px) {
-  .game-list .game-row:has(+ .store-link) { flex-basis: 100%; padding-bottom: 9px; }
-  .game-list .store-link { margin: 0 0 16px 84px; }
-  .game-list-featured .store-link { margin-left: var(--offset); }
+  .game-list .game-row:has(+ :is(.store-link, .store-pair)) { flex-basis: 100%; padding-bottom: 9px; }
+  .game-list li > :is(.store-link, .store-pair) { margin: 0 0 16px var(--offset, 84px); }
+  .game-list .store-pair { flex-direction: row; flex-wrap: wrap; }
+}
+@container (max-width: 345px) {
+  .game-list-featured li > .store-pair { margin-left: 18px; }
 }
 .game-row { width: 100%; display: flex; align-items: center; gap: 16px; padding: 16px 4px; text-decoration: none; }
 .game-row > div { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
@@ -39,6 +42,11 @@
 .game-facts { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 20px 0 0; font-size: 14px; }
 .game-facts dt { font-weight: 750; }
 .game-facts dd { margin: 0; color: var(--muted); }
+.game-facts.languages { display: block; }
+.languages summary { width: fit-content; padding-block: 10px; cursor: pointer; font-weight: 700; }
+.languages p { margin: 0 0 12px; line-height: 1.65; color: var(--muted); }
+.languages span { white-space: nowrap; }
+.languages + .game-preview { margin-top: 0; }
 .game-guide { padding-top: clamp(32px, 5vw, 58px); border-top: 1px solid var(--line); }
 .game-prose { max-width: 68ch; font-size: 17px; line-height: 1.68; }
 .game-prose section + section { margin-top: 34px; }
@@ -53,7 +61,7 @@
   .game-heading { grid-template-columns: 1fr; gap: 22px; }
   .game-cover { grid-row: 1; width: 100px; }
   .game-list-featured .game-row img { width: 64px; height: 64px; border-radius: 14px; }
-  .game-list-featured .store-link { --offset: 98px; }
+  .game-list-featured li > :is(.store-link, .store-pair) { --offset: 98px; }
 }
 
 .showcase, .game-guide-illustrated {
@@ -87,7 +95,20 @@
 .screen-pair figcaption { margin-top: 10px; text-align: center; color: var(--muted); font-size: 14px; line-height: 1.4; }
 .game-prose p + p { margin-top: 14px; }
 .game-prose h2, .screen-pair figcaption { overflow-wrap: anywhere; }
-#game-rules { scroll-margin-top: 24px; }
+#game-rules, #choose, #game-question { scroll-margin-top: 24px; }
+.selection { width: 100%; border-collapse: collapse; line-height: 1.55; text-align: left; }
+.selection :is(th, td) { padding: 18px; vertical-align: top; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+.selection thead { color: var(--olive-dark); background: #e7ecdb; }
+.selection th:first-child { width: 24%; }
+.selection th:nth-child(2) { width: 26%; }
+.selection a { color: var(--olive-dark); font-weight: 700; text-underline-offset: .2em; }
+@media (max-width: 680px) {
+  .selection thead { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
+  .selection tbody tr { display: grid; gap: 6px; padding-block: 18px; border-top: 1px solid var(--line); }
+  .selection tbody th:first-child, .selection td { width: auto; padding: 0; border: 0; }
+  .selection tbody th { color: var(--muted); font-size: 14px; }
+  .selection a { font-size: 18px; }
+}
 @media (max-width: 850px) {
   .showcase, .game-guide-illustrated { grid-template-columns: minmax(0, 1fr); gap: 26px; }
   .showcase .screen-pair { grid-area: auto; }

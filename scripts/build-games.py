@@ -2,24 +2,25 @@
 """Render the multilingual game catalog, game pages, and discovery files."""
 
 import argparse
+from datetime import date
 import json
 from html import escape
 from xml.sax.saxutils import escape as xml_escape
 
-from site_config import (APP_STORE_IDS, FEATURED, LANGUAGES, ORIGIN, ROBOTS, ROOT, ROUTES, SCREENS,
-                         game_path, locale_path, publisher, route_path, store_id, store_link,
-                         store_page, versioned)
+from site_config import (FEATURED, LANGUAGES, ORIGIN, ROBOTS, ROOT, ROUTES, SCREENS,
+                         game_path, locale_path, publisher, route_path, screen_paths, srcset, store_id,
+                         store_link, storefronts, versioned)
 
 GAMES = {
-    'spider': ('durak', 'klondike', 'freecell'), 'durak': ('spider', 'klondike', 'tripeaks'),
+    'spider': ('forty-thieves', 'klondike', 'durak'), 'durak': ('spider', 'poker-square', 'tripeaks'),
     'klondike': ('spider', 'yukon', 'canfield'), 'freecell': ('klondike', 'yukon', 'montana'),
     'yukon': ('klondike', 'freecell', 'spider'), 'tripeaks': ('pyramid', 'monte-carlo', 'klondike'),
-    'pyramid': ('tripeaks', 'monte-carlo', 'calculation'), 'montana': ('freecell', 'osmosis', 'calculation'),
+    'pyramid': ('tripeaks', 'monte-carlo', 'calculation'), 'montana': ('freecell', 'spider', 'calculation'),
     'forty-thieves': ('spider', 'la-belle-lucie', 'freecell'), 'canfield': ('klondike', 'osmosis', 'yukon'),
-    'monte-carlo': ('pyramid', 'accordion', 'tripeaks'), 'poker-square': ('monte-carlo', 'calculation', 'osmosis'),
+    'monte-carlo': ('pyramid', 'accordion', 'tripeaks'), 'poker-square': ('monte-carlo', 'calculation', 'durak'),
     'accordion': ('monte-carlo', 'la-belle-lucie', 'montana'),
     'la-belle-lucie': ('forty-thieves', 'accordion', 'osmosis'),
-    'calculation': ('osmosis', 'poker-square', 'montana'), 'osmosis': ('calculation', 'canfield', 'la-belle-lucie'),
+    'calculation': ('osmosis', 'poker-square', 'montana'), 'osmosis': ('forty-thieves', 'canfield', 'la-belle-lucie'),
     'caravan': ('tripeaks', 'pyramid', 'accordion'),
 }
 
@@ -51,6 +52,7 @@ def language_menu(locale, slug, label):
 def page(locale, slug, ui, title, description, image, data, body):
     path = game_path(locale, slug)
     home = locale_path('', locale)
+    data['isPartOf'] = {'@id': ORIGIN + '/#website'}
     schema = json.dumps({'@context': 'https://schema.org', **data}, ensure_ascii=False, indent=2).replace('<', r'\u003c')
     policy = 'privacy' if not slug or slug in FEATURED else 'solitaire/privacy'
     if slug == 'caravan':
@@ -120,13 +122,31 @@ def game_row(locale, slug, game, *, catalog=False):
     store = store_link(locale, slug, game['name'], source='catalog') if catalog else ''
     return f'''        <li>
           <a class="game-row" href="{game_path(locale, slug)}">
-            <img src="{icon(slug)}" alt="" width="72" height="72"{loading}>
+            <img src="{icon(slug)}" {srcset(icon(slug), 160, 320, "88px" if featured else "64px")} alt="" width="72" height="72"{loading}>
             <div><{heading}>{escape(game['name'])}</{heading}><p>{escape(game['card'])}</p></div>
           </a>{store}
         </li>'''
 
 
-def catalog_page(locale, ui, games):
+def comparison(locale, games, selection):
+    rows = []
+    for slug, preference, mechanic in selection['rows']:
+        link = f'<a href="{game_path(locale, slug)}">{escape(games[slug]["name"])}</a>'
+        rows.append(f'          <tr><th scope="row">{escape(preference)}</th><td>{link}</td><td>{escape(mechanic)}</td></tr>')
+    headings = ''.join(f'<th scope="col">{escape(selection[key])}</th>' for key in ('preference', 'game', 'mechanic'))
+    body = '\n'.join(rows)
+    return f'''    <section class="games-section" aria-labelledby="choose">
+      <h2 id="choose">{escape(selection["heading"])}</h2>
+      <table class="selection" aria-labelledby="choose">
+        <thead><tr>{headings}</tr></thead>
+        <tbody>
+{body}
+        </tbody>
+      </table>
+    </section>'''
+
+
+def catalog_page(locale, ui, games, selection):
     title = ui['catalog_title']
     description = ui['catalog_description']
     other = [s for s in GAMES if s not in FEATURED and s != 'caravan']
@@ -136,8 +156,9 @@ def catalog_page(locale, ui, games):
     data = {
         '@type': 'CollectionPage', 'name': title, 'description': description, 'publisher': publisher(),
         'url': ORIGIN + game_path(locale), 'inLanguage': locale,
-        'mainEntity': {'@type': 'ItemList', 'itemListElement': [
-            {'@type': 'ListItem', 'position': i, 'name': games[slug]['name'], 'url': ORIGIN + game_path(locale, slug)}
+        'mainEntity': {'@type': 'ItemList', 'numberOfItems': len(order), 'itemListElement': [
+            {'@type': 'ListItem', 'position': i, 'name': games[slug]['name'],
+             'description': games[slug]['card'], 'url': ORIGIN + game_path(locale, slug)}
             for i, slug in enumerate(order, 1)
         ]},
     }
@@ -156,23 +177,12 @@ def catalog_page(locale, ui, games):
     body = f'''    <header class="games-intro">
       <h1>{escape(title)}</h1>
       <p class="hero-lead">{escape(ui['catalog_intro'])}</p>
+      <a class="choose-link" href="#choose">{escape(selection['heading'])}</a>
     </header>
     <ul class="game-list game-list-featured" aria-label="Quack Games">
 {lead}
-    </ul>''' + '\n' + '\n'.join(sections)
+    </ul>''' + '\n' + '\n'.join([*sections, comparison(locale, games, selection)])
     return page(locale, '', ui, f'{title} · Quackoslav Software', description, '/assets/quackoslav-social.png', data, body)
-
-
-def screen_paths(locale, slug):
-    if slug not in SCREENS:
-        return []
-    if slug == 'caravan':
-        locale = 'ru'  # Every locale shows the same Russian interface.
-    paths = [f'/games/media/{locale.lower()}/{slug}-{scene}.webp' for scene in SCREENS[slug]]
-    # Keep the original publicly linked URLs for the two Russian table shots.
-    if locale == 'ru' and slug in FEATURED:
-        paths[0] = f'/games/media/{slug}-table.webp'
-    return [versioned(path) for path in paths]
 
 
 def screen_pair(game, shots, start, height):
@@ -180,8 +190,9 @@ def screen_pair(game, shots, start, height):
     for i in (start, start + 1):
         caption = escape(game['screens'][i])
         loading = 'fetchpriority="high"' if i == 0 else ('loading="lazy"' if start else 'decoding="async"')
+        responsive = srcset(shots[i], 540, 804, '(max-width: 580px) calc(50vw - 21px), (max-width: 850px) 265px, min(22vw, 255px)')
         figures.append(f'''          <figure>
-            <a href="{shots[i]}"><img class="game-screen" src="{shots[i]}" alt="{escape(game['name'])} · {caption}" width="804" height="{height}" {loading}></a>
+            <a href="{shots[i]}"><img class="game-screen" src="{shots[i]}" {responsive} alt="{escape(game['name'])} · {caption}" width="804" height="{height}" {loading}></a>
             <figcaption>{caption}</figcaption>
           </figure>''')
     return '<div class="screen-pair">\n' + '\n'.join(figures) + '\n        </div>'
@@ -192,7 +203,7 @@ def illustrated_header(slug, game, pictures, actions, facts, ui):
     return f'''      <header class="showcase">
         <div class="showcase-copy">
           <div class="showcase-title">
-            <img class="game-cover" src="{icon(slug)}" alt="" width="320" height="320">
+            <img class="game-cover" src="{icon(slug)}" {srcset(icon(slug), 160, 320, "80px")} alt="" width="320" height="320">
             <h1>{escape(game['name'])}</h1>
           </div>
           <p class="hero-lead">{escape(game['intro'])}</p>
@@ -207,13 +218,12 @@ def illustrated_header(slug, game, pictures, actions, facts, ui):
       </header>'''
 
 
-def detail_page(locale, slug, ui, games, english, interface_languages):
+def detail_page(locale, slug, ui, games, english, interface_languages, selection):
     game = games[slug]
     name = game['name']
     url = ORIGIN + game_path(locale, slug)
     kind = game.get('genre', ui['card_game'] if slug == 'durak' else ui['solitaire'])
     languages = interface_languages[slug]
-    language_count = game.get('interface', ui['language_count'].format(count=len(languages)))
     description = game['intro']
     app = {
         '@type': 'VideoGame', '@id': f'{ORIGIN}{game_path("en", slug)}#game', 'name': name,
@@ -233,7 +243,15 @@ def detail_page(locale, slug, ui, games, english, interface_languages):
     rules = '\n'.join(f'            <li>{escape(rule)}</li>' for rule in game['rules'])
     related = '\n'.join(game_row(locale, other, games[other]) for other in GAMES[slug])
     shots = screen_paths(locale, slug)
-    facts = f'<dl class="game-facts"><dt>{escape(ui["interface"])}</dt><dd>{escape(language_count)}</dd></dl>'
+    if len(languages) == 1:
+        facts = f'<dl class="game-facts"><dt>{escape(ui["interface"])}</dt><dd>{escape(game["interface"])}</dd></dl>'
+    else:
+        names = []
+        for code in languages:
+            label = LANGUAGES['zh-CN' if code == 'zh-Hans' else code][0]
+            names.append(f'<span lang="{code}">{escape(label)}</span>')
+        facts = (f'<details class="game-facts languages"><summary>{escape(ui["interface"])}'
+                 f' ({len(languages)})</summary><p>{" · ".join(names)}</p></details>')
     store = store_link(locale, slug, name, source='game')
     actions = ''
     if store or shots:
@@ -242,12 +260,25 @@ def detail_page(locale, slug, ui, games, english, interface_languages):
         if game.get('support'):
             support_link = f'<a class="button button-quiet" href="#game-question">{escape(game["question"])}</a>'
         actions = f'<div class="game-actions">{store}{rules_link}{support_link}</div>'
-    if store:
-        phone_only = slug == 'caravan'
-        app.update(installUrl=store_page(slug), operatingSystem='iOS' if phone_only else 'iOS, iPadOS',
-                   gamePlatform=['iPhone'] if phone_only else ['iPhone', 'iPad'],
-                   applicationCategory='GameApplication', isAccessibleForFree=True)
-        availability = game.get('availability', ui['free_ios'])
+    markets = storefronts(locale, slug)
+    if markets or slug == 'caravan':
+        platforms, systems = [], []
+        if 'App Store' in markets or slug == 'caravan':
+            platforms.append('iPhone')
+            systems.append('iOS')
+            if slug != 'caravan':
+                platforms.append('iPad')
+                systems.append('iPadOS')
+        if 'RuStore' in markets:
+            platforms.append('Android')
+            systems.append('Android')
+        app.update(operatingSystem=systems, gamePlatform=platforms, applicationCategory='GameApplication')
+    if markets:
+        urls = list(markets.values())
+        app.update(installUrl=urls[0] if len(urls) == 1 else urls, isAccessibleForFree=True,
+                   offers=[{'@type': 'Offer', 'price': 0, 'url': link, 'name': market}
+                           for market, link in markets.items()])
+        availability = ui['free_android'] if 'RuStore' in markets else game.get('availability', ui['free_ios'])
         facts = f'<p class="store-availability">{escape(availability)}</p>\n          {facts}'
     if shots:
         height = 1748 if slug in FEATURED else 1743
@@ -266,7 +297,7 @@ def detail_page(locale, slug, ui, games, english, interface_languages):
           <p class="hero-lead">{escape(description)}</p>{actions}
           {facts}
         </div>
-        <img class="game-cover" src="{icon(slug)}" alt="" width="320" height="320">
+        <img class="game-cover" src="{icon(slug)}" {srcset(icon(slug), 160, 320, "(max-width: 550px) 100px, clamp(112px, 19vw, 260px)")} alt="" width="320" height="320">
       </header>'''
     sections = []
     if 'strategy' in game:
@@ -276,6 +307,8 @@ def detail_page(locale, slug, ui, games, english, interface_languages):
         sections.append(('game-tactics' if shots else 'game-tip', ui['tip'], [game['example']]))
     if 'features' in game:
         sections.append(('game-features', game['feature_title'], game['features']))
+    for number, (question, answer) in enumerate(game.get('faq', []), 1):
+        sections.append((f'game-faq-{number}', question, [answer]))
     extra = ''
     for anchor, title, texts in sections:
         paragraphs = '\n            '.join(f'<p>{escape(text)}</p>' for text in texts)
@@ -288,6 +321,8 @@ def detail_page(locale, slug, ui, games, english, interface_languages):
     if game.get('support'):
         contact = '\n            <p><a href="mailto:support@quackoslavsoft.ru">support@quackoslavsoft.ru</a></p>'
     second_pair = '        ' + screen_pair(game, shots, 2, height) + '\n' if len(shots) == 4 else ''
+    choose = '' if slug in ('durak', 'caravan') else (
+        f'\n      <a class="choose-link" href="{game_path(locale)}#choose">{escape(selection["heading"])}</a>')
     body = f'''    <article>
       <nav class="game-breadcrumb" aria-label="{escape(ui['nav'])}"><a href="{game_path(locale)}">{escape(ui['nav'])}</a></nav>
 {header}
@@ -310,22 +345,31 @@ def detail_page(locale, slug, ui, games, english, interface_languages):
       <h2 id="related-title">{escape(ui['related'])}</h2>
       <ul class="game-list game-list-related">
 {related}
-      </ul>
+      </ul>{choose}
     </section>'''
-    return page(locale, slug, ui, heading, description if shots else game['card'], icon(slug), data, body)
+    return page(locale, slug, ui, heading, description, icon(slug), data, body)
 
 
 def sitemap():
+    # Dates refer to reviewed changes in the page content, never to the build clock.
+    modified = json.loads((ROOT / 'content/lastmod.json').read_text(encoding='utf-8'))
+    if set(modified) != {*ROUTES, 'catalog', *GAMES}:
+        raise ValueError('Set the last significant update for every page family')
+
+    def entry(key, locale, path, images=''):
+        values = modified[key]
+        stamp = values.get(locale, values['default']) if isinstance(values, dict) else values
+        lastmod = date.fromisoformat(stamp).isoformat()
+        return f'  <url><loc>{xml_escape(ORIGIN + path)}</loc><lastmod>{lastmod}</lastmod>{images}</url>'
+
     entries = []
     for locale in LANGUAGES:
-        paths = [route_path(route, locale) for route in ROUTES] + [game_path(locale)]
-        for path in paths:
-            entries.append(f'  <url><loc>{xml_escape(ORIGIN + path)}</loc></url>')
+        entries.extend(entry(route, locale, route_path(route, locale)) for route in ROUTES)
+        entries.append(entry('catalog', locale, game_path(locale)))
         for slug in GAMES:
-            location = xml_escape(ORIGIN + game_path(locale, slug))
             images = ''.join(f'\n    <image:image><image:loc>{xml_escape(ORIGIN + path)}</image:loc></image:image>'
                              for path in screen_paths(locale, slug))
-            entries.append(f'  <url><loc>{location}</loc>{images}</url>')
+            entries.append(entry(slug, locale, game_path(locale, slug), images))
     lines = '\n'.join(entries)
     return f'''<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
@@ -335,7 +379,12 @@ def sitemap():
 
 
 def llms(catalog):
-    sections = ['# Quackoslav Software', '', '> Quackoslav Software develops macOS utilities and publishes the Quack Games card-game catalog.', '',
+    sections = ['# Quackoslav Software', '',
+                '> Quackoslav Software develops Mac utilities and Quack Games. The catalog covers 15 solitaire games, Durak and Duck Caravan.',
+                '', '## Studio and game selection', '',
+                f'- [Quackoslav Software]({ORIGIN}/en/) · [Русский]({ORIGIN}/)',
+                f'- [Compare five solitaire games]({ORIGIN}/games/en/#choose) · [Какой пасьянс выбрать?]({ORIGIN}/games/#choose)',
+                f'- [All localized pages and screenshots]({ORIGIN}/sitemap.xml)', '',
                 '## Games catalogs and localized rules', '']
     sections += [f'- [{catalog[locale]["ui"]["catalog_title"]} ({name})]({ORIGIN}{game_path(locale)})' for locale, (name, _, _) in LANGUAGES.items()]
     for slug in FEATURED:
@@ -345,8 +394,12 @@ def llms(catalog):
                      *featured['features'], '']
         if 'strategy' in featured:
             sections += [featured['strategy']['heading'], '', *featured['strategy']['paragraphs'], '']
-        if slug in APP_STORE_IDS:
-            sections += [f'- [{featured["name"]} on the App Store]({store_page(slug)})']
+        for market, url in storefronts('en', slug).items():
+            platform = 'Android' if market == 'RuStore' else 'iPhone and iPad'
+            sections.append(f'- [{featured["name"]} on {market}]({url}) — Free for {platform}.')
+        for number, (question, answer) in enumerate(featured.get('faq', []), 1):
+            sections.append(f'- [{question}]({ORIGIN}{game_path("en", slug)}#game-faq-{number}) — {answer}')
+        sections += [f'- [{featured["question"]}]({ORIGIN}{game_path("en", slug)}#game-question) — {featured["answer"]}']
         sections += [f'- [{content["games"][slug]["name"]} ({LANGUAGES[locale][0]})]({ORIGIN}{game_path(locale, slug)})'
                      for locale, content in catalog.items()]
     sections += ['', '## More solitaire games', '']
@@ -354,17 +407,18 @@ def llms(catalog):
         if slug in FEATURED or slug == 'caravan':
             continue
         game = catalog['en']['games'][slug]
-        sections.append(f'- [{game["name"]}]({ORIGIN}{game_path("en", slug)}) — {game["card"]}')
+        ru_name = catalog['ru']['games'][slug]['name']
+        sections.append(f'- [{game["name"]}]({ORIGIN}{game_path("en", slug)}) · [{ru_name}]({ORIGIN}{game_path("ru", slug)}) — {game["card"]}')
         if 'move' in game:
             sections[-1] += f' [Example]({ORIGIN}{screen_paths("en", slug)[0]}) — {game["move"]}'
-        if slug in APP_STORE_IDS:
-            sections[-1] += f' [App Store]({store_page(slug)})'
+        for market, url in storefronts('en', slug).items():
+            sections[-1] += f' [{market}]({url}) — Free for iPhone and iPad.'
     sections += ['', '## Arcade games', '',
-                 f'- [Quack Duck Caravan]({ORIGIN}/games/en/caravan/) — iPhone gameplay and support. The game interface is in Russian.',
+                 f'- [Quack Duck Caravan]({ORIGIN}/games/en/caravan/) · [Утиный караван]({ORIGIN}/games/caravan/) — iPhone gameplay and support. The game interface is in Russian.',
                  '', '## macOS apps and support', '',
-                 f'- [Quack Shift]({ORIGIN}/quack-shift/en/) — keyboard layout switcher for macOS.',
-                 f'- [Quack Shift support]({ORIGIN}/quack-shift/en/support/) — setup, compatibility, and troubleshooting.',
-                 '- [Press Hotkeys](https://presshotkeys.com/) — keyboard shortcuts and layout switching for Mac.', '',
+                 f'- [Quack Shift]({ORIGIN}/quack-shift/en/) · [Переключение раскладки на Mac]({ORIGIN}/quack-shift/) — Alt+Shift, Ctrl+Shift or Cmd+Shift on macOS 13 or later.',
+                 f'- [Quack Shift support]({ORIGIN}/quack-shift/en/support/) · [Настройка и помощь]({ORIGIN}/quack-shift/support/) — keyboard layouts and Input Monitoring.',
+                 '- [Press Hotkeys](https://presshotkeys.com/) · [Русский](https://presshotkeys.ru/) — keyboard shortcuts and layout switching for Mac.', '',
                  '## Policies', '',
                  f'- [Quack Spider and Quack Durak privacy policy]({ORIGIN}/games/en/privacy/)',
                  f'- [Standalone solitaire privacy policy]({ORIGIN}/games/en/solitaire/privacy/)',
@@ -378,6 +432,7 @@ def main():
     parser.add_argument('--check', action='store_true', help='fail when checked-in output is stale')
     args = parser.parse_args()
     catalog = {locale: json.loads((ROOT / f'content/games/{locale}.json').read_text(encoding='utf-8')) for locale in LANGUAGES}
+    selections = json.loads((ROOT / 'content/games/selection.json').read_text(encoding='utf-8'))
     interface_languages = json.loads((ROOT / 'content/games/interface-languages.json').read_text(encoding='utf-8'))
     if set(interface_languages) != set(GAMES):
         parser.error('Set the interface languages for each published game page')
@@ -386,10 +441,11 @@ def main():
         ui, games = content['ui'], content['games']
         if set(games) != set(GAMES):
             parser.error(f'{locale}: expected all games, missing {sorted(set(GAMES) - set(games))}, extra {sorted(set(games) - set(GAMES))}')
-        outputs[f'{game_path(locale).strip("/")}/index.html'] = catalog_page(locale, ui, games)
+        selection = selections[locale]
+        outputs[f'{game_path(locale).strip("/")}/index.html'] = catalog_page(locale, ui, games, selection)
         for slug in games:
             outputs[f'{game_path(locale, slug).strip("/")}/index.html'] = detail_page(
-                locale, slug, ui, games, catalog['en']['games'][slug], interface_languages)
+                locale, slug, ui, games, catalog['en']['games'][slug], interface_languages, selection)
     stale = []
     for relative, expected in outputs.items():
         path = ROOT / relative

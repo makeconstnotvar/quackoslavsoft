@@ -23,8 +23,8 @@
   <link rel="alternate" hreflang="ja" href="https://quackoslavsoft.ru/games/ja/pyramid/">
   <link rel="alternate" hreflang="x-default" href="https://quackoslavsoft.ru/games/en/pyramid/">
   <link rel="icon" type="image/png" href="/assets/quackoslav-favicon.png">
-  <link rel="stylesheet" href="/styles.css?v=75c476b9ef80">
-  <link rel="stylesheet" href="/games/games.css?v=11b45b24c7ed">
+  <link rel="stylesheet" href="/styles.css?v=57d70f6beb75">
+  <link rel="stylesheet" href="/games/games.css?v=eff305730c73">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Quackoslav Software">
   <meta property="og:locale" content="id_ID">
@@ -74,14 +74,25 @@
     "alternateName": [
       "Quack Pyramid"
     ],
-    "installUrl": "https://apps.apple.com/app/id6844261044",
-    "operatingSystem": "iOS, iPadOS",
+    "operatingSystem": [
+      "iOS",
+      "iPadOS"
+    ],
     "gamePlatform": [
       "iPhone",
       "iPad"
     ],
     "applicationCategory": "GameApplication",
+    "installUrl": "https://apps.apple.com/app/id6844261044",
     "isAccessibleForFree": true,
+    "offers": [
+      {
+        "@type": "Offer",
+        "price": 0,
+        "url": "https://apps.apple.com/app/id6844261044",
+        "name": "App Store"
+      }
+    ],
     "screenshot": [
       "https://quackoslavsoft.ru/games/media/id/pyramid-table.webp?v=5c7227b9bd52",
       "https://quackoslavsoft.ru/games/media/id/pyramid-rules.webp?v=d1e4722560f0"
@@ -111,6 +122,9 @@
     "caption": "Pasangan di dasar piramida",
     "width": 804,
     "height": 1743
+  },
+  "isPartOf": {
+    "@id": "https://quackoslavsoft.ru/#website"
   }
 }
   </script>
@@ -147,21 +161,21 @@
       <header class="showcase">
         <div class="showcase-copy">
           <div class="showcase-title">
-            <img class="game-cover" src="/games/media/pyramid.webp" alt="" width="320" height="320">
+            <img class="game-cover" src="/games/media/pyramid.webp" srcset="/games/media/preview/6a2e6d717d53-160.webp 160w, /games/media/pyramid.webp 320w" sizes="80px" alt="" width="320" height="320">
             <h1>Quack Piramida</h1>
           </div>
           <p class="hero-lead">Di awal permainan Piramida, ada 28 kartu di meja dan 24 kartu di tumpukan ambil. Untuk menang, singkirkan semua 52 kartu, termasuk yang ada di luar piramida.</p>
           <div class="game-actions"><a class="button button-primary" href="https://apps.apple.com/app/apple-store/id6844261044?pt=129492543&amp;ct=pyramid_game&amp;mt=8" aria-label="Quack Piramida · App Store">App Store</a><a class="button button-quiet" href="#game-rules">Cara bermain</a></div>
           <p class="store-availability">Gratis untuk iPhone dan iPad</p>
-          <dl class="game-facts"><dt>Bahasa aplikasi</dt><dd>11 bahasa</dd></dl>
+          <details class="game-facts languages"><summary>Bahasa aplikasi (11)</summary><p><span lang="ru">Русский</span> · <span lang="en">English</span> · <span lang="es">Español</span> · <span lang="pt-BR">Português (Brasil)</span> · <span lang="fr">Français</span> · <span lang="de">Deutsch</span> · <span lang="it">Italiano</span> · <span lang="tr">Türkçe</span> · <span lang="id">Bahasa Indonesia</span> · <span lang="ja">日本語</span> · <span lang="zh-Hans">简体中文</span></p></details>
         </div>
         <div class="screen-pair">
           <figure>
-            <a href="/games/media/id/pyramid-table.webp?v=5c7227b9bd52"><img class="game-screen" src="/games/media/id/pyramid-table.webp?v=5c7227b9bd52" alt="Quack Piramida · Pasangan di dasar piramida" width="804" height="1743" fetchpriority="high"></a>
+            <a href="/games/media/id/pyramid-table.webp?v=5c7227b9bd52"><img class="game-screen" src="/games/media/id/pyramid-table.webp?v=5c7227b9bd52" srcset="/games/media/preview/5c7227b9bd52-540.webp 540w, /games/media/id/pyramid-table.webp?v=5c7227b9bd52 804w" sizes="(max-width: 580px) calc(50vw - 21px), (max-width: 850px) 265px, min(22vw, 255px)" alt="Quack Piramida · Pasangan di dasar piramida" width="804" height="1743" fetchpriority="high"></a>
             <figcaption>Pasangan di dasar piramida</figcaption>
           </figure>
           <figure>
-            <a href="/games/media/id/pyramid-rules.webp?v=d1e4722560f0"><img class="game-screen" src="/games/media/id/pyramid-rules.webp?v=d1e4722560f0" alt="Quack Piramida · Jack dan dua berjumlah 13" width="804" height="1743" decoding="async"></a>
+            <a href="/games/media/id/pyramid-rules.webp?v=d1e4722560f0"><img class="game-screen" src="/games/media/id/pyramid-rules.webp?v=d1e4722560f0" srcset="/games/media/preview/d1e4722560f0-540.webp 540w, /games/media/id/pyramid-rules.webp?v=d1e4722560f0 804w" sizes="(max-width: 580px) calc(50vw - 21px), (max-width: 850px) 265px, min(22vw, 255px)" alt="Quack Piramida · Jack dan dua berjumlah 13" width="804" height="1743" decoding="async"></a>
             <figcaption>Jack dan dua berjumlah 13</figcaption>
           </figure>
         </div>
@@ -196,23 +210,24 @@
       <ul class="game-list game-list-related">
         <li>
           <a class="game-row" href="/games/id/tripeaks/">
-            <img src="/games/media/tripeaks.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/tripeaks.webp" srcset="/games/media/preview/6751d31f43fb-160.webp 160w, /games/media/tripeaks.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack Tiga Puncak</h3><p>Bersihkan tiga puncak dengan memainkan kartu yang nilainya satu tingkat di atas atau di bawah kartu teratas buangan.</p></div>
           </a>
         </li>
         <li>
           <a class="game-row" href="/games/id/monte-carlo/">
-            <img src="/games/media/monte-carlo.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/monte-carlo.webp" srcset="/games/media/preview/ea70994e25a7-160.webp 160w, /games/media/monte-carlo.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack Monte Carlo</h3><p>Singkirkan pasangan kartu bernilai sama yang berdekatan di papan 5 × 5.</p></div>
           </a>
         </li>
         <li>
           <a class="game-row" href="/games/id/calculation/">
-            <img src="/games/media/calculation.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/calculation.webp" srcset="/games/media/preview/5163a3d751e1-160.webp 160w, /games/media/calculation.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack Kalkulasi</h3><p>Susun empat urutan kartu dengan kenaikan nilai satu, dua, tiga, dan empat.</p></div>
           </a>
         </li>
       </ul>
+      <a class="choose-link" href="/games/id/#choose">Solitaire mana yang cocok untukmu?</a>
     </section>
   </main>
   <footer class="site-footer">

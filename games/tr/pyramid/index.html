@@ -23,8 +23,8 @@
   <link rel="alternate" hreflang="ja" href="https://quackoslavsoft.ru/games/ja/pyramid/">
   <link rel="alternate" hreflang="x-default" href="https://quackoslavsoft.ru/games/en/pyramid/">
   <link rel="icon" type="image/png" href="/assets/quackoslav-favicon.png">
-  <link rel="stylesheet" href="/styles.css?v=75c476b9ef80">
-  <link rel="stylesheet" href="/games/games.css?v=11b45b24c7ed">
+  <link rel="stylesheet" href="/styles.css?v=57d70f6beb75">
+  <link rel="stylesheet" href="/games/games.css?v=eff305730c73">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Quackoslav Software">
   <meta property="og:locale" content="tr_TR">
@@ -74,14 +74,25 @@
     "alternateName": [
       "Quack Pyramid"
     ],
-    "installUrl": "https://apps.apple.com/app/id6844261044",
-    "operatingSystem": "iOS, iPadOS",
+    "operatingSystem": [
+      "iOS",
+      "iPadOS"
+    ],
     "gamePlatform": [
       "iPhone",
       "iPad"
     ],
     "applicationCategory": "GameApplication",
+    "installUrl": "https://apps.apple.com/app/id6844261044",
     "isAccessibleForFree": true,
+    "offers": [
+      {
+        "@type": "Offer",
+        "price": 0,
+        "url": "https://apps.apple.com/app/id6844261044",
+        "name": "App Store"
+      }
+    ],
     "screenshot": [
       "https://quackoslavsoft.ru/games/media/tr/pyramid-table.webp?v=56210e7fd1f4",
       "https://quackoslavsoft.ru/games/media/tr/pyramid-rules.webp?v=431c221cf823"
@@ -111,6 +122,9 @@
     "caption": "Piramidin tabanındaki açık çiftler",
     "width": 804,
     "height": 1743
+  },
+  "isPartOf": {
+    "@id": "https://quackoslavsoft.ru/#website"
   }
 }
   </script>
@@ -147,21 +161,21 @@
       <header class="showcase">
         <div class="showcase-copy">
           <div class="showcase-title">
-            <img class="game-cover" src="/games/media/pyramid.webp" alt="" width="320" height="320">
+            <img class="game-cover" src="/games/media/pyramid.webp" srcset="/games/media/preview/6a2e6d717d53-160.webp 160w, /games/media/pyramid.webp 320w" sizes="80px" alt="" width="320" height="320">
             <h1>Quack Piramit</h1>
           </div>
           <p class="hero-lead">Piramit’te masaya 28 kart dağıtılır, destede 24 kart kalır. Kazanmak için piramidin dışındakiler de dâhil olmak üzere 52 kartın hepsini kaldır.</p>
           <div class="game-actions"><a class="button button-primary" href="https://apps.apple.com/app/apple-store/id6844261044?pt=129492543&amp;ct=pyramid_game&amp;mt=8" aria-label="Quack Piramit · App Store">App Store</a><a class="button button-quiet" href="#game-rules">Nasıl oynanır?</a></div>
           <p class="store-availability">iPhone ve iPad için ücretsiz</p>
-          <dl class="game-facts"><dt>Uygulama dilleri</dt><dd>11 dil</dd></dl>
+          <details class="game-facts languages"><summary>Uygulama dilleri (11)</summary><p><span lang="ru">Русский</span> · <span lang="en">English</span> · <span lang="es">Español</span> · <span lang="pt-BR">Português (Brasil)</span> · <span lang="fr">Français</span> · <span lang="de">Deutsch</span> · <span lang="it">Italiano</span> · <span lang="tr">Türkçe</span> · <span lang="id">Bahasa Indonesia</span> · <span lang="ja">日本語</span> · <span lang="zh-Hans">简体中文</span></p></details>
         </div>
         <div class="screen-pair">
           <figure>
-            <a href="/games/media/tr/pyramid-table.webp?v=56210e7fd1f4"><img class="game-screen" src="/games/media/tr/pyramid-table.webp?v=56210e7fd1f4" alt="Quack Piramit · Piramidin tabanındaki açık çiftler" width="804" height="1743" fetchpriority="high"></a>
+            <a href="/games/media/tr/pyramid-table.webp?v=56210e7fd1f4"><img class="game-screen" src="/games/media/tr/pyramid-table.webp?v=56210e7fd1f4" srcset="/games/media/preview/56210e7fd1f4-540.webp 540w, /games/media/tr/pyramid-table.webp?v=56210e7fd1f4 804w" sizes="(max-width: 580px) calc(50vw - 21px), (max-width: 850px) 265px, min(22vw, 255px)" alt="Quack Piramit · Piramidin tabanındaki açık çiftler" width="804" height="1743" fetchpriority="high"></a>
             <figcaption>Piramidin tabanındaki açık çiftler</figcaption>
           </figure>
           <figure>
-            <a href="/games/media/tr/pyramid-rules.webp?v=431c221cf823"><img class="game-screen" src="/games/media/tr/pyramid-rules.webp?v=431c221cf823" alt="Quack Piramit · Vale ile ikilinin toplamı 13" width="804" height="1743" decoding="async"></a>
+            <a href="/games/media/tr/pyramid-rules.webp?v=431c221cf823"><img class="game-screen" src="/games/media/tr/pyramid-rules.webp?v=431c221cf823" srcset="/games/media/preview/431c221cf823-540.webp 540w, /games/media/tr/pyramid-rules.webp?v=431c221cf823 804w" sizes="(max-width: 580px) calc(50vw - 21px), (max-width: 850px) 265px, min(22vw, 255px)" alt="Quack Piramit · Vale ile ikilinin toplamı 13" width="804" height="1743" decoding="async"></a>
             <figcaption>Vale ile ikilinin toplamı 13</figcaption>
           </figure>
         </div>
@@ -196,23 +210,24 @@
       <ul class="game-list game-list-related">
         <li>
           <a class="game-row" href="/games/tr/tripeaks/">
-            <img src="/games/media/tripeaks.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/tripeaks.webp" srcset="/games/media/preview/6751d31f43fb-160.webp 160w, /games/media/tripeaks.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack Üç Tepe</h3><p>Iskartadaki karttan bir değer büyük veya küçük kartları oynayarak üç tepeyi de temizle.</p></div>
           </a>
         </li>
         <li>
           <a class="game-row" href="/games/tr/monte-carlo/">
-            <img src="/games/media/monte-carlo.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/monte-carlo.webp" srcset="/games/media/preview/ea70994e25a7-160.webp 160w, /games/media/monte-carlo.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack Monte Carlo</h3><p>5 × 5 karelik alanda yan yana veya çapraz duran eş kartları kaldır.</p></div>
           </a>
         </li>
         <li>
           <a class="game-row" href="/games/tr/calculation/">
-            <img src="/games/media/calculation.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/calculation.webp" srcset="/games/media/preview/5163a3d751e1-160.webp 160w, /games/media/calculation.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack Hesap</h3><p>Birer, ikişer, üçer ve dörder artan dört kart dizisi oluştur.</p></div>
           </a>
         </li>
       </ul>
+      <a class="choose-link" href="/games/tr/#choose">Hangi solitaire oyununu seçmeliyim?</a>
     </section>
   </main>
   <footer class="site-footer">

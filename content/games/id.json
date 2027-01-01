@@ -12,12 +12,12 @@
     "card_game": "Permainan kartu",
     "related": "Permainan kartu lainnya",
     "catalog_title": "Permainan kartu dan solitaire",
-    "catalog_intro": "Coba 15 jenis solitaire atau mainkan Durak klasik melawan komputer. Pilih permainan untuk melihat aturan dan contoh langkahnya.",
-    "catalog_description": "Pelajari cara bermain Spider, Klondike, Durak, dan permainan kartu lainnya dalam katalog Quack Games. Setiap panduan dilengkapi contoh langkah dan kiat bermain.",
+    "catalog_intro": "Mainkan Spider Solitaire atau Durak secara offline tanpa iklan. Bandingkan aturan 15 jenis solitaire dan pelajari contoh langkah untuk setiap permainan.",
+    "catalog_description": "Pelajari cara bermain Durak melawan komputer dan 15 jenis solitaire, termasuk Spider, Klondike, dan FreeCell. Lihat contoh langkah dan kiat bermain.",
     "solitaires": "Permainan solitaire lainnya",
     "interface": "Bahasa aplikasi",
-    "language_count": "{count} bahasa",
     "free_ios": "Gratis untuk iPhone dan iPad",
+    "free_android": "Gratis untuk iPhone, iPad, dan Android",
     "ios_games": "Solitaire untuk iPhone dan iPad",
     "move": "Contoh langkah",
     "arcades": "Game arkade"
@@ -26,7 +26,7 @@
     "spider": {
       "name": "Quack Spider",
       "card": "Susun delapan urutan dari raja hingga as dengan satu, dua, atau empat jenis kartu.",
-      "intro": "Mainkan Spider Solitaire klasik dengan dua set kartu secara offline tanpa iklan. Pilih satu, dua, atau empat jenis kartu dan salah satu dari tiga tingkat kesulitan. Setiap susunan awal bisa diselesaikan.",
+      "intro": "Mainkan Spider Solitaire offline tanpa iklan dengan dua dek kartu. Pilih satu, dua, atau empat jenis kartu dan satu dari tiga tingkat kesulitan. Tiap susunan awal punya solusi.",
       "rules": [
         "Pindahkan satu kartu terbuka atau satu urutan menurun yang sejenis ke atas kartu yang nilainya satu tingkat lebih tinggi atau ke kolom kosong.",
         "Urutan lengkap dari raja hingga as otomatis diangkat dari meja jika semua kartunya sejenis. Selesaikan delapan urutan untuk menang.",
@@ -36,7 +36,7 @@
       "question": "Bisakah saya membagikan kartu saat ada kolom kosong di Spider Solitaire?",
       "answer": "Secara bawaan, kamu perlu mengisi semua kolom kosong sebelum membagikan kartu. Aturan ini bisa diubah di pengaturan. Jika tersisa kurang dari sepuluh kartu di meja, kolom boleh dibiarkan kosong. Tumpukan ambil tetap harus berisi cukup kartu untuk satu baris penuh.",
       "title": "Spider Solitaire tanpa iklan untuk iPhone dan iPad | Quack Games",
-      "feature_title": "Poin dan rekor pribadi",
+      "feature_title": "Cara mendapat poin dan bonus kemenangan beruntun",
       "features": [
         "Kamu mendapat poin setiap kali membuka kartu, menyambung kartu sejenis secara berurutan, atau melengkapi satu urutan dari raja sampai as. Pengali kombo naik saat kamu meraih poin selama beberapa langkah berturut-turut. Kamu juga bisa meraih bonus jika bermain cepat, menghemat langkah, atau menyelesaikan jenis kartu dalam urutan tertentu.",
         "Setiap kemenangan menambah pengali untuk permainan berikutnya sebesar 0,1 hingga maksimal 2×. Selama satu rentetan kemenangan, kamu punya tiga kesempatan untuk mengulang susunan awal. Pengulangan pertama memotong 10% dari poin yang terkumpul, yang kedua 20%, dan yang ketiga 35%.",
@@ -55,12 +55,22 @@
           "Dua jenis. Kamu bisa menaruh 7♥ atau 7♠ di atas 8♠. Pilih 7♠ jika nanti kamu ingin memindahkan kedua kartu itu bersamaan.",
           "Empat jenis. Sisakan satu kolom kosong untuk memisahkan urutan yang terdiri dari beberapa jenis kartu. Misalnya, pindahkan 7♥ dari atas 8♠ ke kolom kosong agar ada tempat untuk 7♠."
         ]
-      }
+      },
+      "faq": [
+        [
+          "Bisakah saya melanjutkan Spider Solitaire tanpa internet?",
+          "Bisa. Spider Solitaire otomatis menyimpan posisi kartu di perangkatmu. Kamu bisa melanjutkan dari langkah terakhir meski sedang offline. Kamu perlu koneksi internet untuk masuk ke papan peringkat."
+        ],
+        [
+          "Di mana saya bisa meletakkan raja di Spider Solitaire?",
+          "Raja hanya bisa dipindahkan ke kolom kosong. Nilainya paling tinggi, jadi kamu tidak bisa menaruhnya di atas as. Jika ujung kolom berisi K♠, Q♠, dan J♠ secara berurutan, kamu bisa memindahkan ketiganya sekaligus."
+        ]
+      ]
     },
     "durak": {
       "name": "Quack Durak",
       "card": "Mainkan Durak satu lawan satu melawan komputer dengan 36 kartu dan lima tingkat kesulitan.",
-      "intro": "Mainkan Durak secara offline melawan komputer dengan 36 kartu. Ada lima tingkat kesulitan. Di tingkat tertinggi, lawan mengingat kartu yang sudah dibuang dan kartu yang kamu ambil dari meja.",
+      "intro": "Di Durak, kamu bermain offline melawan komputer dengan 36 kartu. Ada lima tingkat kesulitan. Di tingkat tertinggi, lawan mengingat kartu yang dibuang dan yang kamu ambil dari meja.",
       "rules": [
         "Setiap pemain mendapat enam kartu. Kartu terbuka di bawah tumpukan menentukan jenis truf.",
         "Tangkis serangan dengan kartu sejenis yang nilainya lebih tinggi atau dengan truf. Untuk menangkis truf, gunakan truf yang nilainya lebih tinggi.",
@@ -69,7 +79,7 @@
       "example": "Pada gambar pertama, lawan menutup jack hati dengan kartu raja. Sekarang kamu bisa menambahkan salah satu dari dua raja di tanganmu. Karena wajik adalah jenis kartu truf, mainkan raja sekop dan simpan raja wajik untuk bertahan.",
       "question": "Siapa yang menyerang pada ronde berikutnya di Durak?",
       "answer": "Jika semua kartu sudah ditangkis saat penyerang mengakhiri ronde, giliran pemain yang tadi bertahan untuk menyerang. Jika pemain bertahan mengambil kartu di meja, penyerang yang sama kembali menyerang. Di akhir ronde, penyerang mengambil kartu lebih dulu, disusul pemain bertahan, sampai masing-masing memegang enam kartu atau tumpukan habis.",
-      "title": "Durak melawan komputer – aturan dan strategi | Quack Games",
+      "title": "Cara bermain Durak offline melawan komputer | Quack Games",
       "feature_title": "Kontrol dan tampilan kartu",
       "features": [
         "Ketuk kartu, usap ke atas, atau seret ke meja untuk memainkannya. Panduan bergambar menjelaskan kapan kamu bisa menambah kartu saat menyerang dan cara menghemat truf.",
@@ -81,7 +91,17 @@
         "Bertahan dari tiga kartu",
         "Memilih desain kartu"
       ],
-      "preview": "Gambar menampilkan versi 1.1.0. Versi di App Store mungkin berbeda."
+      "preview": "Gambar menampilkan versi 1.1.0.",
+      "faq": [
+        [
+          "Apakah Durak menyimpan permainan saat saya bermain offline?",
+          "Ya. Kamu bisa bermain melawan komputer tanpa mendaftar atau terhubung ke internet. Durak menyimpan permainan secara otomatis di perangkatmu agar kamu bisa melanjutkan dari giliran terakhir."
+        ],
+        [
+          "Bisakah kartu enam mengalahkan as di Durak?",
+          "Bisa, jika kartu enam itu truf dan asnya bukan truf. Misalnya, jika wajik adalah truf, 6♦ bisa mengalahkan A♠. Tidak ada kartu yang bisa mengalahkan as truf."
+        ]
+      ]
     },
     "klondike": {
       "name": "Quack Klondike",
@@ -94,7 +114,8 @@
       ],
       "example": "Jika ada dua kartu tujuh yang cocok di atas kartu delapan yang sama, periksa apa yang tertutup oleh masing-masing tujuh. Pilih yang bisa membuka kartu tertutup agar ada pilihan langkah baru.",
       "question": "Bagaimana cara bermain Klondike dalam mode buka tiga kartu?",
-      "answer": "Buka tiga kartu sekaligus dari tumpukan ambil ke tumpukan buangan. Hanya kartu teratas yang bisa dimainkan. Mainkan kartu itu untuk membuka kartu di bawahnya, atau tunggu kesempatan berikutnya saat mengulang tumpukan ambil."
+      "answer": "Buka tiga kartu sekaligus dari tumpukan ambil ke tumpukan buangan. Hanya kartu teratas yang bisa dimainkan. Mainkan kartu itu untuk membuka kartu di bawahnya, atau tunggu kesempatan berikutnya saat mengulang tumpukan ambil.",
+      "title": "Klondike Solitaire – aturan buka satu atau tiga kartu | Quack Games"
     },
     "freecell": {
       "name": "Quack FreeCell",
@@ -107,7 +128,8 @@
       ],
       "example": "Sebelum mengisi sel kosong terakhir, periksa apakah kamu masih membutuhkannya untuk memindahkan urutan kartu yang menutupi as.",
       "question": "Berapa kartu yang bisa dipindahkan sekaligus di FreeCell?",
-      "answer": "Jika semua kolom terisi, satu sel kosong memungkinkanmu memindahkan dua kartu, sedangkan dua sel kosong memungkinkanmu memindahkan tiga kartu. Setiap kolom kosong selain kolom tujuan menggandakan batas ini."
+      "answer": "Jika semua kolom terisi, satu sel kosong memungkinkanmu memindahkan dua kartu, sedangkan dua sel kosong memungkinkanmu memindahkan tiga kartu. Setiap kolom kosong selain kolom tujuan menggandakan batas ini.",
+      "title": "Aturan FreeCell untuk memindahkan beberapa kartu | Quack Games"
     },
     "yukon": {
       "name": "Quack Yukon",
@@ -120,10 +142,12 @@
       ],
       "example": "Tujuh merah bisa membawa ratu dan tiga ke atas delapan hitam. Cari langkah seperti ini untuk membuka kartu yang masih tertutup.",
       "question": "Apakah ada tumpukan ambil di Yukon?",
-      "answer": "Semua kartu langsung dibagikan ke kolom di awal permainan. Untuk membuka kartu tertutup, cari tempat untuk memindahkan kelompok kartu yang menutupinya."
+      "answer": "Semua kartu langsung dibagikan ke kolom di awal permainan. Untuk membuka kartu tertutup, cari tempat untuk memindahkan kelompok kartu yang menutupinya.",
+      "title": "Cara memindahkan kelompok kartu di Yukon Solitaire | Quack Games"
     },
     "tripeaks": {
       "name": "Quack Tiga Puncak",
+      "alias": "TriPeaks",
       "card": "Bersihkan tiga puncak dengan memainkan kartu yang nilainya satu tingkat di atas atau di bawah kartu teratas buangan.",
       "intro": "Tiga Puncak (TriPeaks) dimulai dengan 28 kartu di meja. Setiap kartu yang kamu singkirkan menjadi patokan untuk langkah berikutnya dan bisa membuka kartu di baris atas.",
       "rules": [
@@ -171,7 +195,8 @@
       ],
       "example": "Isi petak kosong setelah tujuh hati dengan delapan hati. Sebelum memindahkannya, lihat kartu yang akan berada di sebelah petak yang baru kosong.",
       "question": "Kartu mana yang tetap di tempatnya saat kartu dibagikan ulang di Montana?",
-      "answer": "Urutan yang sudah benar di awal setiap baris tetap di tempatnya, dengan satu petak kosong tepat setelahnya. Kartu lainnya dikocok. Kamu bisa mengulang pembagian kartu dua kali."
+      "answer": "Urutan yang sudah benar di awal setiap baris tetap di tempatnya, dengan satu petak kosong tepat setelahnya. Kartu lainnya dikocok. Kamu bisa mengulang pembagian kartu dua kali.",
+      "title": "Montana Solitaire – aturan pembagian ulang kartu | Quack Games"
     },
     "forty-thieves": {
       "name": "Quack Empat Puluh Pencuri",
@@ -198,7 +223,7 @@
         "Pilih dari enam dek dan sembilan desain punggung kartu. Dua dek baru, Pasar Malam dan Zaman Keemasan, punya total 104 ilustrasi. Masing-masing menawarkan tiga pilihan tampilan. Di “Muka dan belakang kartu”, ketuk kartu untuk memperbesar gambarnya.",
         "Kamu bisa menaruh tumpukan kartu cadangan di kiri atau kanan. Di “Aturan dan tips”, ketuk “Lihat langkah” untuk menonton animasi contoh langkah."
       ],
-      "preview": "Gambar menampilkan versi 1.3.0. Versi di App Store mungkin berbeda."
+      "preview": "Gambar menampilkan versi 1.3.0."
     },
     "canfield": {
       "name": "Quack Canfield",
@@ -211,7 +236,8 @@
       ],
       "example": "Sembilan hati dari buangan dan sembilan wajik dari cadangan sama-sama cocok di atas sepuluh hitam. Pilih sembilan wajik agar kartu di bawahnya terbuka.",
       "question": "Jika tumpukan tujuan dimulai dengan ratu, apa kartu terakhirnya?",
-      "answer": "Setelah ratu, letakkan raja, lalu as. Terus tambahkan kartu sejenis secara berurutan sampai jack."
+      "answer": "Setelah ratu, letakkan raja, lalu as. Terus tambahkan kartu sejenis secara berurutan sampai jack.",
+      "title": "Cara memakai kartu cadangan di Canfield Solitaire | Quack Games"
     },
     "monte-carlo": {
       "name": "Quack Monte Carlo",
@@ -224,10 +250,12 @@
       ],
       "example": "Jika ada empat kartu sembilan berjajar, singkirkan pasangan di salah satu ujung lebih dulu. Dua kartu lainnya akan tetap bersebelahan.",
       "question": "Apakah kartu yang bersebelahan secara diagonal bisa dipasangkan di Monte Carlo?",
-      "answer": "Bisa. Dua kartu bernilai sama dapat disingkirkan jika petaknya bersentuhan di satu sudut."
+      "answer": "Bisa. Dua kartu bernilai sama dapat disingkirkan jika petaknya bersentuhan di satu sudut.",
+      "title": "Monte Carlo Solitaire – aturan memasangkan kartu | Quack Games"
     },
     "poker-square": {
       "name": "Quack Poker Solitaire",
+      "alias": "Poker Square",
       "card": "Isi papan 5 × 5 untuk membentuk kombinasi poker yang kuat di setiap baris dan kolom.",
       "intro": "Di Poker Solitaire (Poker Square), satu kartu memengaruhi dua kombinasi. Isi semua 25 petak dan raih total minimal 100 poin dari lima baris dan lima kolom.",
       "rules": [
@@ -275,7 +303,8 @@
       ],
       "example": "Sebelum memindahkan lima hati ke atas enam hati, periksa apakah ada empat hati di bawah enam itu. Kamu perlu memindahkan empat hati ke tumpukan tujuan lebih dulu.",
       "question": "Apa yang terjadi saat kartu dibagikan ulang di La Belle Lucie?",
-      "answer": "Tumpukan tujuan tetap di tempatnya. Kartu yang tersisa di kipas dikocok dan dibagikan lagi, maksimal tiga kartu per kipas. Kamu bisa mengulang pembagian kartu dua kali."
+      "answer": "Tumpukan tujuan tetap di tempatnya. Kartu yang tersisa di kipas dikocok dan dibagikan lagi, maksimal tiga kartu per kipas. Kamu bisa mengulang pembagian kartu dua kali.",
+      "title": "Cara bermain La Belle Lucie dengan susunan kipas | Quack Games"
     },
     "calculation": {
       "name": "Quack Kalkulasi",
@@ -307,7 +336,8 @@
       ],
       "example": "Jika tumpukan pertama diawali dengan tujuh, cari tiga kartu tujuh lainnya. Masing-masing bisa mengawali tumpukan untuk jenis kartunya.",
       "question": "Apakah kartu yang sudah tertutup masih bisa membuka langkah di Osmosis?",
-      "answer": "Bisa. Jika tumpukan kedua berisi keriting, kamu bisa menambahkan lima keriting begitu tumpukan pertama berisi kartu lima, meskipun lima itu sudah tertutup kartu lain."
+      "answer": "Bisa. Jika tumpukan kedua berisi keriting, kamu bisa menambahkan lima keriting begitu tumpukan pertama berisi kartu lima, meskipun lima itu sudah tertutup kartu lain.",
+      "title": "Cara menyusun kartu di Osmosis Solitaire | Quack Games"
     },
     "caravan": {
       "name": "Quack Rombongan Bebek",

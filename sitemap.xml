@@ -1,542 +1,542 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://quackoslavsoft.ru/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/support/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/solitaire/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/caravan/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/spider/</loc>
+  <url><loc>https://quackoslavsoft.ru/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/support/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/privacy/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/solitaire/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/caravan/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/spider/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/spider-table.webp?v=82b4b3a3bac2</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/spider-menu.webp?v=b7fbd8243fc6</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/spider-combo.webp?v=13ec9b8c2a65</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/spider-cards.webp?v=2c8fa1f40e01</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/durak/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/durak/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/durak-table.webp?v=93a0eaa479f6</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/durak-opponents.webp?v=a7020cb9110b</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/durak-defense.webp?v=568a5c56ca6f</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/durak-decks.webp?v=72367203d530</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/klondike/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/freecell/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/yukon/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/tripeaks/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/klondike/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/freecell/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/yukon/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/tripeaks/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/tripeaks-table.webp?v=85bb9c81b2f7</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/tripeaks-rules.webp?v=e01e117df9a1</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/pyramid/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/pyramid/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/pyramid-table.webp?v=99e3a31ef732</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/pyramid-rules.webp?v=fe488c8c63fd</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/montana/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/forty-thieves/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/montana/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/forty-thieves/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/forty-thieves-table.webp?v=b1876410bca8</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/forty-thieves-menu.webp?v=883aefb2e444</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/forty-thieves-album.webp?v=8aded1100fdc</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/forty-thieves-queen.webp?v=043562902e22</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/canfield/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/monte-carlo/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/poker-square/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/canfield/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/monte-carlo/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/poker-square/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/poker-square-table.webp?v=1633f4eacb90</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/poker-square-rules.webp?v=d9a37f1d7f76</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/accordion/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/accordion/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/accordion-table.webp?v=e51d1e627530</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/accordion-rules.webp?v=9bad32afcd0f</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/la-belle-lucie/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/calculation/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/la-belle-lucie/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/calculation/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/calculation-table.webp?v=1a1da68d77a2</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/calculation-rules.webp?v=b429607cd157</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/osmosis/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/caravan/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/osmosis/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/caravan/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-island.webp?v=65536ff8dd96</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-crocodile.webp?v=65fab7383adc</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/en/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/en/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/en/support/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/en/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/solitaire/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/caravan/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/spider/</loc>
+  <url><loc>https://quackoslavsoft.ru/en/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/en/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/en/support/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/en/privacy/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/en/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/en/solitaire/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/en/caravan/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/en/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/en/spider/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/spider-table.webp?v=af4990555615</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/spider-menu.webp?v=71ab0f4fd622</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/spider-combo.webp?v=c000188eb786</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/spider-cards.webp?v=06954d8dad4f</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/durak/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/en/durak/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/durak-attack.webp?v=38cb598df84a</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/durak-opponents.webp?v=29491eddb8d5</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/durak-defense.webp?v=9f628f3d18d3</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/durak-decks.webp?v=ecb682789e19</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/klondike/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/freecell/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/yukon/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/tripeaks/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/en/klondike/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/en/freecell/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/en/yukon/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/en/tripeaks/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/tripeaks-table.webp?v=c830e9690774</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/tripeaks-rules.webp?v=39361516d4ab</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/pyramid/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/en/pyramid/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/pyramid-table.webp?v=0c575b44ec7b</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/pyramid-rules.webp?v=30afd0e16d4a</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/montana/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/forty-thieves/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/en/montana/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/en/forty-thieves/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/forty-thieves-table.webp?v=49c412d2ba7e</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/forty-thieves-menu.webp?v=fc1a204bb3fa</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/forty-thieves-album.webp?v=971214b0bf5b</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/forty-thieves-queen.webp?v=098bef8ea054</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/canfield/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/monte-carlo/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/poker-square/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/en/canfield/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/en/monte-carlo/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/en/poker-square/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/poker-square-table.webp?v=dd900dbb2749</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/poker-square-rules.webp?v=3d8a9608432b</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/accordion/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/en/accordion/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/accordion-table.webp?v=c96d7fea151e</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/accordion-rules.webp?v=c7dc14352229</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/la-belle-lucie/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/calculation/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/en/la-belle-lucie/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/en/calculation/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/calculation-table.webp?v=7150a93c2b89</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/en/calculation-rules.webp?v=33faae3aa20b</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/osmosis/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/en/caravan/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/en/osmosis/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/en/caravan/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-island.webp?v=65536ff8dd96</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-crocodile.webp?v=65fab7383adc</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/es/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/es/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/es/support/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/es/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/solitaire/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/caravan/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/spider/</loc>
+  <url><loc>https://quackoslavsoft.ru/es/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/es/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/es/support/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/es/privacy/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/es/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/es/solitaire/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/es/caravan/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/es/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/es/spider/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/spider-table.webp?v=4c08068455d7</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/spider-menu.webp?v=0f86e49e759e</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/spider-combo.webp?v=5c7495688605</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/spider-cards.webp?v=685b9387ee1a</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/durak/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/es/durak/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/durak-attack.webp?v=8c1654a4cb44</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/durak-opponents.webp?v=0a167d527088</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/durak-defense.webp?v=5194a5ed5085</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/durak-decks.webp?v=635343234718</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/klondike/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/freecell/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/yukon/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/tripeaks/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/es/klondike/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/es/freecell/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/es/yukon/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/es/tripeaks/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/tripeaks-table.webp?v=1d495fa04b34</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/tripeaks-rules.webp?v=162914b100bd</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/pyramid/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/es/pyramid/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/pyramid-table.webp?v=87823834bcc9</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/pyramid-rules.webp?v=918bbacbc8b6</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/montana/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/forty-thieves/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/es/montana/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/es/forty-thieves/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/forty-thieves-table.webp?v=87b71ac138f9</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/forty-thieves-menu.webp?v=e2b9fb8758de</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/forty-thieves-album.webp?v=21be7a61db43</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/forty-thieves-queen.webp?v=c3f04f848b0f</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/canfield/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/monte-carlo/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/poker-square/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/es/canfield/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/es/monte-carlo/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/es/poker-square/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/poker-square-table.webp?v=c3298eba33b7</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/poker-square-rules.webp?v=06f88c97cd62</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/accordion/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/es/accordion/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/accordion-table.webp?v=b68afd7ff45f</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/accordion-rules.webp?v=e0fae92f1fb4</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/la-belle-lucie/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/calculation/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/es/la-belle-lucie/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/es/calculation/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/calculation-table.webp?v=8d16cbfe9ed3</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/es/calculation-rules.webp?v=77df1af3a1da</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/osmosis/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/es/caravan/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/es/osmosis/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/es/caravan/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-island.webp?v=65536ff8dd96</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-crocodile.webp?v=65fab7383adc</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/pt-br/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/pt-br/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/pt-br/support/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/pt-br/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/solitaire/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/caravan/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/spider/</loc>
+  <url><loc>https://quackoslavsoft.ru/pt-br/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/pt-br/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/pt-br/support/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/pt-br/privacy/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/solitaire/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/caravan/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/spider/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/spider-table.webp?v=617cdb566242</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/spider-menu.webp?v=7fe3ec9478ae</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/spider-combo.webp?v=482e174dfa94</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/spider-cards.webp?v=da14a4297c6d</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/durak/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/durak/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/durak-attack.webp?v=0002af302fe4</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/durak-opponents.webp?v=6fc71a2ced3f</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/durak-defense.webp?v=cd742174e2f5</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/durak-decks.webp?v=da14a4297c6d</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/klondike/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/freecell/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/yukon/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/tripeaks/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/klondike/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/freecell/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/yukon/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/tripeaks/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/tripeaks-table.webp?v=3c4cd483b829</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/tripeaks-rules.webp?v=9d69fc39f325</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/pyramid/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/pyramid/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/pyramid-table.webp?v=cdbf22ed549b</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/pyramid-rules.webp?v=91ac84075e44</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/montana/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/forty-thieves/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/montana/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/forty-thieves/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/forty-thieves-table.webp?v=2f69be2dfe9a</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/forty-thieves-menu.webp?v=b454d3895da0</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/forty-thieves-album.webp?v=d124d02daf5f</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/forty-thieves-queen.webp?v=776511c0c4ce</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/canfield/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/monte-carlo/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/poker-square/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/canfield/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/monte-carlo/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/poker-square/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/poker-square-table.webp?v=37960e8d3261</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/poker-square-rules.webp?v=739e233a0711</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/accordion/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/accordion/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/accordion-table.webp?v=5fb4019e2df6</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/accordion-rules.webp?v=b0db4f263a4c</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/la-belle-lucie/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/calculation/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/la-belle-lucie/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/calculation/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/calculation-table.webp?v=4f7e64a9ddcb</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/pt-br/calculation-rules.webp?v=1add946e9c9c</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/osmosis/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/pt-br/caravan/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/osmosis/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/pt-br/caravan/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-island.webp?v=65536ff8dd96</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-crocodile.webp?v=65fab7383adc</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/fr/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/fr/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/fr/support/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/fr/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/solitaire/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/caravan/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/spider/</loc>
+  <url><loc>https://quackoslavsoft.ru/fr/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/fr/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/fr/support/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/fr/privacy/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/fr/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/fr/solitaire/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/fr/caravan/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/fr/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/fr/spider/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/spider-table.webp?v=94507c2ef60f</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/spider-menu.webp?v=6d03a5dc836b</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/spider-combo.webp?v=2945dbe648a2</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/spider-cards.webp?v=3266534bee7d</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/durak/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/fr/durak/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/durak-attack.webp?v=2a2c39768107</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/durak-opponents.webp?v=0a802be9b7cd</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/durak-defense.webp?v=55fceac983ba</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/durak-decks.webp?v=3266534bee7d</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/klondike/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/freecell/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/yukon/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/tripeaks/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/fr/klondike/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/fr/freecell/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/fr/yukon/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/fr/tripeaks/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/tripeaks-table.webp?v=475063a61921</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/tripeaks-rules.webp?v=9f7ce565e6cf</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/pyramid/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/fr/pyramid/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/pyramid-table.webp?v=20eeab54c079</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/pyramid-rules.webp?v=7cccbcbf43bc</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/montana/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/forty-thieves/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/fr/montana/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/fr/forty-thieves/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/forty-thieves-table.webp?v=613572584f02</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/forty-thieves-menu.webp?v=a6278ce09a40</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/forty-thieves-album.webp?v=54e7361c5e0d</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/forty-thieves-queen.webp?v=f958866530ac</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/canfield/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/monte-carlo/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/poker-square/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/fr/canfield/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/fr/monte-carlo/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/fr/poker-square/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/poker-square-table.webp?v=cc1da43e6d6c</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/poker-square-rules.webp?v=61b15e8fb597</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/accordion/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/fr/accordion/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/accordion-table.webp?v=7ff5be6e5967</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/accordion-rules.webp?v=87098138c960</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/la-belle-lucie/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/calculation/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/fr/la-belle-lucie/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/fr/calculation/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/calculation-table.webp?v=fc256a3c3d35</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/fr/calculation-rules.webp?v=79fba661481f</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/osmosis/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/fr/caravan/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/fr/osmosis/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/fr/caravan/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-island.webp?v=65536ff8dd96</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-crocodile.webp?v=65fab7383adc</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/de/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/de/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/de/support/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/de/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/solitaire/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/caravan/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/spider/</loc>
+  <url><loc>https://quackoslavsoft.ru/de/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/de/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/de/support/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/de/privacy/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/de/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/de/solitaire/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/de/caravan/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/de/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/de/spider/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/spider-table.webp?v=4f1dce122549</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/spider-menu.webp?v=b0262f66197e</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/spider-combo.webp?v=998914382579</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/spider-cards.webp?v=77374a6b8f19</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/durak/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/de/durak/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/durak-attack.webp?v=bbaf6e6e9e8e</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/durak-opponents.webp?v=a62923786b51</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/durak-defense.webp?v=8c4c70a4470f</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/durak-decks.webp?v=c6938e5986df</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/klondike/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/freecell/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/yukon/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/tripeaks/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/de/klondike/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/de/freecell/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/de/yukon/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/de/tripeaks/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/tripeaks-table.webp?v=d28f1613753b</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/tripeaks-rules.webp?v=b247b1cbcf1a</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/pyramid/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/de/pyramid/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/pyramid-table.webp?v=a9776ed68bc0</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/pyramid-rules.webp?v=8e66ecbabb49</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/montana/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/forty-thieves/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/de/montana/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/de/forty-thieves/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/forty-thieves-table.webp?v=1a6236e98d5b</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/forty-thieves-menu.webp?v=70d53d631cd7</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/forty-thieves-album.webp?v=d3b765597135</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/forty-thieves-queen.webp?v=bc76d33b6b44</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/canfield/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/monte-carlo/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/poker-square/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/de/canfield/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/de/monte-carlo/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/de/poker-square/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/poker-square-table.webp?v=38775b413ee6</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/poker-square-rules.webp?v=234b23f703cb</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/accordion/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/de/accordion/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/accordion-table.webp?v=b2ebe8cb6d8f</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/accordion-rules.webp?v=ed6587d32aec</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/la-belle-lucie/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/calculation/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/de/la-belle-lucie/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/de/calculation/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/calculation-table.webp?v=8648debaf06f</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/de/calculation-rules.webp?v=92acd918a4fa</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/osmosis/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/de/caravan/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/de/osmosis/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/de/caravan/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-island.webp?v=65536ff8dd96</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-crocodile.webp?v=65fab7383adc</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/it/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/it/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/it/support/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/it/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/it/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/it/solitaire/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/it/caravan/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/it/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/it/spider/</loc>
+  <url><loc>https://quackoslavsoft.ru/it/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/it/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/it/support/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/it/privacy/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/solitaire/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/caravan/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/spider/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/spider-table.webp?v=9ed7f118be3f</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/spider-menu.webp?v=b884ef2c072b</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/spider-combo.webp?v=a2f26d8640fd</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/spider-cards.webp?v=7108bf177053</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/it/durak/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/it/durak/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/durak-attack.webp?v=231ed8304898</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/durak-opponents.webp?v=ce50a4b477ff</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/durak-defense.webp?v=7b7b6daee6f2</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/durak-decks.webp?v=7108bf177053</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/it/klondike/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/it/freecell/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/it/yukon/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/it/tripeaks/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/it/klondike/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/freecell/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/yukon/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/tripeaks/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/tripeaks-table.webp?v=8ae098f3ec12</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/tripeaks-rules.webp?v=28b2cda39796</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/it/pyramid/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/it/pyramid/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/pyramid-table.webp?v=65234326ba90</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/pyramid-rules.webp?v=41c68574eb14</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/it/montana/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/it/forty-thieves/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/it/montana/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/forty-thieves/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/forty-thieves-table.webp?v=88778b84f075</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/forty-thieves-menu.webp?v=f0d19c0ee02f</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/forty-thieves-album.webp?v=4698928f8d40</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/forty-thieves-queen.webp?v=ebc5174f17cb</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/it/canfield/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/it/monte-carlo/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/it/poker-square/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/it/canfield/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/monte-carlo/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/poker-square/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/poker-square-table.webp?v=5e16e91ca260</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/poker-square-rules.webp?v=c443d764e1f5</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/it/accordion/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/it/accordion/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/accordion-table.webp?v=f359bb46145a</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/accordion-rules.webp?v=72156c56acc3</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/it/la-belle-lucie/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/it/calculation/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/it/la-belle-lucie/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/calculation/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/calculation-table.webp?v=a50965a5c025</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/it/calculation-rules.webp?v=6223211c9dcd</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/it/osmosis/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/it/caravan/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/it/osmosis/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/it/caravan/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-island.webp?v=65536ff8dd96</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-crocodile.webp?v=65fab7383adc</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/tr/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/tr/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/tr/support/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/tr/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/tr/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/tr/solitaire/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/tr/caravan/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/tr/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/tr/spider/</loc>
+  <url><loc>https://quackoslavsoft.ru/tr/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/tr/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/tr/support/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/tr/privacy/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/solitaire/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/caravan/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/spider/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/spider-table.webp?v=58821d39f4c4</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/spider-menu.webp?v=705344903403</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/spider-combo.webp?v=3b5a8eaed38c</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/spider-cards.webp?v=d736713ed576</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/tr/durak/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/tr/durak/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/durak-attack.webp?v=e40e3554855c</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/durak-opponents.webp?v=3d0cf81b939d</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/durak-defense.webp?v=7a75c93a7721</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/durak-decks.webp?v=a95631701d29</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/tr/klondike/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/tr/freecell/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/tr/yukon/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/tr/tripeaks/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/tr/klondike/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/freecell/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/yukon/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/tripeaks/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/tripeaks-table.webp?v=584e369d9523</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/tripeaks-rules.webp?v=a99ffd27b736</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/tr/pyramid/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/tr/pyramid/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/pyramid-table.webp?v=56210e7fd1f4</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/pyramid-rules.webp?v=431c221cf823</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/tr/montana/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/tr/forty-thieves/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/tr/montana/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/forty-thieves/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/forty-thieves-table.webp?v=ca6fd980e4d7</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/forty-thieves-menu.webp?v=d56c3e10664c</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/forty-thieves-album.webp?v=7ef66d281bf5</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/forty-thieves-queen.webp?v=b6be95631617</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/tr/canfield/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/tr/monte-carlo/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/tr/poker-square/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/tr/canfield/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/monte-carlo/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/poker-square/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/poker-square-table.webp?v=ce3ee93a1b15</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/poker-square-rules.webp?v=8bcb4d914bdb</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/tr/accordion/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/tr/accordion/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/accordion-table.webp?v=d1095e605b33</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/accordion-rules.webp?v=c7e47ae30acd</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/tr/la-belle-lucie/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/tr/calculation/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/tr/la-belle-lucie/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/calculation/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/calculation-table.webp?v=4bd9f9ea89d7</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/tr/calculation-rules.webp?v=75e41ebe2d59</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/tr/osmosis/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/tr/caravan/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/tr/osmosis/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/tr/caravan/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-island.webp?v=65536ff8dd96</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-crocodile.webp?v=65fab7383adc</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/id/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/id/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/id/support/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/id/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/id/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/id/solitaire/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/id/caravan/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/id/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/id/spider/</loc>
+  <url><loc>https://quackoslavsoft.ru/id/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/id/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/id/support/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/id/privacy/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/solitaire/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/caravan/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/spider/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/spider-table.webp?v=f0a179f43bb3</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/spider-menu.webp?v=40d40226acb2</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/spider-combo.webp?v=126d63aed5d0</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/spider-cards.webp?v=4ca23dbe39db</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/id/durak/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/id/durak/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/durak-attack.webp?v=959494f2aa8e</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/durak-opponents.webp?v=88fb95a24432</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/durak-defense.webp?v=d2c43900ac3a</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/durak-decks.webp?v=4ca23dbe39db</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/id/klondike/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/id/freecell/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/id/yukon/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/id/tripeaks/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/id/klondike/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/freecell/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/yukon/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/tripeaks/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/tripeaks-table.webp?v=7526fbb5b0af</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/tripeaks-rules.webp?v=1f257cf52abf</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/id/pyramid/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/id/pyramid/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/pyramid-table.webp?v=5c7227b9bd52</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/pyramid-rules.webp?v=d1e4722560f0</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/id/montana/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/id/forty-thieves/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/id/montana/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/forty-thieves/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/forty-thieves-table.webp?v=58273f0bde0d</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/forty-thieves-menu.webp?v=234e20f8723e</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/forty-thieves-album.webp?v=b9408f8bb812</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/forty-thieves-queen.webp?v=788c4eef875a</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/id/canfield/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/id/monte-carlo/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/id/poker-square/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/id/canfield/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/monte-carlo/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/poker-square/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/poker-square-table.webp?v=6a336196868c</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/poker-square-rules.webp?v=e13343a616bc</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/id/accordion/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/id/accordion/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/accordion-table.webp?v=84b5b75263f6</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/accordion-rules.webp?v=63522dd0b675</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/id/la-belle-lucie/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/id/calculation/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/id/la-belle-lucie/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/calculation/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/calculation-table.webp?v=26a3b1afcc21</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/id/calculation-rules.webp?v=3498c24329ff</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/id/osmosis/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/id/caravan/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/id/osmosis/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/id/caravan/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-island.webp?v=65536ff8dd96</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-crocodile.webp?v=65fab7383adc</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/zh-cn/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/zh-cn/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/zh-cn/support/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/zh-cn/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/solitaire/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/caravan/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/spider/</loc>
+  <url><loc>https://quackoslavsoft.ru/zh-cn/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/zh-cn/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/zh-cn/support/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/zh-cn/privacy/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/solitaire/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/caravan/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/spider/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/spider-table.webp?v=27cc66840d8f</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/spider-menu.webp?v=5acc9b3e030e</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/spider-combo.webp?v=539f944f2edc</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/spider-cards.webp?v=40cc86f069ba</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/durak/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/durak/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/durak-attack.webp?v=1e2bd4f661ac</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/durak-opponents.webp?v=c9b9d56f6958</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/durak-defense.webp?v=c182c1776475</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/durak-decks.webp?v=40cc86f069ba</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/klondike/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/freecell/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/yukon/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/tripeaks/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/klondike/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/freecell/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/yukon/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/tripeaks/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/tripeaks-table.webp?v=972ac3423d00</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/tripeaks-rules.webp?v=e5c46740cedb</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/pyramid/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/pyramid/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/pyramid-table.webp?v=6d24481bd7ab</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/pyramid-rules.webp?v=0130703b6964</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/montana/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/forty-thieves/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/montana/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/forty-thieves/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/forty-thieves-table.webp?v=64f473ccae46</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/forty-thieves-menu.webp?v=63489b78534a</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/forty-thieves-album.webp?v=52cb6e7102a4</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/forty-thieves-queen.webp?v=a5ef69dc4831</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/canfield/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/monte-carlo/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/poker-square/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/canfield/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/monte-carlo/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/poker-square/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/poker-square-table.webp?v=cdbc7550417d</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/poker-square-rules.webp?v=4181c2512e94</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/accordion/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/accordion/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/accordion-table.webp?v=de70650706c7</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/accordion-rules.webp?v=47a49defbdfa</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/la-belle-lucie/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/calculation/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/la-belle-lucie/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/calculation/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/calculation-table.webp?v=23b2e1ea4421</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/zh-cn/calculation-rules.webp?v=4f113970531b</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/osmosis/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/zh-cn/caravan/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/osmosis/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/zh-cn/caravan/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-island.webp?v=65536ff8dd96</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-crocodile.webp?v=65fab7383adc</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/ja/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/ja/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/ja/support/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/quack-shift/ja/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/solitaire/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/caravan/privacy/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/spider/</loc>
+  <url><loc>https://quackoslavsoft.ru/ja/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/ja/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/ja/support/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/quack-shift/ja/privacy/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/ja/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/ja/solitaire/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/ja/caravan/privacy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/ja/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/ja/spider/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/spider-table.webp?v=b6eb7f025ccf</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/spider-menu.webp?v=ec5fe39ec9c2</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/spider-combo.webp?v=fd2dbd0a7b76</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/spider-cards.webp?v=dce4378fb142</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/durak/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/ja/durak/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/durak-attack.webp?v=6cfd2566233f</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/durak-opponents.webp?v=c4d59c4f289e</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/durak-defense.webp?v=99f79f0bfd8f</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/durak-decks.webp?v=99b4831b99c2</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/klondike/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/freecell/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/yukon/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/tripeaks/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/ja/klondike/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/ja/freecell/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/ja/yukon/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/ja/tripeaks/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/tripeaks-table.webp?v=4989052ec95d</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/tripeaks-rules.webp?v=76858ffcc4ec</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/pyramid/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/ja/pyramid/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/pyramid-table.webp?v=bd405d232840</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/pyramid-rules.webp?v=c493597ad92d</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/montana/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/forty-thieves/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/ja/montana/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/ja/forty-thieves/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/forty-thieves-table.webp?v=f7599cd6b302</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/forty-thieves-menu.webp?v=4282b95ea7b0</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/forty-thieves-album.webp?v=f9be66ec2bcf</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/forty-thieves-queen.webp?v=fa0d13ffd2d6</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/canfield/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/monte-carlo/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/poker-square/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/ja/canfield/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/ja/monte-carlo/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/ja/poker-square/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/poker-square-table.webp?v=da771d4b8214</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/poker-square-rules.webp?v=23eb2eb10e41</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/accordion/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/ja/accordion/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/accordion-table.webp?v=6abc119ae3b3</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/accordion-rules.webp?v=82c749d9c01b</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/la-belle-lucie/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/calculation/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/ja/la-belle-lucie/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/ja/calculation/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/calculation-table.webp?v=6e4e007f5176</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ja/calculation-rules.webp?v=1b1f0df97015</image:loc></image:image></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/osmosis/</loc></url>
-  <url><loc>https://quackoslavsoft.ru/games/ja/caravan/</loc>
+  <url><loc>https://quackoslavsoft.ru/games/ja/osmosis/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://quackoslavsoft.ru/games/ja/caravan/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-island.webp?v=65536ff8dd96</image:loc></image:image>
     <image:image><image:loc>https://quackoslavsoft.ru/games/media/ru/caravan-crocodile.webp?v=65fab7383adc</image:loc></image:image></url>
 </urlset>

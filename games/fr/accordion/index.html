@@ -23,8 +23,8 @@
   <link rel="alternate" hreflang="ja" href="https://quackoslavsoft.ru/games/ja/accordion/">
   <link rel="alternate" hreflang="x-default" href="https://quackoslavsoft.ru/games/en/accordion/">
   <link rel="icon" type="image/png" href="/assets/quackoslav-favicon.png">
-  <link rel="stylesheet" href="/styles.css?v=75c476b9ef80">
-  <link rel="stylesheet" href="/games/games.css?v=11b45b24c7ed">
+  <link rel="stylesheet" href="/styles.css?v=57d70f6beb75">
+  <link rel="stylesheet" href="/games/games.css?v=eff305730c73">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Quackoslav Software">
   <meta property="og:locale" content="fr_FR">
@@ -74,14 +74,25 @@
     "alternateName": [
       "Quack Accordion"
     ],
-    "installUrl": "https://apps.apple.com/app/id6844261114",
-    "operatingSystem": "iOS, iPadOS",
+    "operatingSystem": [
+      "iOS",
+      "iPadOS"
+    ],
     "gamePlatform": [
       "iPhone",
       "iPad"
     ],
     "applicationCategory": "GameApplication",
+    "installUrl": "https://apps.apple.com/app/id6844261114",
     "isAccessibleForFree": true,
+    "offers": [
+      {
+        "@type": "Offer",
+        "price": 0,
+        "url": "https://apps.apple.com/app/id6844261114",
+        "name": "App Store"
+      }
+    ],
     "screenshot": [
       "https://quackoslavsoft.ru/games/media/fr/accordion-table.webp?v=7ff5be6e5967",
       "https://quackoslavsoft.ru/games/media/fr/accordion-rules.webp?v=87098138c960"
@@ -111,6 +122,9 @@
     "caption": "Deux cartes voisines sur deux lignes",
     "width": 804,
     "height": 1743
+  },
+  "isPartOf": {
+    "@id": "https://quackoslavsoft.ru/#website"
   }
 }
   </script>
@@ -147,21 +161,21 @@
       <header class="showcase">
         <div class="showcase-copy">
           <div class="showcase-title">
-            <img class="game-cover" src="/games/media/accordion.webp" alt="" width="320" height="320">
+            <img class="game-cover" src="/games/media/accordion.webp" srcset="/games/media/preview/612212cfdbc2-160.webp 160w, /games/media/accordion.webp 320w" sizes="80px" alt="" width="320" height="320">
             <h1>Quack Accordéon</h1>
           </div>
           <p class="hero-lead">Dans Accordéon, toutes les cartes forment une seule ligne, même si l’affichage les répartit sur plusieurs rangées.</p>
           <div class="game-actions"><a class="button button-primary" href="https://apps.apple.com/app/apple-store/id6844261114?pt=129492543&amp;ct=accordion_game&amp;mt=8" aria-label="Quack Accordéon · App Store">App Store</a><a class="button button-quiet" href="#game-rules">Comment jouer</a></div>
           <p class="store-availability">Gratuit sur iPhone et iPad</p>
-          <dl class="game-facts"><dt>Langues du jeu</dt><dd>11 langues</dd></dl>
+          <details class="game-facts languages"><summary>Langues du jeu (11)</summary><p><span lang="ru">Русский</span> · <span lang="en">English</span> · <span lang="es">Español</span> · <span lang="pt-BR">Português (Brasil)</span> · <span lang="fr">Français</span> · <span lang="de">Deutsch</span> · <span lang="it">Italiano</span> · <span lang="tr">Türkçe</span> · <span lang="id">Bahasa Indonesia</span> · <span lang="ja">日本語</span> · <span lang="zh-Hans">简体中文</span></p></details>
         </div>
         <div class="screen-pair">
           <figure>
-            <a href="/games/media/fr/accordion-table.webp?v=7ff5be6e5967"><img class="game-screen" src="/games/media/fr/accordion-table.webp?v=7ff5be6e5967" alt="Quack Accordéon · Deux cartes voisines sur deux lignes" width="804" height="1743" fetchpriority="high"></a>
+            <a href="/games/media/fr/accordion-table.webp?v=7ff5be6e5967"><img class="game-screen" src="/games/media/fr/accordion-table.webp?v=7ff5be6e5967" srcset="/games/media/preview/7ff5be6e5967-540.webp 540w, /games/media/fr/accordion-table.webp?v=7ff5be6e5967 804w" sizes="(max-width: 580px) calc(50vw - 21px), (max-width: 850px) 265px, min(22vw, 255px)" alt="Quack Accordéon · Deux cartes voisines sur deux lignes" width="804" height="1743" fetchpriority="high"></a>
             <figcaption>Deux cartes voisines sur deux lignes</figcaption>
           </figure>
           <figure>
-            <a href="/games/media/fr/accordion-rules.webp?v=87098138c960"><img class="game-screen" src="/games/media/fr/accordion-rules.webp?v=87098138c960" alt="Quack Accordéon · Un sept et un trois de la même couleur" width="804" height="1743" decoding="async"></a>
+            <a href="/games/media/fr/accordion-rules.webp?v=87098138c960"><img class="game-screen" src="/games/media/fr/accordion-rules.webp?v=87098138c960" srcset="/games/media/preview/87098138c960-540.webp 540w, /games/media/fr/accordion-rules.webp?v=87098138c960 804w" sizes="(max-width: 580px) calc(50vw - 21px), (max-width: 850px) 265px, min(22vw, 255px)" alt="Quack Accordéon · Un sept et un trois de la même couleur" width="804" height="1743" decoding="async"></a>
             <figcaption>Un sept et un trois de la même couleur</figcaption>
           </figure>
         </div>
@@ -196,23 +210,24 @@
       <ul class="game-list game-list-related">
         <li>
           <a class="game-row" href="/games/fr/monte-carlo/">
-            <img src="/games/media/monte-carlo.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/monte-carlo.webp" srcset="/games/media/preview/ea70994e25a7-160.webp 160w, /games/media/monte-carlo.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack Monte-Carlo</h3><p>Retirez des cartes de même rang qui se touchent sur une grille de cinq cases sur cinq.</p></div>
           </a>
         </li>
         <li>
           <a class="game-row" href="/games/fr/la-belle-lucie/">
-            <img src="/games/media/la-belle-lucie.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/la-belle-lucie.webp" srcset="/games/media/preview/b0179e076895-160.webp 160w, /games/media/la-belle-lucie.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack La Belle Lucie</h3><p>Reconstituez chaque couleur de l’as au roi à partir de cartes disposées en éventail.</p></div>
           </a>
         </li>
         <li>
           <a class="game-row" href="/games/fr/montana/">
-            <img src="/games/media/montana.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/montana.webp" srcset="/games/media/preview/0bc8b497ab98-160.webp 160w, /games/media/montana.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack Montana</h3><p>Comblez les trous pour ranger les quatre couleurs du deux au roi.</p></div>
           </a>
         </li>
       </ul>
+      <a class="choose-link" href="/games/fr/#choose">Quel solitaire choisir ?</a>
     </section>
   </main>
   <footer class="site-footer">

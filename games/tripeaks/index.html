@@ -23,8 +23,8 @@
   <link rel="alternate" hreflang="ja" href="https://quackoslavsoft.ru/games/ja/tripeaks/">
   <link rel="alternate" hreflang="x-default" href="https://quackoslavsoft.ru/games/en/tripeaks/">
   <link rel="icon" type="image/png" href="/assets/quackoslav-favicon.png">
-  <link rel="stylesheet" href="/styles.css?v=75c476b9ef80">
-  <link rel="stylesheet" href="/games/games.css?v=11b45b24c7ed">
+  <link rel="stylesheet" href="/styles.css?v=57d70f6beb75">
+  <link rel="stylesheet" href="/games/games.css?v=eff305730c73">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Quackoslav Software">
   <meta property="og:locale" content="ru_RU">
@@ -74,14 +74,25 @@
     "alternateName": [
       "Quack TriPeaks"
     ],
-    "installUrl": "https://apps.apple.com/app/id6844260984",
-    "operatingSystem": "iOS, iPadOS",
+    "operatingSystem": [
+      "iOS",
+      "iPadOS"
+    ],
     "gamePlatform": [
       "iPhone",
       "iPad"
     ],
     "applicationCategory": "GameApplication",
+    "installUrl": "https://apps.apple.com/app/id6844260984",
     "isAccessibleForFree": true,
+    "offers": [
+      {
+        "@type": "Offer",
+        "price": 0,
+        "url": "https://apps.apple.com/app/id6844260984",
+        "name": "App Store"
+      }
+    ],
     "screenshot": [
       "https://quackoslavsoft.ru/games/media/ru/tripeaks-table.webp?v=85bb9c81b2f7",
       "https://quackoslavsoft.ru/games/media/ru/tripeaks-rules.webp?v=e01e117df9a1"
@@ -111,6 +122,9 @@
     "caption": "Две шестёрки и 5♥ в нижнем ряду",
     "width": 804,
     "height": 1743
+  },
+  "isPartOf": {
+    "@id": "https://quackoslavsoft.ru/#website"
   }
 }
   </script>
@@ -147,21 +161,21 @@
       <header class="showcase">
         <div class="showcase-copy">
           <div class="showcase-title">
-            <img class="game-cover" src="/games/media/tripeaks.webp" alt="" width="320" height="320">
+            <img class="game-cover" src="/games/media/tripeaks.webp" srcset="/games/media/preview/6751d31f43fb-160.webp 160w, /games/media/tripeaks.webp 320w" sizes="80px" alt="" width="320" height="320">
             <h1>Quack Три пика</h1>
           </div>
           <p class="hero-lead">В «Трёх пиках» нужно убрать все 28 карт с поля. Каждый удачный ход меняет верхнюю карту сброса и даёт шанс продолжить цепочку.</p>
           <div class="game-actions"><a class="button button-primary" href="https://apps.apple.com/app/apple-store/id6844260984?pt=129492543&amp;ct=tripeaks_game&amp;mt=8" aria-label="Quack Три пика · App Store">App Store</a><a class="button button-quiet" href="#game-rules">Как играть</a></div>
           <p class="store-availability">Бесплатно для iPhone и iPad</p>
-          <dl class="game-facts"><dt>Языки игры</dt><dd>11 языков</dd></dl>
+          <details class="game-facts languages"><summary>Языки игры (11)</summary><p><span lang="ru">Русский</span> · <span lang="en">English</span> · <span lang="es">Español</span> · <span lang="pt-BR">Português (Brasil)</span> · <span lang="fr">Français</span> · <span lang="de">Deutsch</span> · <span lang="it">Italiano</span> · <span lang="tr">Türkçe</span> · <span lang="id">Bahasa Indonesia</span> · <span lang="ja">日本語</span> · <span lang="zh-Hans">简体中文</span></p></details>
         </div>
         <div class="screen-pair">
           <figure>
-            <a href="/games/media/ru/tripeaks-table.webp?v=85bb9c81b2f7"><img class="game-screen" src="/games/media/ru/tripeaks-table.webp?v=85bb9c81b2f7" alt="Quack Три пика · Две шестёрки и 5♥ в нижнем ряду" width="804" height="1743" fetchpriority="high"></a>
+            <a href="/games/media/ru/tripeaks-table.webp?v=85bb9c81b2f7"><img class="game-screen" src="/games/media/ru/tripeaks-table.webp?v=85bb9c81b2f7" srcset="/games/media/preview/85bb9c81b2f7-540.webp 540w, /games/media/ru/tripeaks-table.webp?v=85bb9c81b2f7 804w" sizes="(max-width: 580px) calc(50vw - 21px), (max-width: 850px) 265px, min(22vw, 255px)" alt="Quack Три пика · Две шестёрки и 5♥ в нижнем ряду" width="804" height="1743" fetchpriority="high"></a>
             <figcaption>Две шестёрки и 5♥ в нижнем ряду</figcaption>
           </figure>
           <figure>
-            <a href="/games/media/ru/tripeaks-rules.webp?v=e01e117df9a1"><img class="game-screen" src="/games/media/ru/tripeaks-rules.webp?v=e01e117df9a1" alt="Quack Три пика · Король на туза" width="804" height="1743" decoding="async"></a>
+            <a href="/games/media/ru/tripeaks-rules.webp?v=e01e117df9a1"><img class="game-screen" src="/games/media/ru/tripeaks-rules.webp?v=e01e117df9a1" srcset="/games/media/preview/e01e117df9a1-540.webp 540w, /games/media/ru/tripeaks-rules.webp?v=e01e117df9a1 804w" sizes="(max-width: 580px) calc(50vw - 21px), (max-width: 850px) 265px, min(22vw, 255px)" alt="Quack Три пика · Король на туза" width="804" height="1743" decoding="async"></a>
             <figcaption>Король на туза</figcaption>
           </figure>
         </div>
@@ -196,23 +210,24 @@
       <ul class="game-list game-list-related">
         <li>
           <a class="game-row" href="/games/pyramid/">
-            <img src="/games/media/pyramid.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/pyramid.webp" srcset="/games/media/preview/6a2e6d717d53-160.webp 160w, /games/media/pyramid.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack Пирамида</h3><p>Находите пары на сумму 13 и снимайте королей по одному.</p></div>
           </a>
         </li>
         <li>
           <a class="game-row" href="/games/monte-carlo/">
-            <img src="/games/media/monte-carlo.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/monte-carlo.webp" srcset="/games/media/preview/ea70994e25a7-160.webp 160w, /games/media/monte-carlo.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack Монте-Карло</h3><p>Убирайте соседние карты одного достоинства с поля пять на пять.</p></div>
           </a>
         </li>
         <li>
           <a class="game-row" href="/games/klondike/">
-            <img src="/games/media/klondike.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/klondike.webp" srcset="/games/media/preview/e8c4daaccae6-160.webp 160w, /games/media/klondike.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack Косынка</h3><p>Соберите четыре масти от туза до короля с добором по одной или по три карты.</p></div>
           </a>
         </li>
       </ul>
+      <a class="choose-link" href="/games/#choose">Какой пасьянс выбрать?</a>
     </section>
   </main>
   <footer class="site-footer">

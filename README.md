@@ -4,13 +4,31 @@ Static site for `quackoslavsoft.ru` in Russian, English, Spanish, Brazilian Port
 
 ## Edit and verify
 
+Use Python 3.10+ and the libwebp command line tools (`cwebp` and `dwebp`). The project includes the Codex skills `seo-audit`, `ai-seo` and `schema` under `.agents/skills/`, with revisions recorded in `skills-lock.json`. These files stay outside the deployment archive.
+
+1. Edit the source content. The localized comparison table is in `content/games/selection.json`. Verify game rules, screenshots and links to public stores before updating the wording. Add verified Android package IDs to `RUSTORE_PACKAGES` in `scripts/site_config.py`.
+2. Record the date of the last substantive update for each affected page in `content/lastmod.json`. Use a date in YYYY-MM-DD format for all languages, or an object such as `{"default":"2026-12-18","pt-BR":"2026-12-23"}` for a translation update. Preserve dates for unchanged pages.
+3. After replacing game art, run `python3 scripts/build-previews.py`. Commit the generated 160 px icons and 540 px screenshots under `games/media/preview/` alongside the originals. Review unused preview paths printed by the tool and remove obsolete files.
+4. Rebuild and verify from the site root before deploying.
+
+```sh
+python3 scripts/build-games.py
+python3 scripts/build-site-locales.py
+python3 scripts/build-previews.py --check
+python3 scripts/build-games.py --check
+python3 scripts/build-site-locales.py --check
+python3 scripts/check-site.py
+```
+
+### Content sources
+
 - Keep the Google Search Console verification file at the root. Both the deployment script and the site checker verify its contents on each release.
 - Add a game to `APP_STORE_IDS` in `scripts/site_config.py` only after checking that it is free and publicly available in the App Store. Verify the numeric ID and storefront coverage. The generators use these IDs for game pages, the catalog, the homepage, Safari Smart App Banners and `llms.txt`. The mainland China storefront is excluded. Use the existing provider token and set the campaign token to the game slug with underscores followed by `_home`, `_catalog` or `_game` according to the source page. Keep the same tokens across languages.
 
 - Game and catalog copy lives in `content/games/`. Run `python3 scripts/build-games.py` and `python3 scripts/build-site-locales.py` after editing it. The homepage links use the featured game names and summaries. The catalog generator also updates `sitemap.xml` and `llms.txt`.
 - The Russian and English homepages, Quack Shift pages, and game policy pages are the source for `scripts/build-site-locales.py`. The other nine languages use translation files in `content/site/`.
 - When the English source changes, extract the new strings with `python3 scripts/build-site-locales.py --extract /tmp/quack-site-en.json`. Compare them with `content/site/source.json`, update the nine translations in the corresponding order, replace the reference JSON, and run the generator.
-- Commit the generated HTML alongside the source edits. Run both generators with `--check`, then run `python3 scripts/check-site.py`.
+- Commit the generated HTML, sitemap and `llms.txt` alongside the source edits.
 - The 11 site locales are defined in `scripts/site_config.py`. The interface languages in `content/games/interface-languages.json` describe the games separately. When adding a locale, include its directory in `scripts/deploy.sh` and the direct IP allowlist in `deploy/nl-ip.caddy`.
 - Each Spider and Durak page has four localized screenshots. The December 18, 2026 set comes from the Godot render captures under `cards/artifacts/app-store/{spider-20261218/screens,durak-marketing-current/durak}` at the 1206 × 2622 iPhone layout. Encode with `cwebp -q 88 -m 5 -sharp_yuv -resize 804 1748 input.png -o output.webp`. Keep the same shot order as `SCREENS` and update the corresponding captions, examples, preview status and store availability when replacing the shots. The original Russian table paths are preserved. Both generators include a content hash in CSS and screenshot URLs. Regenerate pages after changing these assets.
 - Forty Thieves uses the 1.3.0 captures from `cards/artifacts/forty-asc-20261231/media/screens/<locale>/iphone/{01-table,03-menu,02-album,05-queen}.png` in that order. All locales show the same deal after 77 moves. Check the preview notice against the public App Store version when updating the page.

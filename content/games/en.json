@@ -12,12 +12,12 @@
     "card_game": "Card game",
     "related": "More card games",
     "catalog_title": "Ad-free card games and solitaire",
-    "catalog_intro": "Play Spider Solitaire or Durak offline. Find a game for iPhone or iPad, or learn the rules with step-by-step examples.",
-    "catalog_description": "The Quack Games catalog covers Spider, Klondike, Durak, and more. Learn the rules of each card game, with example moves and playing tips.",
+    "catalog_intro": "Play Spider Solitaire or Durak offline. Explore 15 solitaire games, compare the rules and see which cards to move in a sample deal.",
+    "catalog_description": "Play Spider Solitaire and Durak offline with no ads. Learn how to play 15 solitaire games, from Klondike to Forty Thieves, with examples and tips.",
     "solitaires": "More solitaire rules",
     "interface": "App languages",
-    "language_count": "{count} languages",
     "free_ios": "Free for iPhone and iPad",
+    "free_android": "Free for iPhone, iPad and Android",
     "ios_games": "Solitaire for iPhone and iPad",
     "move": "Example move",
     "arcades": "Arcade games"
@@ -25,8 +25,9 @@
   "games": {
     "spider": {
       "name": "Quack Spider Solitaire",
-      "card": "Play Spider Solitaire offline with no ads. Choose one, two or four suits.",
-      "intro": "Play Spider Solitaire offline with two decks and no ads. Choose one, two or four suits and set the difficulty separately. Every deal is checked for a solution at your chosen level.",
+      "alias": "Spider Solitaire",
+      "card": "Play offline with no ads. Build eight runs from king to ace using one, two or four suits.",
+      "intro": "Play Spider Solitaire offline with two decks and no ads. Pick one, two or four suits and any of three difficulty levels. Every deal has a verified solution.",
       "rules": [
         "Move an exposed card or a descending run of one suit onto a card one rank higher or into an empty column.",
         "A complete run from king to ace comes off the board when all its cards are the same suit. Complete eight runs to win.",
@@ -36,7 +37,7 @@
       "question": "Can you deal when a column is empty in Spider Solitaire?",
       "answer": "By default, fill empty columns before dealing. You can change that in the settings. If fewer than ten cards remain on the board, you can leave empty columns as they are. The stock still needs enough cards for a full row.",
       "title": "Spider Solitaire without ads for iPhone and iPad | Quack Games",
-      "feature_title": "Scoring and personal bests",
+      "feature_title": "How scoring and win streaks work",
       "features": [
         "Earn points for uncovering cards, linking cards of the same suit and completing runs from king to ace. Score on consecutive moves to raise your combo multiplier. Earn extra points for finishing quickly, making fewer moves and completing suits in certain orders.",
         "Each win adds 0.1 to the multiplier for your next game, up to 2×. You can replay a deal three times per streak in total. The first replay costs 10% of your saved points, the second 20% and the third 35%.",
@@ -55,12 +56,23 @@
           "Two suits. Both the 7♥ and the 7♠ fit on the 8♠. Pick the 7♠ if you want to move the two cards together later.",
           "Four suits. Keep a column empty to split mixed runs. For example, move the 7♥ off the 8♠ into the empty column to make room for the 7♠."
         ]
-      }
+      },
+      "faq": [
+        [
+          "Can I resume Spider Solitaire without an internet connection?",
+          "Yes. Spider Solitaire saves the layout automatically on your device. You can pick up where you left off even when you’re offline. You need an internet connection to take part in the global leaderboard."
+        ],
+        [
+          "Where can I move a king in Spider Solitaire?",
+          "A king can only move to an empty column. It ranks above every other card, so you can’t put it on an ace. If the exposed run is K♠, Q♠, J♠, you can move all three cards together."
+        ]
+      ]
     },
     "durak": {
       "name": "Quack Durak",
-      "card": "Play two-player Durak with a 36-card deck and five computer difficulty levels.",
-      "intro": "Play throw-in Durak offline against a computer opponent with a 36-card deck. Choose from five levels. The Master remembers discards and the cards you pick up from the table.",
+      "alias": "Throw-in Durak",
+      "card": "Face the computer in a two-player game of Durak with 36 cards and five difficulty levels.",
+      "intro": "Play throw-in Durak offline with 36 cards and no ads. Choose from five computer opponents. The Master remembers discards and the cards you pick up from the table.",
       "rules": [
         "Deal six cards to each player. The face-up card beneath the stock sets the trump suit.",
         "Beat an attacking card with a higher card of the same suit or with a trump. Only a higher trump can beat a trump.",
@@ -69,7 +81,7 @@
       "example": "In the first screenshot your opponent covered the jack of hearts with a king. You can now throw in either king in your hand. Diamonds are trumps, so throw in the king of spades and keep the king of diamonds for defense.",
       "question": "Who attacks next in Durak?",
       "answer": "If the defender has beaten every card when the attacker ends the round, the defender attacks next. If the defender picks up the cards, the same attacker goes again. The previous attacker draws first, then the defender, until each has six cards or the stock runs out.",
-      "title": "Durak card game offline with no ads for iPhone and iPad | Quack Games",
+      "title": "Durak card game – offline play, rules and strategy | Quack Games",
       "feature_title": "Controls and card designs",
       "features": [
         "Tap a card, flick it up or drag it onto the table. Even after a big pickup, your whole hand stays in view. Choose from six illustrated decks and nine card backs. Each suit has its own cast of kings, queens and jacks.",
@@ -81,12 +93,23 @@
         "Defending against three cards",
         "Choosing a deck"
       ],
-      "preview": "Screenshots show version 1.1.0. The App Store version may differ."
+      "preview": "Screenshots show version 1.1.0.",
+      "faq": [
+        [
+          "Does Durak save my game when I play offline?",
+          "Yes. You can play against the computer without an account or an internet connection. Durak automatically saves the match on your device, so you can return to the same turn."
+        ],
+        [
+          "Can a six beat an ace in Durak?",
+          "Yes, if the six is a trump and the ace is not. For example, when diamonds are trumps, 6♦ beats A♠. No card can beat the ace of trumps."
+        ]
+      ]
     },
     "klondike": {
       "name": "Quack Klondike Solitaire",
+      "alias": "Classic Solitaire",
       "card": "Build four suits from ace to king, drawing one card at a time or three.",
-      "intro": "The Klondike deal starts with seven columns and a stock. Win by moving all 52 cards to four foundation piles, one for each suit.",
+      "intro": "Klondike, also known as Classic Solitaire, starts with seven columns. Draw one or three cards at a time and move all 52 cards to four foundations, building each suit from ace to king.",
       "rules": [
         "Build each foundation up by suit, starting with the ace.",
         "Build the columns down by alternating red and black. You can move a correctly ordered run together.",
@@ -94,12 +117,13 @@
       ],
       "example": "If two sevens fit on the same eight, look underneath them. Moving the seven that covers a face-down card reveals a new option.",
       "question": "How does draw three work in Klondike?",
-      "answer": "You turn three stock cards onto the waste, but only the top card is playable. Play it to reach the card underneath, or cycle through the stock to get another chance."
+      "answer": "You turn three stock cards onto the waste, but only the top card is playable. Play it to reach the card underneath, or cycle through the stock to get another chance.",
+      "title": "Klondike Solitaire rules for draw one and draw three | Quack Games"
     },
     "freecell": {
       "name": "Quack FreeCell",
       "card": "Sort an open deal using four temporary spaces for single cards.",
-      "intro": "All 52 cards in FreeCell are visible in eight columns. Move them to four foundations, building each suit from ace to king, while keeping space for rearranging the tableau.",
+      "intro": "FreeCell starts with all 52 cards face up in eight columns. Build each suit from ace to king, using four free cells to set cards aside as you rearrange the columns.",
       "rules": [
         "Build down by alternating red and black within the columns.",
         "Each free cell holds one card. An empty column can start with any card.",
@@ -107,7 +131,8 @@
       ],
       "example": "Before using the last free cell, check whether you still need it to move a run that is covering an ace.",
       "question": "How many cards can I move together in FreeCell?",
-      "answer": "With no empty columns, one free cell lets you move two cards and two free cells let you move three. Each empty column other than the destination doubles that limit."
+      "answer": "With no empty columns, one free cell lets you move two cards and two free cells let you move three. Each empty column other than the destination doubles that limit.",
+      "title": "FreeCell rules and how to move multiple cards | Quack Games"
     },
     "yukon": {
       "name": "Quack Yukon Solitaire",
@@ -120,7 +145,8 @@
       ],
       "example": "A red seven can carry a queen and a three onto a black eight. Look for moves like this to reach buried cards.",
       "question": "Does Yukon have a draw pile?",
-      "answer": "The whole deck is dealt to the columns at the start. Find a move for the group above a face-down card to turn that card over."
+      "answer": "The whole deck is dealt to the columns at the start. Find a move for the group above a face-down card to turn that card over.",
+      "title": "Yukon Solitaire rules for moving groups of cards | Quack Games"
     },
     "tripeaks": {
       "name": "Quack TriPeaks",
@@ -164,8 +190,9 @@
     },
     "montana": {
       "name": "Quack Montana Solitaire",
+      "alias": "Gaps",
       "card": "Use four gaps to put each suit into a row from two to king.",
-      "intro": "Montana removes the aces at the start, leaving four gaps. Moving a card fills one gap and creates another where the card came from.",
+      "intro": "In Montana Solitaire, also called Gaps, removing the four aces leaves four empty spaces. Each move fills one gap and opens another where the card came from.",
       "rules": [
         "Start a row by placing any two in its first gap.",
         "For other gaps, play the next higher card of the same suit as the one immediately before the gap.",
@@ -173,7 +200,8 @@
       ],
       "example": "If a gap follows the seven of hearts, move the eight of hearts into it. Before moving, check which card will be next to the new gap.",
       "question": "What stays in place during a Montana redeal?",
-      "answer": "Correct runs at the start of each row stay in place, with a gap immediately after each run. The remaining cards are shuffled. You can redeal twice."
+      "answer": "Correct runs at the start of each row stay in place, with a gap immediately after each run. The remaining cards are shuffled. You can redeal twice.",
+      "title": "Montana Solitaire (Gaps) rules and redeals | Quack Games"
     },
     "forty-thieves": {
       "name": "Quack Forty Thieves",
@@ -200,12 +228,13 @@
         "Choose from six decks and nine card backs. Night Bazaar and Golden Age feature 104 illustrations between them, one for each card. Open Card faces and backs, choose a suit and tap a card to zoom in. Both decks offer three views – Illustrated, One symbol and All symbols.",
         "You can place the stock on either side of the table. To see how to free the ace in the example with two sixes, open Rules and tips and tap Show move."
       ],
-      "preview": "Screenshots show version 1.3.0. The App Store may still offer an earlier version."
+      "preview": "Screenshots show version 1.3.0."
     },
     "canfield": {
       "name": "Quack Canfield Solitaire",
+      "alias": "Demon",
       "card": "Build four suits from a shared starting rank while working through a separate reserve.",
-      "intro": "The first foundation card sets the starting rank for all four suits. Build each suit upward, wrapping from king back to ace.",
+      "intro": "In Canfield Solitaire, also called Demon, the first foundation card sets the starting rank for all four suits. Build each suit upward, going from king back to ace.",
       "rules": [
         "Build the columns down by alternating colors. Move an exposed card or an entire column.",
         "An empty column immediately takes the top reserve card while the reserve lasts.",
@@ -213,12 +242,14 @@
       ],
       "example": "If the reserve and the waste both offer a nine for a black ten, play the reserve card to find out what is under it.",
       "question": "If the first foundation starts with a queen, what finishes it?",
-      "answer": "A queen is followed by a king, then an ace. Keep building through the ranks of that suit until you reach the jack."
+      "answer": "A queen is followed by a king, then an ace. Keep building through the ranks of that suit until you reach the jack.",
+      "title": "Canfield Solitaire rules and how to use the reserve | Quack Games"
     },
     "monte-carlo": {
       "name": "Quack Monte Carlo Solitaire",
+      "alias": "Good Neighbors",
       "card": "Clear matching neighbors from a five-by-five grid.",
-      "intro": "In Monte Carlo, you remove the whole deck in pairs. Matching ranks have to touch, so the gaps left behind can shape your next move.",
+      "intro": "In Monte Carlo Solitaire, also known as Good Neighbors, you remove pairs of the same rank from a five-by-five grid. A pair counts if the cards touch along an edge or at a corner.",
       "rules": [
         "Remove two cards of the same rank when their cells share an edge or a corner.",
         "Compact the grid to move cards to the start of the layout and fill the open cells at the end from the stock.",
@@ -226,7 +257,8 @@
       ],
       "example": "If four nines are in a row, remove the pair at one end first. The other two stay adjacent.",
       "question": "Do diagonal cards count as neighbors in Monte Carlo?",
-      "answer": "Yes. Two cards of the same rank can be removed if their cells touch at a corner."
+      "answer": "Yes. Two cards of the same rank can be removed if their cells touch at a corner.",
+      "title": "Monte Carlo Solitaire rules for matching pairs | Quack Games"
     },
     "poker-square": {
       "name": "Quack Poker Squares",
@@ -279,7 +311,8 @@
       ],
       "example": "Before moving the five of hearts onto the six of hearts, look for a four underneath the six. You will need that four on the foundation first.",
       "question": "What happens when I redeal in La Belle Lucie?",
-      "answer": "The foundations stay in place. Cards still in the fans are shuffled and dealt again in groups of up to three. You can redeal twice."
+      "answer": "The foundations stay in place. Cards still in the fans are shuffled and dealt again in groups of up to three. You can redeal twice.",
+      "title": "La Belle Lucie Solitaire rules for fans and redeals | Quack Games"
     },
     "calculation": {
       "name": "Quack Calculation",
@@ -303,8 +336,9 @@
     },
     "osmosis": {
       "name": "Quack Osmosis Solitaire",
+      "alias": "Treasure Trove",
       "card": "Build four suits by letting each rank pass from one foundation to the next.",
-      "intro": "The first Osmosis foundation accepts its suit in any order. Every later foundation has to wait for the rank it needs to appear in the foundation just before it.",
+      "intro": "In Osmosis Solitaire, also called Treasure Trove, you can build the first suit in any order. Each card you add makes that rank available on the next foundation.",
       "rules": [
         "Open each foundation with the same rank that started the first one.",
         "Add a card of the correct suit when the previous foundation already contains that rank.",
@@ -312,7 +346,8 @@
       ],
       "example": "If a seven starts the first foundation, look for the other three sevens. Each opens a foundation for its suit.",
       "question": "Can a buried rank still unlock a move in Osmosis?",
-      "answer": "Yes. If the second foundation is clubs, you can add the five of clubs whenever the first one already contains a five, even if other cards cover it."
+      "answer": "Yes. If the second foundation is clubs, you can add the five of clubs whenever the first one already contains a five, even if other cards cover it.",
+      "title": "How to play Osmosis Solitaire and build foundations | Quack Games"
     },
     "caravan": {
       "name": "Quack Duck Caravan",

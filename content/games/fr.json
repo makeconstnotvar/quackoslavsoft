@@ -13,12 +13,12 @@
     "related": "D’autres jeux de cartes",
     "questions": "Une question fréquente",
     "catalog_title": "Jeux de cartes et solitaires",
-    "catalog_intro": "Découvrez quinze solitaires et jouez au Dourak contre l’ordinateur. Chaque jeu a ses règles, un exemple de coup et un conseil pour bien démarrer.",
-    "catalog_description": "Le catalogue Quack Games réunit le Spider, le Klondike, le Dourak et d’autres jeux de cartes. Découvrez les règles et des exemples de coups.",
+    "catalog_intro": "Jouez au solitaire Spider ou au Dourak hors ligne et sans publicité. Découvrez les règles de quinze solitaires, avec des exemples de coups et des conseils.",
+    "catalog_description": "Apprenez à jouer au Dourak contre l’ordinateur. Retrouvez les règles de quinze solitaires, dont le Spider, le Klondike et les Quarante voleurs.",
     "solitaires": "D’autres solitaires",
     "interface": "Langues du jeu",
-    "language_count": "{count} langues",
     "free_ios": "Gratuit sur iPhone et iPad",
+    "free_android": "Gratuit sur iPhone, iPad et Android",
     "ios_games": "Solitaires pour iPhone et iPad",
     "move": "Exemple de coup",
     "arcades": "Jeux d’arcade"
@@ -26,9 +26,9 @@
   "games": {
     "spider": {
       "name": "Quack Spider",
-      "keyword": "solitaire Spider",
+      "alias": "Solitaire Spider",
       "card": "Formez des suites du roi à l’as dans un solitaire à une, deux ou quatre couleurs.",
-      "intro": "Jouez au Spider classique avec deux jeux de cartes, hors ligne et sans publicité. Choisissez une, deux ou quatre couleurs et l’un des trois niveaux de difficulté. Chaque donne a une solution.",
+      "intro": "Jouez au solitaire Spider avec deux jeux de cartes, hors ligne et sans publicité. Choisissez une, deux ou quatre couleurs et l’un des trois niveaux de difficulté. Chaque donne a une solution.",
       "rules": [
         "Déplacez une carte libre ou une suite décroissante de même couleur. Posez-la sur une carte de valeur immédiatement supérieure, quelle que soit sa couleur, ou dans une colonne vide.",
         "Une suite complète du roi à l’as, composée de cartes de même couleur, est retirée du tableau. Pour gagner, formez huit suites.",
@@ -38,7 +38,7 @@
       "question": "Peut-on distribuer des cartes quand une colonne est vide au solitaire Spider ?",
       "answer": "Par défaut, il faut remplir les colonnes vides avant de distribuer. L’option « Distribution avec colonnes vides » permet de s’en passer. S’il reste moins de dix cartes sur la table, vous pouvez laisser les colonnes vides, à condition que le talon contienne encore de quoi distribuer une rangée complète.",
       "title": "Solitaire Spider sans publicité sur iPhone et iPad | Quack Games",
-      "feature_title": "Points et records",
+      "feature_title": "Calcul des points et séries de victoires",
       "features": [
         "Vous marquez des points en retournant des cartes, en formant des suites et en complétant une couleur du roi à l’as. Enchaînez les coups qui rapportent des points pour augmenter votre multiplicateur. Vous pouvez aussi obtenir des bonus pour votre rapidité, le nombre de coups économisés et l’ordre dans lequel vous terminez les suites de chaque couleur.",
         "Chaque victoire ajoute 0,1 au multiplicateur de la partie suivante, jusqu’à ×2. Vous pouvez recommencer une donne trois fois au total par série. La première reprise coûte 10 % des points accumulés, la deuxième 20 % et la troisième 35 %.",
@@ -57,13 +57,23 @@
           "Deux couleurs. Le 7♥ et le 7♠ peuvent tous les deux se poser sur le 8♠. Choisissez le 7♠ pour pouvoir ensuite déplacer les deux cartes ensemble.",
           "Quatre couleurs. Gardez une colonne vide pour séparer les suites de couleurs différentes. Par exemple, déplacez le 7♥ posé sur le 8♠ vers cette colonne afin de faire place au 7♠."
         ]
-      }
+      },
+      "faq": [
+        [
+          "Peut-on reprendre une partie de solitaire Spider hors ligne ?",
+          "Oui. Le jeu enregistre automatiquement la position des cartes sur votre appareil. Vous pouvez reprendre au même endroit sans connexion. Pour participer au classement général, il faut être en ligne."
+        ],
+        [
+          "Où peut-on déplacer un roi au Spider ?",
+          "Uniquement dans une colonne vide. Le roi est la carte la plus forte, il ne peut donc pas aller sur un as. Si le roi, la dame et le valet de pique se suivent en bas d’une colonne, vous pouvez les déplacer ensemble."
+        ]
+      ]
     },
     "durak": {
       "name": "Quack Dourak",
-      "keyword": "Dourak (Durak), jeu de cartes russe",
-      "card": "Défendez-vous avec vos atouts et débarrassez-vous de vos cartes avant l’ordinateur.",
-      "intro": "Jouez au Dourak hors ligne avec un jeu de 36 cartes. L’ordinateur propose cinq niveaux de difficulté. Au plus haut niveau, il mémorise les cartes écartées et celles que vous ramassez sur la table.",
+      "alias": "Durak",
+      "card": "Au Dourak, jeu de cartes russe, défendez-vous avec vos atouts et débarrassez-vous de vos cartes avant l’ordinateur.",
+      "intro": "Au Dourak (Durak), vous jouez hors ligne contre l’ordinateur avec 36 cartes. Au plus haut des cinq niveaux, il mémorise les cartes écartées et celles que vous ramassez.",
       "rules": [
         "La partie se joue avec 36 cartes, du six à l’as. Chaque joueur en reçoit six. La carte visible sous la pioche indique la couleur de l’atout.",
         "Pour vous défendre, couvrez chaque carte d’attaque avec une carte plus forte de même couleur. Un atout bat toute carte d’une autre couleur. Pour battre un atout, jouez un atout plus fort.",
@@ -72,7 +82,7 @@
       "example": "Sur la première image, votre adversaire a couvert le valet de cœur avec un roi. Vous pouvez donc ajouter l’un de vos deux rois. Comme l’atout est carreau, jouez le roi de pique et gardez le roi de carreau pour vous défendre.",
       "question": "Qui attaque au tour suivant dans une partie de Dourak ?",
       "answer": "Si le défenseur a battu toutes les cartes quand l’attaquant met fin au tour, il attaque au tour suivant. S’il les ramasse, son adversaire attaque de nouveau. Avant le tour suivant, celui qui vient d’attaquer pioche en premier, puis l’autre joueur. Chacun complète sa main jusqu’à six cartes, tant qu’il en reste dans la pioche.",
-      "title": "Dourak contre l’ordinateur – règles et stratégie | Quack Games",
+      "title": "Dourak (Durak) – règles du jeu de cartes et stratégie | Quack Games",
       "feature_title": "Commandes et choix des cartes",
       "features": [
         "Touchez une carte, balayez-la vers le haut ou faites-la glisser sur la table. Les règles illustrées vous montrent quand prolonger une attaque et comment garder vos atouts en réserve.",
@@ -84,10 +94,21 @@
         "Défense contre trois cartes",
         "Choix du jeu de cartes"
       ],
-      "preview": "Les captures montrent la version 1.1.0. La version disponible sur l’App Store peut être différente."
+      "preview": "Les captures montrent la version 1.1.0.",
+      "faq": [
+        [
+          "Le Dourak enregistre-t-il les parties hors ligne ?",
+          "Oui. Vous pouvez jouer contre l’ordinateur sans connexion ni inscription. Le Dourak enregistre automatiquement la partie sur votre appareil pour que vous puissiez reprendre au même tour."
+        ],
+        [
+          "Un six peut-il battre un as au Dourak ?",
+          "Oui, si le six est un atout et que l’as est d’une autre couleur. Par exemple, si l’atout est carreau, le 6♦ bat l’as de pique. Aucune carte ne bat l’as d’atout."
+        ]
+      ]
     },
     "klondike": {
       "name": "Quack Solitaire classique",
+      "alias": "Klondike",
       "card": "Reconstituez les quatre couleurs de l’as au roi, en piochant une ou trois cartes à la fois.",
       "intro": "Le solitaire classique, aussi appelé Klondike, commence avec sept colonnes et une pioche. Déplacez les 52 cartes vers quatre piles, une par couleur.",
       "rules": [
@@ -97,7 +118,8 @@
       ],
       "example": "Si deux sept peuvent aller sur le même huit, jouez celui qui libère une carte retournée.",
       "question": "Comment fonctionne la pioche par trois ?",
-      "answer": "Vous retournez trois cartes, mais seule celle du dessus est jouable. Dès que vous la jouez, la suivante devient accessible."
+      "answer": "Vous retournez trois cartes, mais seule celle du dessus est jouable. Dès que vous la jouez, la suivante devient accessible.",
+      "title": "Solitaire classique (Klondike) à une ou trois cartes | Quack Games"
     },
     "freecell": {
       "name": "Quack FreeCell",
@@ -110,7 +132,8 @@
       ],
       "example": "Avant d’occuper la dernière case libre, vérifiez si elle vous aiderait à dégager un as.",
       "question": "Combien de cartes peut-on déplacer ensemble ?",
-      "answer": "Sans colonne vide, une case libre permet de déplacer deux cartes, et deux cases libres en permettent trois. Chaque colonne vide autre que la destination double cette limite."
+      "answer": "Sans colonne vide, une case libre permet de déplacer deux cartes, et deux cases libres en permettent trois. Chaque colonne vide autre que la destination double cette limite.",
+      "title": "FreeCell – règles pour déplacer plusieurs cartes | Quack Games"
     },
     "yukon": {
       "name": "Quack Yukon",
@@ -123,7 +146,8 @@
       ],
       "example": "Un sept rouge peut entraîner avec lui une dame et un trois si vous le posez sur un huit noir.",
       "question": "Y a-t-il une pioche au Yukon ?",
-      "answer": "Toutes les cartes sont déjà dans les colonnes. Pour retourner une carte cachée, déplacez le groupe qui la recouvre."
+      "answer": "Toutes les cartes sont déjà dans les colonnes. Pour retourner une carte cachée, déplacez le groupe qui la recouvre.",
+      "title": "Solitaire Yukon – comment déplacer les cartes | Quack Games"
     },
     "tripeaks": {
       "name": "Quack Trois Pics",
@@ -175,7 +199,8 @@
       ],
       "example": "Si un trou suit le sept de cœur, vous pouvez y poser le huit de cœur. Regardez d’abord quelle carte précédera le nouveau trou.",
       "question": "Quelles cartes restent en place après une redistribution ?",
-      "answer": "Les suites correctes qui commencent par un deux restent en place, avec un trou juste après chacune. Le reste est mélangé. Vous pouvez redistribuer deux fois."
+      "answer": "Les suites correctes qui commencent par un deux restent en place, avec un trou juste après chacune. Le reste est mélangé. Vous pouvez redistribuer deux fois.",
+      "title": "Solitaire Montana – règles et redistribution | Quack Games"
     },
     "forty-thieves": {
       "name": "Quack Quarante voleurs",
@@ -203,7 +228,7 @@
         "Choisissez parmi six jeux de cartes et neuf dos. Les deux nouveaux jeux, Bazar de nuit et Âge d’or, réunissent 104 illustrations et proposent chacun trois modes d’affichage. Dans « Cartes et dos », touchez une carte pour l’agrandir.",
         "Placez la pioche à gauche ou à droite. Dans « Règles et conseils », touchez « Voir le coup » pour suivre un exemple animé."
       ],
-      "preview": "Les captures montrent la version 1.3.0. La version disponible sur l’App Store peut être différente."
+      "preview": "Les captures montrent la version 1.3.0."
     },
     "canfield": {
       "name": "Quack Canfield",
@@ -216,7 +241,8 @@
       ],
       "example": "Si la réserve et la défausse proposent chacune un neuf rouge pour un dix noir, jouez celui de la réserve pour voir ce qu’il cache.",
       "question": "Quelle carte termine une pile qui commence par une dame ?",
-      "answer": "Après la dame viennent le roi, l’as, puis le reste de la couleur dans l’ordre. La dernière carte est le valet."
+      "answer": "Après la dame viennent le roi, l’as, puis le reste de la couleur dans l’ordre. La dernière carte est le valet.",
+      "title": "Solitaire Canfield – comment utiliser la réserve | Quack Games"
     },
     "monte-carlo": {
       "name": "Quack Monte-Carlo",
@@ -229,7 +255,8 @@
       ],
       "example": "Avec quatre neuf à la suite, enlevez d’abord les deux d’une extrémité. Les deux autres resteront voisins.",
       "question": "Peut-on former une paire en diagonale ?",
-      "answer": "Oui. Deux cartes de même rang forment une paire si leurs cases se touchent par un coin."
+      "answer": "Oui. Deux cartes de même rang forment une paire si leurs cases se touchent par un coin.",
+      "title": "Solitaire Monte-Carlo – quelles paires retirer ? | Quack Games"
     },
     "poker-square": {
       "name": "Quack Poker solitaire",
@@ -281,7 +308,8 @@
       ],
       "example": "Avant de poser le cinq de cœur sur le six, vérifiez que le six ne cache pas le quatre dont vous aurez besoin en premier.",
       "question": "Que se passe-t-il quand on redistribue ?",
-      "answer": "Les piles déjà commencées sur les as restent en place. Les autres cartes sont mélangées et réparties par groupes de trois au maximum. Vous pouvez redistribuer deux fois."
+      "answer": "Les piles déjà commencées sur les as restent en place. Les autres cartes sont mélangées et réparties par groupes de trois au maximum. Vous pouvez redistribuer deux fois.",
+      "title": "La Belle Lucie – règles du solitaire en éventail | Quack Games"
     },
     "calculation": {
       "name": "Quack Calcul",
@@ -313,7 +341,8 @@
       ],
       "example": "Si la première pile commence par un sept, cherchez les trois autres sept pour ouvrir les piles de leurs couleurs.",
       "question": "La carte du même rang doit-elle être visible dans la pile précédente ?",
-      "answer": "Oui. Vous pouvez ajouter le cinq de trèfle à la deuxième pile, si c’est celle des trèfles, dès que la première contient un cinq. Sa position dans la pile ne compte pas."
+      "answer": "Oui. Vous pouvez ajouter le cinq de trèfle à la deuxième pile, si c’est celle des trèfles, dès que la première contient un cinq. Sa position dans la pile ne compte pas.",
+      "title": "Solitaire Osmose – comment compléter les quatre piles | Quack Games"
     },
     "caravan": {
       "name": "Quack La caravane des canetons",

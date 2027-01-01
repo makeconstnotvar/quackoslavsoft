@@ -49,6 +49,7 @@ APP_STORE_IDS = {
     'accordion': '6844261114',
     'calculation': '6844261237',
 }
+RUSTORE_PACKAGES = {'durak': 'ru.quackoslavsoft.durak'}
 ROBOTS = '<meta name="robots" content="max-image-preview:large">'
 
 
@@ -61,14 +62,31 @@ def store_page(slug):
     return f'https://apps.apple.com/app/id{APP_STORE_IDS[slug]}'
 
 
+def storefronts(locale, slug):
+    """Public destinations without attribution parameters, in display order."""
+    pages = {}
+    if store_id(locale, slug):
+        pages['App Store'] = store_page(slug)
+    if slug in RUSTORE_PACKAGES:
+        pages['RuStore'] = f'https://www.rustore.ru/catalog/app/{RUSTORE_PACKAGES[slug]}'
+    return pages
+
+
 def store_link(locale, slug, name, *, source):
-    app_id = store_id(locale, slug)
-    if not app_id:
-        return ''
-    campaign = slug.replace('-', '_') + '_' + source
-    url = f'https://apps.apple.com/app/apple-store/id{app_id}?pt=129492543&ct={campaign}&mt=8'
     style = 'button button-primary' if source == 'game' else 'store-link'
-    return f'<a class="{style}" href="{escape(url)}" aria-label="{escape(name)} · App Store">App Store</a>'
+    links = []
+    for market, url in storefronts(locale, slug).items():
+        language = ''
+        if market == 'App Store':
+            campaign = slug.replace('-', '_') + '_' + source
+            url = f'https://apps.apple.com/app/apple-store/id{APP_STORE_IDS[slug]}?pt=129492543&ct={campaign}&mt=8'
+        else:
+            url += f'?utm_source=quackoslavsoft&utm_medium=website&utm_campaign={slug}_launch'
+            language = ' hreflang="ru"'
+        links.append(f'<a class="{style}" href="{escape(url)}"{language} aria-label="{escape(name)} · {market}">{market}</a>')
+    if source != 'game' and len(links) > 1:
+        return f'<span class="store-pair">{"".join(links)}</span>'
+    return ''.join(links)
 
 
 def locale_path(base, locale, slug=''):
@@ -89,6 +107,36 @@ def publisher():
     return {'@type': 'Organization', '@id': ORIGIN + '/#studio', 'name': 'Quackoslav Software',
             'url': ORIGIN + '/', 'logo': ORIGIN + '/assets/quackoslav-logo.png',
             'email': 'support@quackoslavsoft.ru'}
+
+
+def website():
+    return {'@type': 'WebSite', '@id': ORIGIN + '/#website', 'name': 'Quackoslav Software',
+            'alternateName': 'Крякослав Софт', 'url': ORIGIN + '/',
+            'inLanguage': list(LANGUAGES), 'publisher': publisher()}
+
+
+def screen_paths(locale, slug):
+    if slug not in SCREENS:
+        return []
+    if slug == 'caravan':
+        locale = 'ru'  # Every locale shows the same Russian interface.
+    paths = [f'/games/media/{locale.lower()}/{slug}-{scene}.webp' for scene in SCREENS[slug]]
+    # Keep the original publicly linked URLs for the two Russian table shots.
+    if locale == 'ru' and slug in FEATURED:
+        paths[0] = f'/games/media/{slug}-table.webp'
+    return [versioned(path) for path in paths]
+
+
+def thumbnail(path, width):
+    """Use a content-addressed second size. The full image stays at its public URL."""
+    image = path.split('?')[0]
+    stamp = versioned(image).split('?v=')[1]
+    return f'/games/media/preview/{stamp}-{width}.webp'
+
+
+def srcset(path, width, original_width, sizes):
+    small = thumbnail(path, width)
+    return f'srcset="{small} {width}w, {path} {original_width}w" sizes="{sizes}"'
 
 
 @lru_cache(maxsize=None)

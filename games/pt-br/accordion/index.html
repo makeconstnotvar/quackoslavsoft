@@ -23,8 +23,8 @@
   <link rel="alternate" hreflang="ja" href="https://quackoslavsoft.ru/games/ja/accordion/">
   <link rel="alternate" hreflang="x-default" href="https://quackoslavsoft.ru/games/en/accordion/">
   <link rel="icon" type="image/png" href="/assets/quackoslav-favicon.png">
-  <link rel="stylesheet" href="/styles.css?v=75c476b9ef80">
-  <link rel="stylesheet" href="/games/games.css?v=11b45b24c7ed">
+  <link rel="stylesheet" href="/styles.css?v=57d70f6beb75">
+  <link rel="stylesheet" href="/games/games.css?v=eff305730c73">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Quackoslav Software">
   <meta property="og:locale" content="pt_BR">
@@ -74,14 +74,25 @@
     "alternateName": [
       "Quack Accordion"
     ],
-    "installUrl": "https://apps.apple.com/app/id6844261114",
-    "operatingSystem": "iOS, iPadOS",
+    "operatingSystem": [
+      "iOS",
+      "iPadOS"
+    ],
     "gamePlatform": [
       "iPhone",
       "iPad"
     ],
     "applicationCategory": "GameApplication",
+    "installUrl": "https://apps.apple.com/app/id6844261114",
     "isAccessibleForFree": true,
+    "offers": [
+      {
+        "@type": "Offer",
+        "price": 0,
+        "url": "https://apps.apple.com/app/id6844261114",
+        "name": "App Store"
+      }
+    ],
     "screenshot": [
       "https://quackoslavsoft.ru/games/media/pt-br/accordion-table.webp?v=5fb4019e2df6",
       "https://quackoslavsoft.ru/games/media/pt-br/accordion-rules.webp?v=b0db4f263a4c"
@@ -111,6 +122,9 @@
     "caption": "Vizinhas em fileiras diferentes",
     "width": 804,
     "height": 1743
+  },
+  "isPartOf": {
+    "@id": "https://quackoslavsoft.ru/#website"
   }
 }
   </script>
@@ -147,21 +161,21 @@
       <header class="showcase">
         <div class="showcase-copy">
           <div class="showcase-title">
-            <img class="game-cover" src="/games/media/accordion.webp" alt="" width="320" height="320">
+            <img class="game-cover" src="/games/media/accordion.webp" srcset="/games/media/preview/612212cfdbc2-160.webp 160w, /games/media/accordion.webp 320w" sizes="80px" alt="" width="320" height="320">
             <h1>Quack Acordeão</h1>
           </div>
           <p class="hero-lead">Quack Acordeão distribui o baralho inteiro com as cartas abertas em uma fila contínua. Mova pilhas inteiras para a esquerda até juntar todas em uma só.</p>
           <div class="game-actions"><a class="button button-primary" href="https://apps.apple.com/app/apple-store/id6844261114?pt=129492543&amp;ct=accordion_game&amp;mt=8" aria-label="Quack Acordeão · App Store">App Store</a><a class="button button-quiet" href="#game-rules">Como jogar</a></div>
           <p class="store-availability">Grátis para iPhone e iPad</p>
-          <dl class="game-facts"><dt>Idiomas do jogo</dt><dd>11 idiomas</dd></dl>
+          <details class="game-facts languages"><summary>Idiomas do jogo (11)</summary><p><span lang="ru">Русский</span> · <span lang="en">English</span> · <span lang="es">Español</span> · <span lang="pt-BR">Português (Brasil)</span> · <span lang="fr">Français</span> · <span lang="de">Deutsch</span> · <span lang="it">Italiano</span> · <span lang="tr">Türkçe</span> · <span lang="id">Bahasa Indonesia</span> · <span lang="ja">日本語</span> · <span lang="zh-Hans">简体中文</span></p></details>
         </div>
         <div class="screen-pair">
           <figure>
-            <a href="/games/media/pt-br/accordion-table.webp?v=5fb4019e2df6"><img class="game-screen" src="/games/media/pt-br/accordion-table.webp?v=5fb4019e2df6" alt="Quack Acordeão · Vizinhas em fileiras diferentes" width="804" height="1743" fetchpriority="high"></a>
+            <a href="/games/media/pt-br/accordion-table.webp?v=5fb4019e2df6"><img class="game-screen" src="/games/media/pt-br/accordion-table.webp?v=5fb4019e2df6" srcset="/games/media/preview/5fb4019e2df6-540.webp 540w, /games/media/pt-br/accordion-table.webp?v=5fb4019e2df6 804w" sizes="(max-width: 580px) calc(50vw - 21px), (max-width: 850px) 265px, min(22vw, 255px)" alt="Quack Acordeão · Vizinhas em fileiras diferentes" width="804" height="1743" fetchpriority="high"></a>
             <figcaption>Vizinhas em fileiras diferentes</figcaption>
           </figure>
           <figure>
-            <a href="/games/media/pt-br/accordion-rules.webp?v=b0db4f263a4c"><img class="game-screen" src="/games/media/pt-br/accordion-rules.webp?v=b0db4f263a4c" alt="Quack Acordeão · Um sete e um três do mesmo naipe" width="804" height="1743" decoding="async"></a>
+            <a href="/games/media/pt-br/accordion-rules.webp?v=b0db4f263a4c"><img class="game-screen" src="/games/media/pt-br/accordion-rules.webp?v=b0db4f263a4c" srcset="/games/media/preview/b0db4f263a4c-540.webp 540w, /games/media/pt-br/accordion-rules.webp?v=b0db4f263a4c 804w" sizes="(max-width: 580px) calc(50vw - 21px), (max-width: 850px) 265px, min(22vw, 255px)" alt="Quack Acordeão · Um sete e um três do mesmo naipe" width="804" height="1743" decoding="async"></a>
             <figcaption>Um sete e um três do mesmo naipe</figcaption>
           </figure>
         </div>
@@ -195,23 +209,24 @@
       <ul class="game-list game-list-related">
         <li>
           <a class="game-row" href="/games/pt-br/monte-carlo/">
-            <img src="/games/media/monte-carlo.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/monte-carlo.webp" srcset="/games/media/preview/ea70994e25a7-160.webp 160w, /games/media/monte-carlo.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack Monte Carlo</h3><p>Retire pares de cartas vizinhas e aproxime as que sobrarem para achar novos pares.</p></div>
           </a>
         </li>
         <li>
           <a class="game-row" href="/games/pt-br/la-belle-lucie/">
-            <img src="/games/media/la-belle-lucie.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/la-belle-lucie.webp" srcset="/games/media/preview/b0179e076895-160.webp 160w, /games/media/la-belle-lucie.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack La Belle Lucie</h3><p>Abra caminho para os ases movendo as cartas do topo dos leques.</p></div>
           </a>
         </li>
         <li>
           <a class="game-row" href="/games/pt-br/montana/">
-            <img src="/games/media/montana.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/montana.webp" srcset="/games/media/preview/0bc8b497ab98-160.webp 160w, /games/media/montana.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack Montana</h3><p>Use os espaços deixados pelos ases para ordenar os quatro naipes.</p></div>
           </a>
         </li>
       </ul>
+      <a class="choose-link" href="/games/pt-br/#choose">Qual jogo de paciência escolher?</a>
     </section>
   </main>
   <footer class="site-footer">

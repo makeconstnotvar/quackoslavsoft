@@ -12,13 +12,13 @@
     "card_game": "Kartenspiel",
     "related": "Weitere Spiele",
     "questions": "Häufige Frage",
-    "catalog_title": "Quack Games – Kartenspiele",
+    "catalog_title": "Kartenspiele und 15 Patiencen",
     "catalog_intro": "Lege eine von 15 Patiencen oder spiele Durak gegen den Computer. Zu jedem Spiel findest du eine Anleitung und einen Tipp für deine erste Partie.",
-    "catalog_description": "15 Patiencen und Durak gegen den Computer. Entdecke Spider, Klondike, FreeCell und weitere Kartenspiele mit Spielregeln und Tipps.",
+    "catalog_description": "Spiele Spider-Solitär und Durak offline und ohne Werbung. Lerne die Regeln von 15 Patiencen mit Beispielzügen und Tipps für deine erste Partie.",
     "solitaires": "Weitere Patiencen",
     "interface": "Sprache der Spieloberfläche",
-    "language_count": "{count} Sprachen",
     "free_ios": "Kostenlos für iPhone und iPad",
+    "free_android": "Kostenlos für iPhone, iPad und Android",
     "ios_games": "Patiencen für iPhone und iPad",
     "move": "Beispielzug",
     "arcades": "Arcade-Spiele"
@@ -26,9 +26,9 @@
   "games": {
     "spider": {
       "name": "Quack Spider-Solitär",
-      "keyword": "Spider-Solitär",
+      "alias": "Spider-Solitär",
       "card": "Lege acht Kartenfolgen vom König bis zum Ass, jede in einer einzigen Farbe.",
-      "intro": "Spiele klassisches Spider-Solitär mit zwei Kartenspielen, offline und werbefrei. Wähle eine, zwei oder vier Farben und eine von drei Schwierigkeitsstufen. Jede Partie ist lösbar.",
+      "intro": "Spiele Spider-Solitär mit zwei Kartensätzen, offline und werbefrei. Wähle eine, zwei oder vier Farben und eine von drei Schwierigkeitsstufen. Jede Partie ist lösbar.",
       "rules": [
         "Lege die unterste offene Karte einer Spalte auf eine Karte, die genau einen Rang höher ist. Die beiden Karten dürfen unterschiedliche Farben haben.",
         "Eine absteigende Folge aus offenen Karten derselben Farbe kannst du als Ganzes verschieben. In eine leere Spalte kannst du jede spielbare Karte oder Folge legen.",
@@ -38,7 +38,7 @@
       "question": "Wie werden bei Spider-Solitär neue Karten ausgeteilt?",
       "answer": "Wenn du Karten vom Vorrat ziehst, kommt auf jede der zehn Spalten eine neue Karte. Leere Spalten musst du normalerweise zuerst füllen. Liegen weniger als zehn Karten auf dem Tisch, dürfen die Spalten leer bleiben. Der Vorrat muss noch für eine ganze Reihe reichen. In den Einstellungen kannst du das Austeilen bei leeren Spalten auch generell erlauben.",
       "title": "Spider-Solitär ohne Werbung für iPhone und iPad | Quack Games",
-      "feature_title": "Punkte und Rekorde",
+      "feature_title": "Punkte, Kombos und Siegesserien",
       "features": [
         "Du sammelst Punkte, wenn du Karten aufdeckst, Folgen bildest und eine Farbe vom König bis zum Ass vervollständigst. Wenn du mit mehreren Zügen hintereinander punktest, steigt dein Multiplikator. Für schnelle Partien, wenige Züge und die Reihenfolge, in der du die Farben abschließt, gibt es Extrapunkte.",
         "Jeder Sieg erhöht den Multiplikator für die nächste Partie um 0,1 auf maximal 2. Pro Serie hast du insgesamt drei Neustarts mit derselben Kartenverteilung. Der erste kostet 10 % deiner gesammelten Punkte, der zweite 20 % und der dritte 35 %.",
@@ -57,13 +57,22 @@
           "Zwei Farben. Auf die 8♠ passen sowohl die 7♥ als auch die 7♠. Wähle die 7♠, wenn du beide Karten später zusammen verschieben möchtest.",
           "Vier Farben. Halte eine Spalte frei, um gemischte Folgen zu trennen. Liegt die 7♥ auf der 8♠, kannst du sie in die freie Spalte legen und so Platz für die 7♠ schaffen."
         ]
-      }
+      },
+      "faq": [
+        [
+          "Kann ich eine Partie Spider-Solitär offline fortsetzen?",
+          "Ja. Spider-Solitär speichert die Kartenverteilung automatisch auf deinem Gerät. Auch ohne Internet spielst du nach einer Pause dort weiter, wo du aufgehört hast. Für die Teilnahme an der Rangliste brauchst du eine Verbindung."
+        ],
+        [
+          "Wohin darf ich bei Spider-Solitär einen König verschieben?",
+          "Nur in eine leere Spalte. Der König ist die höchste Karte und darf deshalb auch nicht auf ein Ass. Liegen K♠, Q♠ und J♠ als offene Folge am Ende einer Spalte, kannst du alle drei zusammen verschieben."
+        ]
+      ]
     },
     "durak": {
       "name": "Quack Durak",
-      "keyword": "Durak",
       "card": "Wehre den Angriff ab, lege passende Karten nach und werde deine Handkarten los.",
-      "intro": "Spiele Durak mit 36 Karten offline gegen den Computer. Du hast die Wahl zwischen fünf Schwierigkeitsstufen. Auf der höchsten Stufe merkt sich dein Gegner abgelegte Karten und die Karten, die du aufnimmst.",
+      "intro": "Spiele Durak offline mit 36 Karten gegen den Computer. Auf der höchsten der fünf Stufen merkt sich dein Gegner die abgelegten Karten und die Karten, die du aufnimmst.",
       "rules": [
         "Beide beginnen mit sechs Karten. Die offene Karte unter dem Nachziehstapel zeigt die Trumpffarbe. Wer den niedrigsten ausgeteilten Trumpf hat, greift zuerst an.",
         "Wehre eine Angriffskarte mit einer höheren Karte derselben Farbe ab. Gegen eine Karte einer anderen Farbe kannst du auch Trumpf spielen. Einen Trumpf schlägt nur ein höherer Trumpf.",
@@ -72,7 +81,7 @@
       "example": "Im ersten Bild hat dein Gegner den Herzbuben mit einem König geschlagen. Jetzt kannst du einen deiner beiden Könige nachlegen. Karo ist Trumpf. Spiele also den Pikkönig und behalte den Karokönig für die Verteidigung.",
       "question": "Wer greift bei Durak nach dem Aufnehmen der Karten an?",
       "answer": "Wenn du die Karten vom Tisch aufnimmst, greift dein Gegenüber erneut an. Wenn du den Angriff vollständig abwehrst, kommen die Karten auf den Ablagestapel und du übernimmst den Angriff.",
-      "title": "Durak gegen den Computer – Regeln und Taktik | Quack Games",
+      "title": "Durak offline gegen den Computer – Regeln und Tipps | Quack Games",
       "feature_title": "Bedienung und Kartendesign",
       "features": [
         "Tippe auf eine Karte, wische sie nach oben oder ziehe sie auf den Tisch. Die bebilderten Regeln zeigen dir, wann du nachlegen kannst und wie du deine Trümpfe für später aufhebst.",
@@ -84,11 +93,20 @@
         "Drei Karten abwehren",
         "Kartendesign auswählen"
       ],
-      "preview": "Die Bilder zeigen Version 1.1.0. Die Version im App Store kann davon abweichen."
+      "preview": "Die Bilder zeigen Version 1.1.0.",
+      "faq": [
+        [
+          "Speichert Durak meine Partie auch offline?",
+          "Ja. Gegen den Computer kannst du ohne Anmeldung und ohne Internet spielen. Durak speichert die Partie automatisch auf deinem Gerät. Nach einer Pause geht es mit demselben Zug weiter."
+        ],
+        [
+          "Kann eine Sechs bei Durak ein Ass schlagen?",
+          "Ja, wenn die Sechs ein Trumpf ist und das Ass eine andere Farbe hat. Ist Karo Trumpf, schlägt die 6♦ das A♠. Gegen das Trumpfass gibt es keine höhere Karte."
+        ]
+      ]
     },
     "klondike": {
       "name": "Quack Klondike",
-      "keyword": "Klondike",
       "card": "Sortiere alle vier Farben vom Ass bis zum König. Ziehe dabei eine oder drei Karten auf einmal.",
       "intro": "Klondike ist die klassische Solitär-Variante mit sieben Spalten. Decke Karten auf, indem du absteigende Folgen mit abwechselnd roten und schwarzen Karten bildest.",
       "rules": [
@@ -98,11 +116,11 @@
       ],
       "example": "Passen zwei Siebener auf eine Acht, verschiebe den Siebener, unter dem eine verdeckte Karte liegt. Die neu aufgedeckte Karte kann den nächsten Zug ermöglichen.",
       "question": "Was darf in eine leere Spalte?",
-      "answer": "In eine leere Spalte darf nur ein König oder eine Folge, die mit einem König beginnt."
+      "answer": "In eine leere Spalte darf nur ein König oder eine Folge, die mit einem König beginnt.",
+      "title": "Klondike-Solitär – eine oder drei Karten ziehen | Quack Games"
     },
     "freecell": {
       "name": "Quack FreeCell",
-      "keyword": "FreeCell",
       "card": "Räume acht offene Spalten ab und nutze vier freie Zellen als Zwischenablage.",
       "intro": "Bei FreeCell liegen alle 52 Karten offen. Die vier freien Zellen geben dir Platz zum Umlegen, während du die Farben vom Ass bis zum König sammelst.",
       "rules": [
@@ -112,11 +130,12 @@
       ],
       "example": "Hast du zwei freie Zellen, kannst du eine Herz-Sieben, Kreuz-Sechs und Karo-Fünf zusammen auf eine schwarze Acht legen.",
       "question": "Lassen sich Karten von einem Zielstapel zurückholen?",
-      "answer": "Karten auf den Zielstapeln bleiben dort. Lass eine rote Fünf in einer Spalte liegen, wenn du sie noch brauchst, um eine schwarze Vier umzulegen."
+      "answer": "Karten auf den Zielstapeln bleiben dort. Lass eine rote Fünf in einer Spalte liegen, wenn du sie noch brauchst, um eine schwarze Vier umzulegen.",
+      "title": "FreeCell-Regeln für freie Zellen und Kartenfolgen | Quack Games"
     },
     "yukon": {
       "name": "Quack Yukon",
-      "keyword": "Yukon",
+      "alias": "Yukon-Solitär",
       "card": "Verschiebe Gruppen offener Karten und lege dabei verdeckte Karten frei.",
       "intro": "Bei Yukon liegt die gesamte Auslage von Anfang an auf dem Tisch. Zum Verschieben einer Gruppe muss nur ihre erste Karte auf die Zielkarte passen.",
       "rules": [
@@ -126,11 +145,11 @@
       ],
       "example": "Auf eine Pik-Acht passt eine Herz-Sieben. Eine Karo-Dame und eine Kreuz-Drei unter der Sieben wandern mit.",
       "question": "Kann ich Karten aus einem Vorrat nachziehen?",
-      "answer": "Nein. Alle Karten sind bereits ausgeteilt. Weitere Karten kommen ins Spiel, sobald du verdeckte Karten durch Umlegen freilegst."
+      "answer": "Nein. Alle Karten sind bereits ausgeteilt. Weitere Karten kommen ins Spiel, sobald du verdeckte Karten durch Umlegen freilegst.",
+      "title": "Yukon-Solitär – so verschiebst du Kartengruppen | Quack Games"
     },
     "tripeaks": {
       "name": "Quack TriPeaks",
-      "keyword": "TriPeaks",
       "card": "Räume drei Gipfel ab, indem du jeweils eine Karte höher oder tiefer spielst.",
       "intro": "Beim TriPeaks-Solitär räumst du 28 Karten in Form von drei Gipfeln ab. Jeder Zug richtet sich nach der obersten Karte der Ablage.",
       "rules": [
@@ -150,7 +169,7 @@
     },
     "pyramid": {
       "name": "Quack Pyramide",
-      "keyword": "Pyramiden-Solitär",
+      "alias": "Pyramiden-Solitär",
       "card": "Räume die Pyramide ab, indem du Paare mit dem Gesamtwert 13 findest.",
       "intro": "Beim Pyramiden-Solitär liegen 28 Karten in sieben Reihen, 24 weitere bilden den Vorrat. Für den Sieg musst du alle 52 Karten entfernen.",
       "rules": [
@@ -170,7 +189,7 @@
     },
     "montana": {
       "name": "Quack Montana",
-      "keyword": "Montana-Solitär",
+      "alias": "Montana-Solitär",
       "card": "Nutze vier Lücken, um jede Farbe in einer Reihe von der Zwei bis zum König zu ordnen.",
       "intro": "Bei Montana werden die Asse aus der Auslage genommen. Die freien Felder wandern mit jedem Zug, bis alle vier Farben sortiert sind.",
       "rules": [
@@ -180,11 +199,11 @@
       ],
       "example": "Liegt in Feld zwei bereits eine Pik-Drei, setze eine Pik-Zwei davor. Beide Karten bleiben beim erneuten Mischen an ihrem Platz.",
       "question": "Welche Karte darf ich hinter eine Herz-Sieben legen?",
-      "answer": "In die Lücke direkt hinter der Herz-Sieben passt nur die Herz-Acht. Das Feld, von dem du sie nimmst, wird zur neuen Lücke."
+      "answer": "In die Lücke direkt hinter der Herz-Sieben passt nur die Herz-Acht. Das Feld, von dem du sie nimmst, wird zur neuen Lücke.",
+      "title": "Montana-Solitär – Lücken füllen und neu mischen | Quack Games"
     },
     "forty-thieves": {
       "name": "Quack Vierzig Räuber",
-      "keyword": "Vierzig Räuber",
       "card": "Zwei gleiche Karten passen. Welche legst du zuerst um? Den Vorrat kannst du nur einmal durchgehen.",
       "intro": "Vierzig Räuber ist ein Solitärspiel mit zwei Kartensätzen. Spiele offline und ohne Werbung. Für jede der 512 Partien gibt es eine geprüfte Lösung.",
       "rules": [
@@ -208,11 +227,11 @@
         "Wähle aus sechs Kartensätzen und neun Rückseiten. Die beiden neuen Kartensätze „Nachtbasar“ und „Goldenes Zeitalter“ bieten zusammen 104 Illustrationen und je drei Ansichten. Wähle unter „Vorder- und Rückseiten“ eine Farbe und tippe auf eine Karte, um sie zu vergrößern.",
         "Der Nachziehstapel lässt sich links oder rechts platzieren. Öffne „Regeln und Tipps“ und tippe auf „Zug zeigen“, um zu sehen, wie du im Beispiel mit den beiden Sechsen das Ass freilegst."
       ],
-      "preview": "Die Bilder zeigen Version 1.3.0. Im App Store ist möglicherweise noch eine frühere Version verfügbar."
+      "preview": "Die Bilder zeigen Version 1.3.0."
     },
     "canfield": {
       "name": "Quack Canfield",
-      "keyword": "Canfield-Solitär",
+      "alias": "Canfield-Solitär",
       "card": "Sammle jede Farbe ausgehend von dem Rang der ersten aufgedeckten Karte.",
       "intro": "Bei Canfield bestimmt die erste Karte den Startwert aller vier Zielstapel. Nach dem König folgt das Ass. Ein separater Reservestapel füllt frei werdende Spalten.",
       "rules": [
@@ -222,11 +241,12 @@
       ],
       "example": "Beginnt die Partie mit einer Acht, suche die anderen drei Achter. Jeder eröffnet sofort einen weiteren Zielstapel.",
       "question": "Was kommt auf den Zielstapel, wenn die erste Karte eine Dame ist?",
-      "answer": "Nach der Dame kommen König, Ass, Zwei und die weiteren Karten derselben Farbe. Der Stapel endet mit dem Buben."
+      "answer": "Nach der Dame kommen König, Ass, Zwei und die weiteren Karten derselben Farbe. Der Stapel endet mit dem Buben.",
+      "title": "Canfield-Solitär – Spielregeln und Reservestapel | Quack Games"
     },
     "monte-carlo": {
       "name": "Quack Monte Carlo",
-      "keyword": "Monte-Carlo-Solitär",
+      "alias": "Monte-Carlo-Solitär",
       "card": "Entferne benachbarte Paare mit demselben Rang von einem Feld mit fünf mal fünf Karten.",
       "intro": "Bei Monte Carlo darfst du gleiche Ränge waagerecht, senkrecht oder diagonal paaren. Sobald keine Paare mehr offenliegen, schiebst du das Feld wieder zusammen.",
       "rules": [
@@ -236,11 +256,11 @@
       ],
       "example": "Liegen vier Neuner in einer Reihe, entferne die beiden an einem Ende. Die anderen beiden bleiben dann unmittelbar nebeneinander.",
       "question": "Zählt eine Lücke zwischen zwei gleichrangigen Karten?",
-      "answer": "Nein. Die Felder müssen sich direkt berühren. Nach dem Zusammenschieben können die Karten zu Nachbarn werden."
+      "answer": "Nein. Die Felder müssen sich direkt berühren. Nach dem Zusammenschieben können die Karten zu Nachbarn werden.",
+      "title": "Monte-Carlo-Solitär – welche Paare zählen? | Quack Games"
     },
     "poker-square": {
       "name": "Quack Poker-Quadrat",
-      "keyword": "Poker-Quadrat",
       "card": "Verteile 25 Karten so, dass in jeder Zeile und Spalte eine möglichst gute Pokerhand entsteht.",
       "intro": "Im Poker-Quadrat legst du jede aufgedeckte Karte auf ein freies Feld. Nach 25 Zügen wertet das Spiel alle fünf Zeilen und fünf Spalten und verlangt mindestens 100 Punkte.",
       "rules": [
@@ -260,9 +280,9 @@
     },
     "accordion": {
       "name": "Quack Akkordeon",
-      "keyword": "Akkordeon-Patience",
+      "alias": "Akkordeon-Patience",
       "card": "Schiebe eine Reihe aus 52 Karten zu einem einzigen Stapel zusammen.",
-      "intro": "Bei Akkordeon liegen alle Karten in einer fortlaufenden Reihe, die auf dem Bildschirm umbricht. Beim Stapeln rücken die Karten von rechts nach.",
+      "intro": "Bei der Akkordeon-Patience bilden alle Karten eine durchgehende Reihe, auch wenn sie auf dem Bildschirm auf mehrere Zeilen verteilt sind. Beim Stapeln rücken die Karten von rechts nach.",
       "rules": [
         "Lege einen ganzen Stapel auf den ersten oder dritten Stapel links davon. Für den Sprung müssen genau zwei Stapel dazwischenliegen.",
         "Die beiden obersten Karten müssen im Rang oder in der Kartenfarbe übereinstimmen. Nach dem Zug bleibt die obere Karte des verschobenen Stapels sichtbar.",
@@ -280,7 +300,6 @@
     },
     "la-belle-lucie": {
       "name": "Quack La Belle Lucie",
-      "keyword": "La Belle Lucie",
       "card": "Löse offene Kartenfächer auf und sammle die vier Farben vom Ass bis zum König.",
       "intro": "Bei La Belle Lucie liegen die Karten offen in kleinen Fächern. Spielbar ist jeweils nur die oberste Karte. Bei Bedarf kannst du die übrigen Karten zweimal neu austeilen.",
       "rules": [
@@ -290,13 +309,14 @@
       ],
       "example": "Liegt ein Ass unter einem Karo-Buben, suche in einem anderen Fächer eine freie Karo-Dame. So räumst du den Buben aus dem Weg und kommst dem Ass einen Schritt näher.",
       "question": "Wie oft kann ich die Karten neu austeilen?",
-      "answer": "Zweimal pro Partie. Neu ausgeteilt werden nur die Karten, die noch in den Fächern liegen."
+      "answer": "Zweimal pro Partie. Neu ausgeteilt werden nur die Karten, die noch in den Fächern liegen.",
+      "title": "La Belle Lucie – Spielregeln für die Fächerpatience | Quack Games"
     },
     "calculation": {
       "name": "Quack Calculation",
-      "keyword": "Calculation-Solitär",
+      "alias": "Calculation-Solitär",
       "card": "Baue vier Stapel mit unterschiedlichen Schrittweiten, jeweils bis zum König.",
-      "intro": "Bei Calculation zählt der Rang der Karten. Du ergänzt vier Zahlenfolgen mit den Schrittweiten eins, zwei, drei und vier und legst Karten für spätere Züge beiseite.",
+      "intro": "Beim Calculation-Solitär zählt der Rang der Karten. Du ergänzt vier Zahlenfolgen mit den Schrittweiten eins, zwei, drei und vier und legst Karten für spätere Züge beiseite.",
       "rules": [
         "Die Zielstapel beginnen bei Ass, Zwei, Drei und Vier. Erhöhe den Wert auf dem ersten Stapel um eins, auf dem zweiten um zwei, auf dem dritten um drei und auf dem vierten um vier. Jeder Stapel braucht 13 Karten.",
         "Das Ass zählt 1, der Bube 11, die Dame 12 und der König 13. Ist die Summe größer als 13, ziehe davon 13 ab. Die Kartenfarbe spielt keine Rolle.",
@@ -314,7 +334,7 @@
     },
     "osmosis": {
       "name": "Quack Osmosis",
-      "keyword": "Osmosis-Solitär",
+      "alias": "Osmosis-Solitär",
       "card": "Sammle vier Farben. Die bereits gespielten Ränge eines Stapels bestimmen die Züge auf den nächsten.",
       "intro": "Bei Osmosis braucht jeder Zielstapel alle 13 Karten seiner Farbe. Ränge werden für den nächsten Stapel verfügbar, sobald sie auf dem vorherigen Stapel liegen.",
       "rules": [
@@ -324,7 +344,8 @@
       ],
       "example": "Beginnt der erste Stapel mit einer Sieben, suche die anderen drei Siebener. So öffnest du die übrigen Farben und findest neue Züge für die schon gespielten Ränge.",
       "question": "Muss auf dem vorherigen Stapel derselbe Rang ganz oben liegen?",
-      "answer": "Nein. Es genügt, dass der Rang irgendwo auf dem vorherigen Stapel liegt. Die bereits gespielten Ränge stehen unter jedem Zielstapel."
+      "answer": "Nein. Es genügt, dass der Rang irgendwo auf dem vorherigen Stapel liegt. Die bereits gespielten Ränge stehen unter jedem Zielstapel.",
+      "title": "Osmosis-Solitär – so baust du die Zielstapel auf | Quack Games"
     },
     "caravan": {
       "name": "Quack Entenkarawane",

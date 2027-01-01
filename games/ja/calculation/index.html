@@ -23,8 +23,8 @@
   <link rel="alternate" hreflang="ja" href="https://quackoslavsoft.ru/games/ja/calculation/">
   <link rel="alternate" hreflang="x-default" href="https://quackoslavsoft.ru/games/en/calculation/">
   <link rel="icon" type="image/png" href="/assets/quackoslav-favicon.png">
-  <link rel="stylesheet" href="/styles.css?v=75c476b9ef80">
-  <link rel="stylesheet" href="/games/games.css?v=11b45b24c7ed">
+  <link rel="stylesheet" href="/styles.css?v=57d70f6beb75">
+  <link rel="stylesheet" href="/games/games.css?v=eff305730c73">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Quackoslav Software">
   <meta property="og:locale" content="ja_JP">
@@ -74,14 +74,25 @@
     "alternateName": [
       "Quack Calculation"
     ],
-    "installUrl": "https://apps.apple.com/app/id6844261237",
-    "operatingSystem": "iOS, iPadOS",
+    "operatingSystem": [
+      "iOS",
+      "iPadOS"
+    ],
     "gamePlatform": [
       "iPhone",
       "iPad"
     ],
     "applicationCategory": "GameApplication",
+    "installUrl": "https://apps.apple.com/app/id6844261237",
     "isAccessibleForFree": true,
+    "offers": [
+      {
+        "@type": "Offer",
+        "price": 0,
+        "url": "https://apps.apple.com/app/id6844261237",
+        "name": "App Store"
+      }
+    ],
     "screenshot": [
       "https://quackoslavsoft.ru/games/media/ja/calculation-table.webp?v=6e4e007f5176",
       "https://quackoslavsoft.ru/games/media/ja/calculation-rules.webp?v=1b1f0df97015"
@@ -111,6 +122,9 @@
     "caption": "次に9を置く3番目の組札",
     "width": 804,
     "height": 1743
+  },
+  "isPartOf": {
+    "@id": "https://quackoslavsoft.ru/#website"
   }
 }
   </script>
@@ -147,21 +161,21 @@
       <header class="showcase">
         <div class="showcase-copy">
           <div class="showcase-title">
-            <img class="game-cover" src="/games/media/calculation.webp" alt="" width="320" height="320">
+            <img class="game-cover" src="/games/media/calculation.webp" srcset="/games/media/preview/5163a3d751e1-160.webp 160w, /games/media/calculation.webp 320w" sizes="80px" alt="" width="320" height="320">
             <h1>Quack カルキュレーション</h1>
           </div>
           <p class="hero-lead">カルキュレーションの四つの組札は、A・2・3・4から始まります。マークは自由なので、どの組札にどのランクを送るかが重要です。</p>
           <div class="game-actions"><a class="button button-primary" href="https://apps.apple.com/app/apple-store/id6844261237?pt=129492543&amp;ct=calculation_game&amp;mt=8" aria-label="Quack カルキュレーション · App Store">App Store</a><a class="button button-quiet" href="#game-rules">遊び方</a></div>
           <p class="store-availability">iPhone・iPadで無料でプレイ</p>
-          <dl class="game-facts"><dt>アプリの対応言語</dt><dd>11言語</dd></dl>
+          <details class="game-facts languages"><summary>アプリの対応言語 (11)</summary><p><span lang="ru">Русский</span> · <span lang="en">English</span> · <span lang="es">Español</span> · <span lang="pt-BR">Português (Brasil)</span> · <span lang="fr">Français</span> · <span lang="de">Deutsch</span> · <span lang="it">Italiano</span> · <span lang="tr">Türkçe</span> · <span lang="id">Bahasa Indonesia</span> · <span lang="ja">日本語</span> · <span lang="zh-Hans">简体中文</span></p></details>
         </div>
         <div class="screen-pair">
           <figure>
-            <a href="/games/media/ja/calculation-table.webp?v=6e4e007f5176"><img class="game-screen" src="/games/media/ja/calculation-table.webp?v=6e4e007f5176" alt="Quack カルキュレーション · 次に9を置く3番目の組札" width="804" height="1743" fetchpriority="high"></a>
+            <a href="/games/media/ja/calculation-table.webp?v=6e4e007f5176"><img class="game-screen" src="/games/media/ja/calculation-table.webp?v=6e4e007f5176" srcset="/games/media/preview/6e4e007f5176-540.webp 540w, /games/media/ja/calculation-table.webp?v=6e4e007f5176 804w" sizes="(max-width: 580px) calc(50vw - 21px), (max-width: 850px) 265px, min(22vw, 255px)" alt="Quack カルキュレーション · 次に9を置く3番目の組札" width="804" height="1743" fetchpriority="high"></a>
             <figcaption>次に9を置く3番目の組札</figcaption>
           </figure>
           <figure>
-            <a href="/games/media/ja/calculation-rules.webp?v=1b1f0df97015"><img class="game-screen" src="/games/media/ja/calculation-rules.webp?v=1b1f0df97015" alt="Quack カルキュレーション · 2ずつ進めて2から4へ" width="804" height="1743" decoding="async"></a>
+            <a href="/games/media/ja/calculation-rules.webp?v=1b1f0df97015"><img class="game-screen" src="/games/media/ja/calculation-rules.webp?v=1b1f0df97015" srcset="/games/media/preview/1b1f0df97015-540.webp 540w, /games/media/ja/calculation-rules.webp?v=1b1f0df97015 804w" sizes="(max-width: 580px) calc(50vw - 21px), (max-width: 850px) 265px, min(22vw, 255px)" alt="Quack カルキュレーション · 2ずつ進めて2から4へ" width="804" height="1743" decoding="async"></a>
             <figcaption>2ずつ進めて2から4へ</figcaption>
           </figure>
         </div>
@@ -195,23 +209,24 @@
       <ul class="game-list game-list-related">
         <li>
           <a class="game-row" href="/games/ja/osmosis/">
-            <img src="/games/media/osmosis.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/osmosis.webp" srcset="/games/media/preview/4832250ee0a6-160.webp 160w, /games/media/osmosis.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack オズモシス</h3><p>一つ前の組札にあるランクを手がかりに、4つのマークを集めます。</p></div>
           </a>
         </li>
         <li>
           <a class="game-row" href="/games/ja/poker-square/">
-            <img src="/games/media/poker-square.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/poker-square.webp" srcset="/games/media/preview/d76c93d3f5cf-160.webp 160w, /games/media/poker-square.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack ポーカースクエア</h3><p>5×5のマスにカードを置いて、縦横10列のポーカー役を作ります。</p></div>
           </a>
         </li>
         <li>
           <a class="game-row" href="/games/ja/montana/">
-            <img src="/games/media/montana.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/montana.webp" srcset="/games/media/preview/0bc8b497ab98-160.webp 160w, /games/media/montana.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack モンタナ</h3><p>4つの空きマスを使い、マークごとに2からKまでの列を作ります。</p></div>
           </a>
         </li>
       </ul>
+      <a class="choose-link" href="/games/ja/#choose">どのソリティアを選ぶ？</a>
     </section>
   </main>
   <footer class="site-footer">

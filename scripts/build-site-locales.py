@@ -11,7 +11,7 @@ import re
 import sys
 
 from site_config import (FEATURED, LANGUAGES, ORIGIN, ROBOTS, ROOT, ROUTES,
-                         game_path, publisher, route_path, store_link, versioned)
+                         game_path, publisher, route_path, srcset, store_link, versioned, website)
 
 HOME_COPY = {
     'en': {
@@ -153,6 +153,7 @@ def segments(source):
 
 def read_original(route, language):
     source = source_path(route, language).read_text(encoding='utf-8')
+    source = re.sub(r'(?s)  <!-- discovery -->.*?  <!-- /discovery -->\n', '', source)
     # Strip generated home content before extracting the English translation source.
     if route == 'home':
         source = re.sub(r'(?s) *<!-- featured -->.*?<!-- /featured -->\n', '', source)
@@ -251,25 +252,58 @@ def update_head(source, route, language):
 
 def add_featured_games(source, language):
     catalog = json.loads((ROOT / f'content/games/{language}.json').read_text(encoding='utf-8'))
+    selection = json.loads((ROOT / 'content/games/selection.json').read_text(encoding='utf-8'))[language]
     links = []
     for slug in FEATURED:
         game = catalog['games'][slug]
         links.append(f'''          <li><a href="{game_path(language, slug)}">
-            <img src="/games/media/{slug}.webp" alt="" width="58" height="58">
+            <img src="/games/media/{slug}.webp" {srcset(f'/games/media/{slug}.webp', 160, 320, "58px")} alt="" width="58" height="58">
             <span><strong>{html.escape(game["name"])}</strong>{html.escape(game["card"])}</span>
           </a>{store_link(language, slug, game["name"], source="home")}</li>''')
-    schema = {
-        '@context': 'https://schema.org', '@type': 'WebSite', '@id': ORIGIN + '/#website',
-        'name': 'Quackoslav Software', 'alternateName': 'Крякослав Софт', 'url': ORIGIN + '/',
-        'inLanguage': list(LANGUAGES), 'publisher': publisher(),
-    }
     block = ['        <!-- featured -->', '        <ul class="home-games" aria-label="Quack Games">',
-             *links, '        </ul>', '        <script type="application/ld+json">',
-             json.dumps(schema, ensure_ascii=False, indent=2), '        </script>', '        <!-- /featured -->']
+             *links, '        </ul>',
+             f'        <a class="choose-link" href="{game_path(language)}#choose">{html.escape(selection["heading"])}</a>',
+             '        <!-- /featured -->']
     marker = '      </div>\n      <div class="hero-art"'
     if source.count(marker) != 1:
         raise ValueError('Missing homepage hero')
     return source.replace(marker, '\n'.join(block) + '\n' + marker)
+
+
+def discovery(source, route, language):
+    """Derive localized metadata from the final page, outside the translation inputs."""
+    url = ORIGIN + route_path(route, language)
+    title = html.unescape(re.search(r'<title>(.*?)</title>', source)[1])
+    description = html.unescape(re.search(r'<meta name="description" content="([^"]+)"', source)[1])
+    page = {'@context': 'https://schema.org', '@type': 'WebPage', 'url': url, 'inLanguage': language,
+            'name': title, 'description': description, 'isPartOf': {'@id': ORIGIN + '/#website'}}
+    tags = ['  <!-- discovery -->']
+    if route == 'home':
+        page['isPartOf'] = website()
+        page['mainEntity'] = {'@id': ORIGIN + '/#studio'}
+        tags.append('  <link rel="help" type="text/plain" href="/llms.txt" title="Quackoslav Software · llms.txt">')
+    else:
+        page['publisher'] = publisher()
+    if route == 'shift':
+        status = re.search(r'<p class="qs-status">([^<]+)</p>', source)[1]
+        page['mainEntity'] = {
+            '@type': 'SoftwareApplication', '@id': ORIGIN + '/quack-shift/#app', 'name': 'Quack Shift',
+            'url': url, 'description': description, 'operatingSystem': 'macOS 13+',
+            'softwareVersion': re.search(r'\d+\.\d+\.\d+', status)[0],
+            'applicationCategory': 'UtilitiesApplication', 'isAccessibleForFree': True,
+            'publisher': {'@id': ORIGIN + '/#studio'},
+        }
+    elif route in ('shift-support', 'shift-privacy'):
+        page['about'] = {'@id': ORIGIN + '/quack-shift/#app', 'name': 'Quack Shift',
+                         'url': ORIGIN + route_path('shift', language)}
+    if 'property="og:type"' not in source:
+        properties = {'type': 'website', 'site_name': 'Quackoslav Software', 'locale': LANGUAGES[language][2],
+                      'title': title, 'description': description, 'url': url,
+                      'image': ORIGIN + '/assets/quackoslav-social.png'}
+        tags.extend(f'  <meta property="og:{k}" content="{html.escape(v)}">' for k, v in properties.items())
+    schema = json.dumps(page, ensure_ascii=False, indent=2).replace('<', r'\u003c')
+    tags.extend(['  <script type="application/ld+json">', schema, '  </script>', '  <!-- /discovery -->'])
+    return source.replace('</head>', '\n'.join(tags) + '\n</head>', 1)
 
 
 def render_original(source, route, language):
@@ -278,7 +312,9 @@ def render_original(source, route, language):
                     lambda m: m[1] + versioned(m[2]) + m[3], source)
     if ROBOTS not in source:
         source = source.replace('<meta name="viewport"', ROBOTS + '\n  <meta name="viewport"', 1)
-    return add_featured_games(source, language) if route == 'home' else source
+    if route == 'home':
+        source = add_featured_games(source, language)
+    return discovery(source, route, language)
 
 
 def render_translation(source, route, language, translations):

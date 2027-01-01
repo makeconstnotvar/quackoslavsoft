@@ -6,8 +6,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f4ec">
   <meta name="robots" content="max-image-preview:large">
-  <title>Quack Monte-Carlo · règles du jeu</title>
-  <meta name="description" content="Retirez des cartes de même rang qui se touchent sur une grille de cinq cases sur cinq.">
+  <title>Solitaire Monte-Carlo – quelles paires retirer ? | Quack Games</title>
+  <meta name="description" content="Au Monte-Carlo, vous devez faire disparaître le jeu entier par paires. Les cases libérées ne se remplissent qu’au moment de resserrer la grille.">
   <link rel="canonical" href="https://quackoslavsoft.ru/games/fr/monte-carlo/">
   <link rel="alternate" hreflang="ru" href="https://quackoslavsoft.ru/games/monte-carlo/">
   <link rel="alternate" hreflang="en" href="https://quackoslavsoft.ru/games/en/monte-carlo/">
@@ -22,14 +22,14 @@
   <link rel="alternate" hreflang="ja" href="https://quackoslavsoft.ru/games/ja/monte-carlo/">
   <link rel="alternate" hreflang="x-default" href="https://quackoslavsoft.ru/games/en/monte-carlo/">
   <link rel="icon" type="image/png" href="/assets/quackoslav-favicon.png">
-  <link rel="stylesheet" href="/styles.css?v=75c476b9ef80">
-  <link rel="stylesheet" href="/games/games.css?v=11b45b24c7ed">
+  <link rel="stylesheet" href="/styles.css?v=57d70f6beb75">
+  <link rel="stylesheet" href="/games/games.css?v=eff305730c73">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Quackoslav Software">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:url" content="https://quackoslavsoft.ru/games/fr/monte-carlo/">
-  <meta property="og:title" content="Quack Monte-Carlo · règles du jeu">
-  <meta property="og:description" content="Retirez des cartes de même rang qui se touchent sur une grille de cinq cases sur cinq.">
+  <meta property="og:title" content="Solitaire Monte-Carlo – quelles paires retirer ? | Quack Games">
+  <meta property="og:description" content="Au Monte-Carlo, vous devez faire disparaître le jeu entier par paires. Les cases libérées ne se remplissent qu’au moment de resserrer la grille.">
   <meta property="og:image" content="https://quackoslavsoft.ru/games/media/monte-carlo.webp">
   <meta property="og:image:alt" content="Quack Monte-Carlo">
   <meta name="twitter:card" content="summary">
@@ -90,6 +90,9 @@
         "item": "https://quackoslavsoft.ru/games/fr/monte-carlo/"
       }
     ]
+  },
+  "isPartOf": {
+    "@id": "https://quackoslavsoft.ru/#website"
   }
 }
   </script>
@@ -127,9 +130,9 @@
         <div>
           <h1>Quack Monte-Carlo</h1>
           <p class="hero-lead">Au Monte-Carlo, vous devez faire disparaître le jeu entier par paires. Les cases libérées ne se remplissent qu’au moment de resserrer la grille.</p>
-          <dl class="game-facts"><dt>Langues du jeu</dt><dd>11 langues</dd></dl>
+          <details class="game-facts languages"><summary>Langues du jeu (11)</summary><p><span lang="ru">Русский</span> · <span lang="en">English</span> · <span lang="es">Español</span> · <span lang="pt-BR">Português (Brasil)</span> · <span lang="fr">Français</span> · <span lang="de">Deutsch</span> · <span lang="it">Italiano</span> · <span lang="tr">Türkçe</span> · <span lang="id">Bahasa Indonesia</span> · <span lang="ja">日本語</span> · <span lang="zh-Hans">简体中文</span></p></details>
         </div>
-        <img class="game-cover" src="/games/media/monte-carlo.webp" alt="" width="320" height="320">
+        <img class="game-cover" src="/games/media/monte-carlo.webp" srcset="/games/media/preview/ea70994e25a7-160.webp 160w, /games/media/monte-carlo.webp 320w" sizes="(max-width: 550px) 100px, clamp(112px, 19vw, 260px)" alt="" width="320" height="320">
       </header>
       <div class="game-guide">
         <div class="game-prose">
@@ -157,23 +160,24 @@
       <ul class="game-list game-list-related">
         <li>
           <a class="game-row" href="/games/fr/pyramid/">
-            <img src="/games/media/pyramid.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/pyramid.webp" srcset="/games/media/preview/6a2e6d717d53-160.webp 160w, /games/media/pyramid.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack Pyramide</h3><p>Retirez les paires qui valent 13 et jouez les rois seuls.</p></div>
           </a>
         </li>
         <li>
           <a class="game-row" href="/games/fr/accordion/">
-            <img src="/games/media/accordion.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/accordion.webp" srcset="/games/media/preview/612212cfdbc2-160.webp 160w, /games/media/accordion.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack Accordéon</h3><p>Réunissez une ligne de 52 cartes en une seule pile en faisant coïncider les rangs ou les couleurs.</p></div>
           </a>
         </li>
         <li>
           <a class="game-row" href="/games/fr/tripeaks/">
-            <img src="/games/media/tripeaks.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/tripeaks.webp" srcset="/games/media/preview/6751d31f43fb-160.webp 160w, /games/media/tripeaks.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack Trois Pics</h3><p>Videz les trois sommets en jouant au rang juste au-dessus ou au-dessous de la défausse.</p></div>
           </a>
         </li>
       </ul>
+      <a class="choose-link" href="/games/fr/#choose">Quel solitaire choisir ?</a>
     </section>
   </main>
   <footer class="site-footer">

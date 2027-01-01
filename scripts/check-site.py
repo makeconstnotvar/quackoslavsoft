@@ -3,6 +3,7 @@
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor
+from datetime import date
 from functools import partial
 from html.parser import HTMLParser
 from ipaddress import IPv4Address
@@ -10,17 +11,18 @@ import json
 import re
 import subprocess
 from tempfile import NamedTemporaryFile
-from urllib.parse import parse_qs, unquote, urljoin, urlsplit
+from urllib.parse import parse_qs, unquote, urldefrag, urljoin, urlsplit
 from urllib.robotparser import RobotFileParser
 from xml.etree import ElementTree
 
-from site_config import (APP_STORE_IDS, FEATURED, LANGUAGES, ORIGIN, ROOT, SCREENS, game_path,
-                         publisher, route_path, store_id, store_page)
+from site_config import (APP_STORE_IDS, FEATURED, LANGUAGES, ORIGIN, ROOT, RUSTORE_PACKAGES,
+                         SCREENS, game_path, publisher, route_path, store_id, storefronts, thumbnail)
 
 BOTS = ('Googlebot', 'bingbot', 'YandexBot', 'OAI-SearchBot', 'Claude-SearchBot',
-        'PerplexityBot', 'Applebot', 'DuckDuckBot', 'ChatGPT-User', 'GPTBot', 'ClaudeBot', 'Googlebot-Image')
+        'PerplexityBot', 'Applebot', 'DuckDuckBot', 'ChatGPT-User', 'GPTBot', 'ClaudeBot', 'Googlebot-Image',
+        'Claude-User', 'Perplexity-User', 'meta-webindexer', 'meta-externalfetcher', 'meta-externalagent')
 ROBOTS_NAMES = {'robots', *(bot.lower() for bot in BOTS)}
-NOINDEX = re.compile(r'\b(noindex|none)\b', re.I)
+NOINDEX = re.compile(r'\b(noindex|none|nosnippet|nofollow)\b|max-snippet\s*:\s*0\b', re.I)
 NS = {'sm': 'http://www.sitemaps.org/schemas/sitemap/0.9', 'image': 'http://www.google.com/schemas/sitemap-image/1.1'}
 
 
@@ -36,6 +38,9 @@ class Page(HTMLParser):
         self.descriptions = []
         self.anchors = set()
         self.links = set()
+        self.og = {}
+        self.errors = []
+        self.rustore_links = []
         self.store_links = []
         self._previous_link = ''
         self.apple_banners = []
@@ -50,6 +55,8 @@ class Page(HTMLParser):
     def handle_starttag(self, tag, attributes):
         attrs = dict(attributes)
         if 'id' in attrs:
+            if attrs['id'] in self.anchors:
+                self.errors.append(f'duplicate id {attrs["id"]}')
             self.anchors.add(attrs['id'])
         if tag == 'html':
             self.lang = attrs.get('lang')
@@ -63,15 +70,36 @@ class Page(HTMLParser):
                 query = parse_qs(target.query)
                 self.store_links.append((self._previous_link, target.path.split('/')[-1],
                                          query.get('ct', []), query.get('pt', [])))
+            if attrs['href'].startswith('https://www.rustore.ru/'):
+                self.rustore_links.append(attrs['href'])
             self._previous_link = attrs['href']
-        elif tag == 'img' and 'game-screen' in attrs.get('class', '').split():
-            self.screens.append((attrs.get('src', ''), attrs.get('alt', '').strip()))
+        elif tag == 'img':
+            src = attrs.get('src', '')
+            if not all(key in attrs for key in ('alt', 'width', 'height')):
+                self.errors.append(f'image lacks alt or dimensions: {src}')
+            screen = 'game-screen' in attrs.get('class', '').split()
+            if screen:
+                self.screens.append((src, attrs.get('alt', '').strip()))
+            if 'srcset' in attrs:
+                width, full = (540, 804) if screen else (160, 320)
+                small = thumbnail(src, width)
+                if attrs['srcset'] != f'{small} {width}w, {src} {full}w' or not attrs.get('sizes'):
+                    self.errors.append(f'unexpected responsive sources for {src}')
+                self.references.append(small)
+            elif screen:
+                self.errors.append(f'missing responsive image for {src}')
         elif tag == 'h1':
             self.headings += 1
         elif tag == 'link' and attrs.get('rel') == 'alternate':
+            if attrs['hreflang'] in self.alternates:
+                self.errors.append(f'duplicate alternate {attrs["hreflang"]}')
             self.alternates[attrs['hreflang']] = attrs['href']
         elif tag == 'link' and attrs.get('rel') == 'canonical':
+            if self.canonical:
+                self.errors.append('duplicate canonical')
             self.canonical = attrs['href']
+        elif tag == 'meta' and attrs.get('property', '').startswith('og:'):
+            self.og[attrs['property'][3:]] = attrs['content']
         elif tag == 'meta' and attrs.get('name') == 'description':
             self.descriptions.append(attrs['content'])
         elif tag == 'meta' and attrs.get('name') == 'apple-itunes-app':
@@ -132,27 +160,43 @@ def check_store(path, page):
     if path == route_path('home', lang):
         games, source = FEATURED, 'home'
     elif path == game_path(lang):
-        games, source = APP_STORE_IDS, 'catalog'
+        games, source = APP_STORE_IDS.keys() | RUSTORE_PACKAGES.keys(), 'catalog'
     elif path.startswith('/games/') and not path.endswith('/privacy/'):
         if len(page.schemas) != 1:
             return False
         game = page.schemas[0].get('mainEntity', {})
-        return (game.get('@type') == 'VideoGame'
-                and game.get('installUrl') == (store_page(slug) if app_id else None)
-                and [link[1:] for link in page.store_links] == ([target(slug, 'game')] if app_id else []))
+        games, source = [slug], 'game'
+        urls = list(storefronts(lang, slug).values())
+        install = game.get('installUrl', [])
+        offers = game.get('offers', [])
+        if (game.get('@type') != 'VideoGame' or game.get('url') != ORIGIN + path
+                or ([install] if isinstance(install, str) else install) != urls
+                or [offer.get('url') for offer in offers] != urls
+                or any(offer.get('@type') != 'Offer' or offer.get('price') != 0 for offer in offers)
+                or bool(urls) != game.get('isAccessibleForFree', False)
+                or ('Android' in game.get('gamePlatform', [])) != (slug in RUSTORE_PACKAGES)
+                or ('iOS' in game.get('operatingSystem', [])) != bool(app_id or slug == 'caravan')):
+            return False
     else:
-        return True
+        return not page.store_links and not page.rustore_links
+    expected_android = [
+        f'https://www.rustore.ru/catalog/app/{RUSTORE_PACKAGES[key]}?utm_source=quackoslavsoft&utm_medium=website&utm_campaign={key}_launch'
+        for key in games if key in RUSTORE_PACKAGES]
+    if sorted(page.rustore_links) != sorted(expected_android):
+        return False
+    if source == 'game':
+        return [link[1:] for link in page.store_links] == ([target(slug, source)] if app_id else [])
     expected = [(game_path(lang, key), *target(key, source)) for key in games if store_id(lang, key)]
     return sorted(page.store_links) == sorted(expected)
 
 
-def unreachable(links):
-    visited, pending = set(), {ORIGIN + '/'}
-    while pending:
-        url = pending.pop()
-        visited.add(url)
-        pending.update(links.get(url, set()) - visited)
-    return links.keys() - visited
+def unreachable(links, pages, language):
+    """Measure real click depth separately in each language, excluding locale menus."""
+    same = {url for url, page in pages.items() if page.lang == language}
+    reached = {ORIGIN + route_path('home', language)}
+    for _ in range(3):
+        reached |= {target for url in reached for target in links.get(url, ()) if target in same}
+    return same - reached
 
 
 def published_check(task, options):
@@ -200,6 +244,13 @@ def main():
     for directory in public:
         indexes.update((ROOT / directory).rglob('index.html'))
     for entry, url in zip(entries, urls):
+        stamp = entry.findtext('sm:lastmod', '', NS)
+        try:
+            modified = date.fromisoformat(stamp)
+        except ValueError:
+            modified = None
+        if modified is None or modified.isoformat() != stamp or modified > date.today():
+            problems.append(f'{url}: missing, invalid or future lastmod date')
         path = urlsplit(url).path
         index = local_file(path)
         if url != ORIGIN + path or not path.endswith('/') or index not in indexes or not index.is_file():
@@ -229,6 +280,15 @@ def main():
     descriptions = {}
     links = {url: set() for url in pages}
     for url, page in pages.items():
+        problems.extend(f'{url}: {error}' for error in page.errors)
+        if (page.og.get('url') != url or [page.og.get('title')] != page.titles
+                or [page.og.get('description')] != page.descriptions or not page.og.get('image')):
+            problems.append(f'{url}: Open Graph and page metadata disagree')
+        if (len(page.schemas) != 1 or page.schemas[0].get('url') != url
+                or page.schemas[0].get('inLanguage') != page.lang
+                or [page.schemas[0].get('description')] != page.descriptions
+                or page.schemas[0].get('isPartOf', {}).get('@id') != ORIGIN + '/#website'):
+            problems.append(f'{url}: expected matching localized page schema')
         if page.lang not in LANGUAGES or page.headings != 1 or page.canonical != url:
             problems.append(f'{url}: expected supported locale, one H1, and a self canonical')
         if page.noindex:
@@ -271,19 +331,22 @@ def main():
                 assets.add(path + ('?' + target.query if target.query else ''))
         path = urlsplit(url).path
         if page.lang in LANGUAGES and not check_store(path, page):
-            problems.append(f'{url}: incorrect App Store links, Smart App Banner or installUrl')
-        if path.startswith('/games/') and not path.endswith('/privacy/'):
-            if len(page.schemas) != 1 or page.schemas[0].get('url') != url or page.schemas[0].get('inLanguage') != page.lang:
-                problems.append(f'{url}: expected matching game or catalog schema')
-    for url in sorted(unreachable(links)):
-        problems.append(f'{url}: unreachable via links from the homepage')
+            problems.append(f'{url}: wrong App Store/RuStore links, Smart App Banner, platforms or offers')
+    for language in LANGUAGES:
+        for url in sorted(unreachable(links, pages, language)):
+            problems.append(f'{url}: more than three links from the localized homepage')
 
     for path in assets:
         if not local_file(urlsplit(path).path).is_file():
             problems.append(f'{path}: missing site asset')
     for reference in re.findall(r'\]\((https?://[^)]+)\)', (ROOT / 'llms.txt').read_text(encoding='utf-8')):
-        if reference.startswith(ORIGIN + '/') and reference not in pages and reference.removeprefix(ORIGIN) not in assets:
-            problems.append(f'{reference}: unknown llms.txt link')
+        if reference.startswith(ORIGIN + '/'):
+            base, fragment = urldefrag(reference)
+            if base in pages:
+                if fragment and unquote(fragment) not in pages[base].anchors:
+                    problems.append(f'{reference}: unknown llms.txt section')
+            elif base.removeprefix(ORIGIN) not in assets:
+                problems.append(f'{reference}: unknown llms.txt link')
     robots = RobotFileParser()
     robots.parse((ROOT / 'robots.txt').read_text(encoding='utf-8').splitlines())
     crawl_urls = urls + [ORIGIN + path for path in assets if urlsplit(path).path.endswith('.webp')]
@@ -299,7 +362,7 @@ def main():
             options.extend(['--interface', args.interface])
         tasks = [(url, 'QuackoslavSoftSiteCheck/1.0') for url in urls]
         tasks.extend((ORIGIN + path, 'QuackoslavSoftSiteCheck/1.0') for path in sorted(assets))
-        samples = ('/robots.txt', '/sitemap.xml', '/games/', '/games/durak/', '/games/spider/',
+        samples = ('/', '/robots.txt', '/sitemap.xml', '/llms.txt', '/quack-shift/', '/games/', '/games/durak/', '/games/spider/',
                    '/games/zh-cn/spider/', '/games/en/klondike/')
         tasks.extend((ORIGIN + path, bot) for bot in BOTS for path in samples)
         tasks.extend((ORIGIN + path, 'Googlebot-Image') for path in sorted(assets) if urlsplit(path).path.endswith('.webp'))

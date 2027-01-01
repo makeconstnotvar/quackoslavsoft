@@ -6,8 +6,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f4ec">
   <meta name="robots" content="max-image-preview:large">
-  <title>Quack Monte Carlo · regras do jogo</title>
-  <meta name="description" content="Retire pares de cartas vizinhas e aproxime as que sobrarem para achar novos pares.">
+  <title>Paciência Monte Carlo – quais pares retirar | Quack Games</title>
+  <meta name="description" content="No Quack Monte Carlo, você procura cartas de mesmo valor em um tabuleiro de cinco por cinco. Você vence ao retirar as 52 cartas.">
   <link rel="canonical" href="https://quackoslavsoft.ru/games/pt-br/monte-carlo/">
   <link rel="alternate" hreflang="ru" href="https://quackoslavsoft.ru/games/monte-carlo/">
   <link rel="alternate" hreflang="en" href="https://quackoslavsoft.ru/games/en/monte-carlo/">
@@ -22,14 +22,14 @@
   <link rel="alternate" hreflang="ja" href="https://quackoslavsoft.ru/games/ja/monte-carlo/">
   <link rel="alternate" hreflang="x-default" href="https://quackoslavsoft.ru/games/en/monte-carlo/">
   <link rel="icon" type="image/png" href="/assets/quackoslav-favicon.png">
-  <link rel="stylesheet" href="/styles.css?v=75c476b9ef80">
-  <link rel="stylesheet" href="/games/games.css?v=11b45b24c7ed">
+  <link rel="stylesheet" href="/styles.css?v=57d70f6beb75">
+  <link rel="stylesheet" href="/games/games.css?v=eff305730c73">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Quackoslav Software">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:url" content="https://quackoslavsoft.ru/games/pt-br/monte-carlo/">
-  <meta property="og:title" content="Quack Monte Carlo · regras do jogo">
-  <meta property="og:description" content="Retire pares de cartas vizinhas e aproxime as que sobrarem para achar novos pares.">
+  <meta property="og:title" content="Paciência Monte Carlo – quais pares retirar | Quack Games">
+  <meta property="og:description" content="No Quack Monte Carlo, você procura cartas de mesmo valor em um tabuleiro de cinco por cinco. Você vence ao retirar as 52 cartas.">
   <meta property="og:image" content="https://quackoslavsoft.ru/games/media/monte-carlo.webp">
   <meta property="og:image:alt" content="Quack Monte Carlo">
   <meta name="twitter:card" content="summary">
@@ -71,6 +71,7 @@
       "email": "support@quackoslavsoft.ru"
     },
     "alternateName": [
+      "Paciência Monte Carlo",
       "Quack Monte Carlo Solitaire"
     ]
   },
@@ -90,6 +91,9 @@
         "item": "https://quackoslavsoft.ru/games/pt-br/monte-carlo/"
       }
     ]
+  },
+  "isPartOf": {
+    "@id": "https://quackoslavsoft.ru/#website"
   }
 }
   </script>
@@ -127,9 +131,9 @@
         <div>
           <h1>Quack Monte Carlo</h1>
           <p class="hero-lead">No Quack Monte Carlo, você procura cartas de mesmo valor em um tabuleiro de cinco por cinco. Você vence ao retirar as 52 cartas.</p>
-          <dl class="game-facts"><dt>Idiomas do jogo</dt><dd>11 idiomas</dd></dl>
+          <details class="game-facts languages"><summary>Idiomas do jogo (11)</summary><p><span lang="ru">Русский</span> · <span lang="en">English</span> · <span lang="es">Español</span> · <span lang="pt-BR">Português (Brasil)</span> · <span lang="fr">Français</span> · <span lang="de">Deutsch</span> · <span lang="it">Italiano</span> · <span lang="tr">Türkçe</span> · <span lang="id">Bahasa Indonesia</span> · <span lang="ja">日本語</span> · <span lang="zh-Hans">简体中文</span></p></details>
         </div>
-        <img class="game-cover" src="/games/media/monte-carlo.webp" alt="" width="320" height="320">
+        <img class="game-cover" src="/games/media/monte-carlo.webp" srcset="/games/media/preview/ea70994e25a7-160.webp 160w, /games/media/monte-carlo.webp 320w" sizes="(max-width: 550px) 100px, clamp(112px, 19vw, 260px)" alt="" width="320" height="320">
       </header>
       <div class="game-guide">
         <div class="game-prose">
@@ -156,23 +160,24 @@
       <ul class="game-list game-list-related">
         <li>
           <a class="game-row" href="/games/pt-br/pyramid/">
-            <img src="/games/media/pyramid.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/pyramid.webp" srcset="/games/media/preview/6a2e6d717d53-160.webp 160w, /games/media/pyramid.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack Pirâmide</h3><p>Retire pares que somem treze até limpar a pirâmide e o monte.</p></div>
           </a>
         </li>
         <li>
           <a class="game-row" href="/games/pt-br/accordion/">
-            <img src="/games/media/accordion.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/accordion.webp" srcset="/games/media/preview/612212cfdbc2-160.webp 160w, /games/media/accordion.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack Acordeão</h3><p>Encurte uma fila de 52 cartas até sobrar uma única pilha.</p></div>
           </a>
         </li>
         <li>
           <a class="game-row" href="/games/pt-br/tripeaks/">
-            <img src="/games/media/tripeaks.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/tripeaks.webp" srcset="/games/media/preview/6751d31f43fb-160.webp 160w, /games/media/tripeaks.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack Três Picos</h3><p>Limpe os três picos ligando cartas que estejam a um valor de distância.</p></div>
           </a>
         </li>
       </ul>
+      <a class="choose-link" href="/games/pt-br/#choose">Qual jogo de paciência escolher?</a>
     </section>
   </main>
   <footer class="site-footer">

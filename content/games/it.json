@@ -12,12 +12,12 @@
     "card_game": "Gioco di carte",
     "related": "Altri giochi di carte",
     "catalog_title": "Giochi di carte e solitari",
-    "catalog_intro": "Scopri quindici solitari e sfida il computer al classico Durak. Scegli un gioco per leggere le regole e vedere un esempio di mossa.",
-    "catalog_description": "Scopri Spider, Klondike, Durak e gli altri giochi di carte di Quack Games. Per ogni gioco trovi le regole, esempi di mosse e consigli di strategia.",
+    "catalog_intro": "Gioca a Spider o sfida il computer a Durak, anche offline e senza pubblicità. Scopri le regole di quindici solitari con esempi di mosse.",
+    "catalog_description": "Scopri come si gioca a Durak e consulta le regole di 15 solitari, tra cui Spider, Klondike e FreeCell. Per ogni gioco trovi esempi e consigli di strategia.",
     "solitaires": "Altri solitari",
     "interface": "Lingue dell’app",
-    "language_count": "{count} lingue",
     "free_ios": "Gratis per iPhone e iPad",
+    "free_android": "Gratis per iPhone, iPad e Android",
     "ios_games": "Solitari per iPhone e iPad",
     "move": "Esempio di mossa",
     "arcades": "Giochi arcade"
@@ -26,7 +26,7 @@
     "spider": {
       "name": "Quack Spider",
       "card": "Gioca con uno, due o quattro semi e completa otto sequenze dal re all’asso.",
-      "intro": "Gioca al classico solitario Spider con due mazzi, offline e senza pubblicità. Scegli uno, due o quattro semi e uno dei tre livelli di difficoltà. Ogni distribuzione ha una soluzione.",
+      "intro": "Gioca al solitario Spider con due mazzi, offline e senza pubblicità. Scegli uno, due o quattro semi e uno dei tre livelli di difficoltà. Ogni distribuzione ha una soluzione.",
       "rules": [
         "Sposta una carta libera o una sequenza decrescente dello stesso seme su una carta di valore immediatamente superiore o in una colonna vuota.",
         "Quando completi una sequenza dal re all’asso con carte dello stesso seme, la sequenza viene rimossa dal tavolo. Per vincere, completane otto.",
@@ -36,7 +36,7 @@
       "question": "A Spider posso distribuire le carte se c’è una colonna vuota?",
       "answer": "Di norma devi prima riempire le colonne vuote. Puoi cambiare questa regola nelle impostazioni. Se sul tavolo restano meno di dieci carte, puoi comunque lasciare vuote le colonne. Nel mazzo devono sempre esserci abbastanza carte per una fila completa.",
       "title": "Solitario Spider senza pubblicità per iPhone e iPad | Quack Games",
-      "feature_title": "Punteggio e record",
+      "feature_title": "Come si calcolano i punti e i bonus per le vittorie di fila",
       "features": [
         "Guadagni punti quando scopri le carte, formi le sequenze e completi un seme dal re all’asso. Il moltiplicatore aumenta se ottieni punti per più mosse di fila. Puoi ottenere bonus anche per la velocità, per le mosse risparmiate e per l’ordine in cui completi i semi.",
         "Ogni vittoria aumenta di 0,1 il moltiplicatore della partita successiva, fino a un massimo di 2×. In ogni serie puoi ricominciare con la stessa distribuzione per un totale di tre volte. Il primo tentativo costa il 10% dei punti accumulati, il secondo il 20% e il terzo il 35%.",
@@ -55,12 +55,22 @@
           "Due semi. Sull’8♠ puoi mettere sia il 7♥ sia il 7♠. Scegli il 7♠ se vuoi spostare le due carte insieme in seguito.",
           "Quattro semi. Tieni libera una colonna per separare le sequenze di semi diversi. Per esempio, sposta il 7♥ che si trova sull’8♠ nella colonna vuota per fare spazio al 7♠."
         ]
-      }
+      },
+      "faq": [
+        [
+          "Posso riprendere una partita a Spider senza internet?",
+          "Sì. Il gioco salva automaticamente la posizione delle carte sul dispositivo. Puoi riprendere da dove avevi lasciato anche offline. Per partecipare alla classifica generale serve una connessione."
+        ],
+        [
+          "Dove posso spostare un re nel solitario Spider?",
+          "Solo in una colonna vuota. Il re è la carta più alta, quindi non puoi metterlo su un asso. Se in fondo a una colonna ci sono re, donna e fante di picche in quest’ordine, puoi spostarli tutti insieme."
+        ]
+      ]
     },
     "durak": {
       "name": "Quack Durak",
       "card": "Sfida il computer a Durak con un mazzo da 36 carte e cinque livelli di difficoltà.",
-      "intro": "Gioca a Durak offline contro il computer con un mazzo di 36 carte. Puoi scegliere fra cinque livelli di difficoltà. Al livello più alto l’avversario ricorda gli scarti e le carte che hai raccolto dal tavolo.",
+      "intro": "Gioca a Durak offline contro il computer con 36 carte. Scegli fra cinque livelli. Al livello più alto, l’avversario ricorda gli scarti e le carte che hai raccolto.",
       "rules": [
         "Ogni giocatore riceve sei carte. La carta scoperta sotto il mazzo indica il seme di briscola.",
         "Per battere una carta, gioca una carta più alta dello stesso seme o una briscola. Per battere una briscola serve una briscola più alta.",
@@ -69,7 +79,7 @@
       "example": "Nella prima immagine l’avversario ha coperto il fante di cuori con un re. Ora puoi aggiungere uno dei due re che hai in mano. La briscola è quadri, quindi gioca il re di picche e tieni quello di quadri per difenderti.",
       "question": "A chi tocca attaccare nel turno successivo a Durak?",
       "answer": "Se il difensore ha battuto tutte le carte, nel turno successivo tocca a lui attaccare. Se invece ha raccolto le carte, attacca di nuovo lo stesso giocatore. Pesca prima chi ha attaccato, poi chi si è difeso, fino a tornare a sei carte a testa o a esaurire il mazzo.",
-      "title": "Durak contro il computer – regole e strategia | Quack Games",
+      "title": "Durak – regole del gioco di carte e strategia | Quack Games",
       "feature_title": "Comandi e aspetto delle carte",
       "features": [
         "Tocca una carta, falla scorrere verso l’alto o trascinala sul tavolo. Le regole illustrate ti mostrano quando puoi continuare l’attacco e come tenere da parte le briscole.",
@@ -81,7 +91,17 @@
         "Difesa contro tre carte",
         "Scelta del mazzo"
       ],
-      "preview": "Le immagini mostrano la versione 1.1.0. La versione disponibile sull’App Store può essere diversa."
+      "preview": "Le immagini mostrano la versione 1.1.0.",
+      "faq": [
+        [
+          "Durak salva la partita anche se gioco offline?",
+          "Sì. Puoi sfidare il computer senza registrarti e senza connessione. Durak salva automaticamente la partita sul dispositivo, così puoi riprendere dallo stesso turno."
+        ],
+        [
+          "A Durak un sei può battere un asso?",
+          "Sì, se il sei è di briscola e l’asso è di un altro seme. Per esempio, se la briscola è quadri, il 6♦ batte l’asso di picche. Nessuna carta può battere l’asso di briscola."
+        ]
+      ]
     },
     "klondike": {
       "name": "Quack Klondike",
@@ -94,7 +114,8 @@
       ],
       "example": "Se due sette possono andare sullo stesso otto, guarda che cosa c’è sotto ciascuno. Spostando il sette che nasconde una carta coperta, potresti aprirti nuove possibilità.",
       "question": "Come funziona la pesca di tre carte a Klondike?",
-      "answer": "Giri tre carte del mazzo sugli scarti, ma puoi giocare solo quella in cima. Giocala per accedere alla carta sotto, oppure continua a pescare e riprova al giro successivo."
+      "answer": "Giri tre carte del mazzo sugli scarti, ma puoi giocare solo quella in cima. Giocala per accedere alla carta sotto, oppure continua a pescare e riprova al giro successivo.",
+      "title": "Solitario Klondike con pesca di una o tre carte | Quack Games"
     },
     "freecell": {
       "name": "Quack FreeCell",
@@ -107,7 +128,8 @@
       ],
       "example": "Prima di occupare l’ultima cella libera, controlla se ti servirà per spostare una sequenza che copre un asso.",
       "question": "Quante carte posso spostare insieme a FreeCell?",
-      "answer": "Se tutte le colonne sono occupate, con una cella libera puoi spostare due carte, con due celle libere ne puoi spostare tre. Ogni colonna vuota, esclusa quella di destinazione, raddoppia il limite."
+      "answer": "Se tutte le colonne sono occupate, con una cella libera puoi spostare due carte, con due celle libere ne puoi spostare tre. Ogni colonna vuota, esclusa quella di destinazione, raddoppia il limite.",
+      "title": "FreeCell – come spostare più carte insieme | Quack Games"
     },
     "yukon": {
       "name": "Quack Yukon",
@@ -120,10 +142,12 @@
       ],
       "example": "Puoi posare un sette rosso su un otto nero portando con te anche una donna e un tre. Cerca mosse di questo tipo per raggiungere le carte bloccate.",
       "question": "A Yukon c’è un mazzo da cui pescare?",
-      "answer": "All’inizio della partita l’intero mazzo viene distribuito nelle colonne. Per girare una carta coperta, trova una nuova posizione per il gruppo che la nasconde."
+      "answer": "All’inizio della partita l’intero mazzo viene distribuito nelle colonne. Per girare una carta coperta, trova una nuova posizione per il gruppo che la nasconde.",
+      "title": "Solitario Yukon – come spostare gruppi di carte | Quack Games"
     },
     "tripeaks": {
       "name": "Quack Tre picchi",
+      "alias": "TriPeaks",
       "card": "Libera i tre picchi giocando carte di un punto più alte o più basse di quella in cima agli scarti.",
       "intro": "A Tre picchi (TriPeaks) si parte con 28 carte sul tavolo. Ogni carta che togli diventa il riferimento per la mossa successiva e può liberare altre carte più in alto.",
       "rules": [
@@ -171,7 +195,8 @@
       ],
       "example": "Se c’è uno spazio vuoto dopo il sette di cuori, puoi metterci l’otto di cuori. Prima di spostarlo, controlla quale carta precederà lo spazio che stai per liberare.",
       "question": "Quali carte restano al loro posto quando si ridistribuisce a Montana?",
-      "answer": "Le sequenze corrette all’inizio di ogni fila restano al loro posto, con uno spazio vuoto subito dopo. Le altre carte vengono mescolate e ridistribuite. Puoi ridistribuire due volte."
+      "answer": "Le sequenze corrette all’inizio di ogni fila restano al loro posto, con uno spazio vuoto subito dopo. Le altre carte vengono mescolate e ridistribuite. Puoi ridistribuire due volte.",
+      "title": "Solitario Montana – regole e ridistribuzione | Quack Games"
     },
     "forty-thieves": {
       "name": "Quack Quaranta ladroni",
@@ -198,7 +223,7 @@
         "Scegli fra sei mazzi e nove dorsi. I due nuovi mazzi, Bazar notturno ed Età dell’oro, raccolgono in tutto 104 illustrazioni e offrono tre modalità di visualizzazione ciascuno. In «Carte e dorsi» tocca una carta per ingrandirla.",
         "Puoi tenere il mazzo di pesca a sinistra o a destra. In «Regole e consigli» tocca «Mostra mossa» per vedere un esempio animato."
       ],
-      "preview": "Le immagini mostrano la versione 1.3.0. La versione disponibile sull’App Store può essere diversa."
+      "preview": "Le immagini mostrano la versione 1.3.0."
     },
     "canfield": {
       "name": "Quack Canfield",
@@ -211,7 +236,8 @@
       ],
       "example": "Se puoi posare su un dieci nero sia il nove della riserva sia quello degli scarti, gioca il nove della riserva per scoprire la carta sotto.",
       "question": "Se una base comincia con una donna, con quale carta finisce?",
-      "answer": "Dopo la donna vengono il re e poi l’asso. Prosegui con le carte dello stesso seme fino al fante."
+      "answer": "Dopo la donna vengono il re e poi l’asso. Prosegui con le carte dello stesso seme fino al fante.",
+      "title": "Solitario Canfield – come usare la riserva | Quack Games"
     },
     "monte-carlo": {
       "name": "Quack Monte Carlo",
@@ -224,7 +250,8 @@
       ],
       "example": "Se hai quattro nove in fila, comincia dalla coppia a una delle due estremità. Gli altri due nove resteranno vicini.",
       "question": "A Monte Carlo valgono anche le coppie in diagonale?",
-      "answer": "Sì. Puoi rimuovere due carte dello stesso valore anche se le loro caselle si toccano solo in un angolo."
+      "answer": "Sì. Puoi rimuovere due carte dello stesso valore anche se le loro caselle si toccano solo in un angolo.",
+      "title": "Solitario Monte Carlo – quali coppie eliminare | Quack Games"
     },
     "poker-square": {
       "name": "Quack Solitario di poker",
@@ -275,7 +302,8 @@
       ],
       "example": "Prima di mettere il cinque di cuori sul sei di cuori, controlla se sotto il sei c’è il quattro di cuori. Per portare il cinque sulla base ti servirà prima quel quattro.",
       "question": "Che cosa succede quando ridistribuisco le carte nel solitario La Belle Lucie?",
-      "answer": "Le carte sulle basi restano al loro posto. Quelle rimaste nei ventagli vengono mescolate e ridistribuite in gruppi di tre al massimo. Puoi ridistribuire due volte."
+      "answer": "Le carte sulle basi restano al loro posto. Quelle rimaste nei ventagli vengono mescolate e ridistribuite in gruppi di tre al massimo. Puoi ridistribuire due volte.",
+      "title": "La Belle Lucie – regole del solitario a ventaglio | Quack Games"
     },
     "calculation": {
       "name": "Quack Calcolo",
@@ -307,7 +335,8 @@
       ],
       "example": "Se la prima base comincia con un sette, cerca gli altri tre sette. Ognuno apre una base per il suo seme.",
       "question": "A Osmosi una carta può sbloccare una mossa anche se è coperta da altre carte?",
-      "answer": "Sì. Se la seconda base è quella di fiori, puoi aggiungerci il cinque di fiori appena sulla prima base c’è un cinque, anche se altre carte lo coprono."
+      "answer": "Sì. Se la seconda base è quella di fiori, puoi aggiungerci il cinque di fiori appena sulla prima base c’è un cinque, anche se altre carte lo coprono.",
+      "title": "Solitario Osmosi – come completare le quattro basi | Quack Games"
     },
     "caravan": {
       "name": "Quack Carovana di anatroccoli",

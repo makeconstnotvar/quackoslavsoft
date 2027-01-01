@@ -1,0 +1,145 @@
+{
+  "ru": {
+    "heading": "Какой пасьянс выбрать?",
+    "preference": "Если хочется…",
+    "game": "Пасьянс",
+    "mechanic": "Как играть",
+    "rows": [
+      ["spider", "Собирать длинные ряды", "Переносите убывающие цепочки одной масти целиком. Когда соберёте ряд от короля до туза, он исчезнет со стола."],
+      ["forty-thieves", "Разобрать две колоды", "Собирайте в столбцах карты одной масти по убыванию, перекладывая по одной за ход. Запас из 64 карт проходят один раз."],
+      ["freecell", "Просчитывать ходы наперёд", "Все 52 карты видны сразу. В четырёх ячейках можно временно оставить по одной карте."],
+      ["tripeaks", "Менять направление на ходу", "На верхнюю карту сброса кладите карту на одно достоинство старше или младше. Масть любая. Например, 7 → 8 → 7 → 6."],
+      ["pyramid", "Подбирать пары", "Снимайте по две карты на сумму 13, например пятёрку и восьмёрку. Короля снимайте отдельно."]
+    ]
+  },
+  "en": {
+    "heading": "Which solitaire game should I play?",
+    "preference": "If you like…",
+    "game": "Game",
+    "mechanic": "How to play",
+    "rows": [
+      ["spider", "Building long runs", "Move a descending run of one suit as a group. A full run from king to ace clears automatically."],
+      ["forty-thieves", "Working through two decks", "Build down by suit in the columns, one card at a time. You get one pass through the 64-card stock."],
+      ["freecell", "Planning several moves ahead", "All 52 cards start face up. Each of the four free cells can hold one card while you rearrange the columns."],
+      ["tripeaks", "Switching direction mid-run", "Play one rank higher or lower on the waste pile, in any suit. Try a run like 7 → 8 → 7 → 6."],
+      ["pyramid", "Finding pairs", "Remove two cards that add up to 13, such as a 5 and an 8. Remove kings individually."]
+    ]
+  },
+  "es": {
+    "heading": "¿Qué solitario elegir?",
+    "preference": "Si te gusta…",
+    "game": "Solitario",
+    "mechanic": "Cómo se juega",
+    "rows": [
+      ["spider", "Formar secuencias largas", "Puedes mover de una vez una secuencia descendente del mismo palo. Al completarla del rey al as, se retira sola."],
+      ["forty-thieves", "Jugar con dos barajas", "Forma series descendentes del mismo palo en las columnas, carta a carta. Solo puedes recorrer una vez el mazo de 64 cartas."],
+      ["freecell", "Planear varias jugadas", "Las 52 cartas están a la vista desde el inicio. Puedes reservar una carta en cada una de las cuatro celdas libres."],
+      ["tripeaks", "Cambiar de dirección en una serie", "Juega sobre el descarte una carta de valor inmediatamente superior o inferior, de cualquier palo. Por ejemplo, 7 → 8 → 7 → 6."],
+      ["pyramid", "Buscar parejas", "Retira dos cartas que sumen 13, como un 5 y un 8. Los reyes se retiran de uno en uno."]
+    ]
+  },
+  "pt-BR": {
+    "heading": "Qual jogo de paciência escolher?",
+    "preference": "Se você gosta de…",
+    "game": "Jogo",
+    "mechanic": "Como jogar",
+    "rows": [
+      ["spider", "Montar sequências longas", "Você pode mover uma sequência decrescente do mesmo naipe de uma só vez. Ao completar a sequência do rei ao ás, ela sai da mesa automaticamente."],
+      ["forty-thieves", "Jogar com dois baralhos", "Monte as colunas em ordem decrescente por naipe, uma carta por vez. Só dá para passar uma vez pelo monte de 64 cartas."],
+      ["freecell", "Planejar as próximas jogadas", "As 52 cartas ficam à vista desde o início. Use as quatro células livres para guardar uma carta em cada uma."],
+      ["tripeaks", "Mudar de direção no meio da sequência", "Jogue no descarte uma carta de qualquer naipe, um valor acima ou abaixo. Por exemplo, 7 → 8 → 7 → 6."],
+      ["pyramid", "Encontrar pares", "Retire duas cartas que somem 13, como um 5 e um 8. Retire o rei sem precisar formar um par."]
+    ]
+  },
+  "fr": {
+    "heading": "Quel solitaire choisir ?",
+    "preference": "Si vous aimez…",
+    "game": "Solitaire",
+    "mechanic": "Comment jouer",
+    "rows": [
+      ["spider", "Former de longues suites", "Déplacez d’un bloc une suite décroissante de même couleur. Une suite complète du roi à l’as disparaît automatiquement."],
+      ["forty-thieves", "Trier deux jeux de cartes", "Dans les colonnes, formez des suites décroissantes de même couleur, carte par carte. Vous ne pouvez parcourir la pioche de 64 cartes qu’une fois."],
+      ["freecell", "Prévoir plusieurs coups à l’avance", "Les 52 cartes sont visibles dès le départ. Chacune des quatre cases libres permet de mettre une carte de côté."],
+      ["tripeaks", "Changer de sens en pleine série", "Posez sur la défausse une carte d’un rang supérieur ou inférieur, quelle que soit sa couleur. Par exemple, 7 → 8 → 7 → 6."],
+      ["pyramid", "Trouver des paires", "Retirez deux cartes dont la somme vaut 13, par exemple un 5 et un 8. Un roi se retire seul."]
+    ]
+  },
+  "de": {
+    "heading": "Welche Solitärvariante passt zu mir?",
+    "preference": "Du möchtest…",
+    "game": "Spiel",
+    "mechanic": "So wird gespielt",
+    "rows": [
+      ["spider", "Lange Folgen bilden", "Eine absteigende Folge derselben Farbe kannst du als Ganzes verschieben. Vom König bis zum Ass ist sie komplett und wird automatisch abgeräumt."],
+      ["forty-thieves", "Zwei Kartenspiele sortieren", "Lege in den Spalten Karte für Karte absteigend in derselben Farbe an. Die 64 Vorratskarten kannst du nur einmal durchgehen."],
+      ["freecell", "Mehrere Züge vorausplanen", "Alle 52 Karten liegen von Anfang an offen. In den vier freien Zellen kannst du je eine Karte zwischenlagern."],
+      ["tripeaks", "Die Richtung wechseln", "Auf die Ablage passt jede Karte, die einen Rang höher oder tiefer ist. So kannst du etwa 7 → 8 → 7 → 6 spielen."],
+      ["pyramid", "Paare finden", "Entferne zwei Karten, die zusammen 13 ergeben, etwa eine 5 und eine 8. Einen König entfernst du einzeln."]
+    ]
+  },
+  "it": {
+    "heading": "Quale solitario scegliere?",
+    "preference": "Se ti piace…",
+    "game": "Solitario",
+    "mechanic": "Come si gioca",
+    "rows": [
+      ["spider", "Comporre lunghe sequenze", "Puoi spostare in blocco una sequenza decrescente dello stesso seme. Quando la completi dal re all’asso, si rimuove automaticamente."],
+      ["forty-thieves", "Giocare con due mazzi", "Nelle colonne disponi le carte in ordine decrescente per seme, una alla volta. Puoi scorrere il mazzo di pesca di 64 carte una sola volta."],
+      ["freecell", "Pianificare le prossime mosse", "Tutte le 52 carte sono scoperte fin dall’inizio. Puoi tenere da parte una carta in ciascuna delle quattro celle libere."],
+      ["tripeaks", "Cambiare direzione a metà serie", "Sugli scarti gioca una carta di un punto più alta o più bassa, di qualsiasi seme. Per esempio, 7 → 8 → 7 → 6."],
+      ["pyramid", "Trovare coppie", "Rimuovi due carte che sommate danno 13, per esempio un 5 e un 8. Puoi togliere il re anche senza una seconda carta."]
+    ]
+  },
+  "tr": {
+    "heading": "Hangi solitaire oyununu seçmeliyim?",
+    "preference": "Ne yapmak istersin?",
+    "game": "Oyun",
+    "mechanic": "Nasıl oynanır?",
+    "rows": [
+      ["spider", "Uzun diziler kurmak", "Aynı türden azalan bir diziyi tek hamlede taşıyabilirsin. Papazdan asa kadar tamamlanan dizi kendiliğinden kalkar."],
+      ["forty-thieves", "İki desteyle oynamak", "Sütunlarda aynı türden kartları tek tek, büyükten küçüğe diz. 64 kartlık çekme destesini yalnızca bir kez geçebilirsin."],
+      ["freecell", "Birkaç hamle sonrasını planlamak", "Başlangıçta 52 kartın hepsi açıktır. Dört boş hücrenin her birine geçici olarak bir kart koyabilirsin."],
+      ["tripeaks", "Dizinin ortasında yön değiştirmek", "Iskartaya bir değer büyük veya küçük bir kart koy. Kart türü fark etmez. Örneğin 7 → 8 → 7 → 6."],
+      ["pyramid", "Kartları eşleştirmek", "5 ve 8 gibi toplamı 13 olan iki kartı birlikte kaldır. Papazı tek başına kaldırabilirsin."]
+    ]
+  },
+  "id": {
+    "heading": "Solitaire mana yang cocok untukmu?",
+    "preference": "Jika kamu suka…",
+    "game": "Permainan",
+    "mechanic": "Cara bermain",
+    "rows": [
+      ["spider", "Menyusun deret panjang", "Deret kartu sejenis yang tersusun menurun bisa kamu pindahkan sekaligus. Deret lengkap dari raja hingga as otomatis tersingkir."],
+      ["forty-thieves", "Bermain dengan dua set kartu", "Susun kartu sejenis di tiap kolom dari besar ke kecil, satu per satu. Kamu hanya bisa membuka 64 kartu cadangan itu satu kali putaran."],
+      ["freecell", "Merencanakan beberapa langkah ke depan", "Semua 52 kartu terlihat sejak awal. Gunakan empat sel kosong untuk menyimpan sementara satu kartu per sel."],
+      ["tripeaks", "Berganti arah di tengah deret", "Mainkan kartu jenis apa pun yang nilainya satu tingkat di atas atau di bawah kartu teratas buangan. Misalnya, 7 → 8 → 7 → 6."],
+      ["pyramid", "Mencari pasangan kartu", "Singkirkan dua kartu yang jumlahnya 13, misalnya 5 dan 8. Kartu raja bisa disingkirkan sendiri."]
+    ]
+  },
+  "zh-CN": {
+    "heading": "哪种单人纸牌游戏适合我？",
+    "preference": "想怎么玩",
+    "game": "游戏",
+    "mechanic": "玩法",
+    "rows": [
+      ["spider", "按花色接长串", "同花色的牌按点数从大到小连续排列后，就能整串移动。从 K 排到 A，整串牌会自动移走。"],
+      ["forty-thieves", "挑战两副牌", "每次移一张牌，在列中按同花色从大到小接牌。摸牌堆里的 64 张牌只能翻一轮。"],
+      ["freecell", "提前想好后面几步", "开局就能看到全部 52 张牌。四个空当各能暂放一张牌，方便调整牌列。"],
+      ["tripeaks", "接牌时随时换方向", "只要比弃牌堆顶的牌大一级或小一级，任何花色都能接。例如 7 → 8 → 7 → 6。"],
+      ["pyramid", "凑对消牌", "选两张点数相加等于 13 的牌一起消去，比如 5 和 8。K 可以单独消去。"]
+    ]
+  },
+  "ja": {
+    "heading": "どのソリティアを選ぶ？",
+    "preference": "こんな人におすすめ",
+    "game": "ゲーム",
+    "mechanic": "遊び方",
+    "rows": [
+      ["spider", "長い列を作りたい", "同じマークで数字が1つずつ下がる並びは、まとめて動かせます。KからAまでそろうと自動で場から消えます。"],
+      ["forty-thieves", "トランプ2組で遊びたい", "場札には同じマークで数字が1つ小さいカードを1枚ずつ重ねます。64枚の山札をめくれるのは1巡だけです。"],
+      ["freecell", "数手先まで読みたい", "最初から52枚すべてが見えます。4つのフリーセルに1枚ずつ一時的に置けます。"],
+      ["tripeaks", "数字を上げ下げしながらつなぎたい", "捨て札よりランクが1つ上か下なら、どのマークでも出せます。例えば、7 → 8 → 7 → 6 と続けられます。"],
+      ["pyramid", "ペアを探したい", "5と8のように、合計が13になる2枚を取り除きます。Kは1枚で取り除けます。"]
+    ]
+  }
+}

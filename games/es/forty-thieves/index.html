@@ -23,8 +23,8 @@
   <link rel="alternate" hreflang="ja" href="https://quackoslavsoft.ru/games/ja/forty-thieves/">
   <link rel="alternate" hreflang="x-default" href="https://quackoslavsoft.ru/games/en/forty-thieves/">
   <link rel="icon" type="image/png" href="/assets/quackoslav-favicon.png">
-  <link rel="stylesheet" href="/styles.css?v=75c476b9ef80">
-  <link rel="stylesheet" href="/games/games.css?v=11b45b24c7ed">
+  <link rel="stylesheet" href="/styles.css?v=57d70f6beb75">
+  <link rel="stylesheet" href="/games/games.css?v=eff305730c73">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Quackoslav Software">
   <meta property="og:locale" content="es_ES">
@@ -75,14 +75,25 @@
       "Quack Cuarenta Ladrones",
       "Quack Forty Thieves"
     ],
-    "installUrl": "https://apps.apple.com/app/id6844260584",
-    "operatingSystem": "iOS, iPadOS",
+    "operatingSystem": [
+      "iOS",
+      "iPadOS"
+    ],
     "gamePlatform": [
       "iPhone",
       "iPad"
     ],
     "applicationCategory": "GameApplication",
+    "installUrl": "https://apps.apple.com/app/id6844260584",
     "isAccessibleForFree": true,
+    "offers": [
+      {
+        "@type": "Offer",
+        "price": 0,
+        "url": "https://apps.apple.com/app/id6844260584",
+        "name": "App Store"
+      }
+    ],
     "screenshot": [
       "https://quackoslavsoft.ru/games/media/es/forty-thieves-table.webp?v=87b71ac138f9",
       "https://quackoslavsoft.ru/games/media/es/forty-thieves-menu.webp?v=e2b9fb8758de",
@@ -114,6 +125,9 @@
     "caption": "La mesa tras 77 jugadas",
     "width": 804,
     "height": 1743
+  },
+  "isPartOf": {
+    "@id": "https://quackoslavsoft.ru/#website"
   }
 }
   </script>
@@ -150,22 +164,22 @@
       <header class="showcase">
         <div class="showcase-copy">
           <div class="showcase-title">
-            <img class="game-cover" src="/games/media/forty-thieves.webp" alt="" width="320" height="320">
+            <img class="game-cover" src="/games/media/forty-thieves.webp" srcset="/games/media/preview/c7992d72fb1c-160.webp 160w, /games/media/forty-thieves.webp 320w" sizes="80px" alt="" width="320" height="320">
             <h1>Quack Cuarenta ladrones</h1>
           </div>
           <p class="hero-lead">Cuarenta ladrones es un solitario de dos barajas. Juega sin conexión y sin anuncios. Los 512 repartos tienen solución.</p>
           <div class="game-actions"><a class="button button-primary" href="https://apps.apple.com/app/apple-store/id6844260584?pt=129492543&amp;ct=forty_thieves_game&amp;mt=8" aria-label="Quack Cuarenta ladrones · App Store">App Store</a><a class="button button-quiet" href="#game-rules">Cómo se juega</a></div>
           <p class="store-availability">Gratis para iPhone y iPad</p>
-          <dl class="game-facts"><dt>Idiomas del juego</dt><dd>11 idiomas</dd></dl>
-          <p class="game-preview">Las imágenes corresponden a la versión 1.3.0. La versión disponible en el App Store puede variar.</p>
+          <details class="game-facts languages"><summary>Idiomas del juego (11)</summary><p><span lang="ru">Русский</span> · <span lang="en">English</span> · <span lang="es">Español</span> · <span lang="pt-BR">Português (Brasil)</span> · <span lang="fr">Français</span> · <span lang="de">Deutsch</span> · <span lang="it">Italiano</span> · <span lang="tr">Türkçe</span> · <span lang="id">Bahasa Indonesia</span> · <span lang="ja">日本語</span> · <span lang="zh-Hans">简体中文</span></p></details>
+          <p class="game-preview">Las imágenes corresponden a la versión 1.3.0.</p>
         </div>
         <div class="screen-pair">
           <figure>
-            <a href="/games/media/es/forty-thieves-table.webp?v=87b71ac138f9"><img class="game-screen" src="/games/media/es/forty-thieves-table.webp?v=87b71ac138f9" alt="Quack Cuarenta ladrones · La mesa tras 77 jugadas" width="804" height="1743" fetchpriority="high"></a>
+            <a href="/games/media/es/forty-thieves-table.webp?v=87b71ac138f9"><img class="game-screen" src="/games/media/es/forty-thieves-table.webp?v=87b71ac138f9" srcset="/games/media/preview/87b71ac138f9-540.webp 540w, /games/media/es/forty-thieves-table.webp?v=87b71ac138f9 804w" sizes="(max-width: 580px) calc(50vw - 21px), (max-width: 850px) 265px, min(22vw, 255px)" alt="Quack Cuarenta ladrones · La mesa tras 77 jugadas" width="804" height="1743" fetchpriority="high"></a>
             <figcaption>La mesa tras 77 jugadas</figcaption>
           </figure>
           <figure>
-            <a href="/games/media/es/forty-thieves-menu.webp?v=e2b9fb8758de"><img class="game-screen" src="/games/media/es/forty-thieves-menu.webp?v=e2b9fb8758de" alt="Quack Cuarenta ladrones · Menú principal" width="804" height="1743" decoding="async"></a>
+            <a href="/games/media/es/forty-thieves-menu.webp?v=e2b9fb8758de"><img class="game-screen" src="/games/media/es/forty-thieves-menu.webp?v=e2b9fb8758de" srcset="/games/media/preview/e2b9fb8758de-540.webp 540w, /games/media/es/forty-thieves-menu.webp?v=e2b9fb8758de 804w" sizes="(max-width: 580px) calc(50vw - 21px), (max-width: 850px) 265px, min(22vw, 255px)" alt="Quack Cuarenta ladrones · Menú principal" width="804" height="1743" decoding="async"></a>
             <figcaption>Menú principal</figcaption>
           </figure>
         </div>
@@ -200,11 +214,11 @@
         </div>
         <div class="screen-pair">
           <figure>
-            <a href="/games/media/es/forty-thieves-album.webp?v=21be7a61db43"><img class="game-screen" src="/games/media/es/forty-thieves-album.webp?v=21be7a61db43" alt="Quack Cuarenta ladrones · Corazones de Edad de Oro" width="804" height="1743" loading="lazy"></a>
+            <a href="/games/media/es/forty-thieves-album.webp?v=21be7a61db43"><img class="game-screen" src="/games/media/es/forty-thieves-album.webp?v=21be7a61db43" srcset="/games/media/preview/21be7a61db43-540.webp 540w, /games/media/es/forty-thieves-album.webp?v=21be7a61db43 804w" sizes="(max-width: 580px) calc(50vw - 21px), (max-width: 850px) 265px, min(22vw, 255px)" alt="Quack Cuarenta ladrones · Corazones de Edad de Oro" width="804" height="1743" loading="lazy"></a>
             <figcaption>Corazones de Edad de Oro</figcaption>
           </figure>
           <figure>
-            <a href="/games/media/es/forty-thieves-queen.webp?v=c3f04f848b0f"><img class="game-screen" src="/games/media/es/forty-thieves-queen.webp?v=c3f04f848b0f" alt="Quack Cuarenta ladrones · Reina de corazones de Bazar nocturno en primer plano" width="804" height="1743" loading="lazy"></a>
+            <a href="/games/media/es/forty-thieves-queen.webp?v=c3f04f848b0f"><img class="game-screen" src="/games/media/es/forty-thieves-queen.webp?v=c3f04f848b0f" srcset="/games/media/preview/c3f04f848b0f-540.webp 540w, /games/media/es/forty-thieves-queen.webp?v=c3f04f848b0f 804w" sizes="(max-width: 580px) calc(50vw - 21px), (max-width: 850px) 265px, min(22vw, 255px)" alt="Quack Cuarenta ladrones · Reina de corazones de Bazar nocturno en primer plano" width="804" height="1743" loading="lazy"></a>
             <figcaption>Reina de corazones de Bazar nocturno en primer plano</figcaption>
           </figure>
         </div>
@@ -215,23 +229,24 @@
       <ul class="game-list game-list-related">
         <li>
           <a class="game-row" href="/games/es/spider/">
-            <img src="/games/media/spider.webp" alt="" width="72" height="72" loading="lazy">
-            <div><h3>Quack Spider</h3><p>Ordena las cartas del rey al as en un solitario de uno, dos o cuatro palos.</p></div>
+            <img src="/games/media/spider.webp" srcset="/games/media/preview/529f5f4f69d3-160.webp 160w, /games/media/spider.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
+            <div><h3>Quack Spider</h3><p>El solitario Spider también se conoce como solitario Araña. Forma ocho secuencias del rey al as, cada una de un solo palo.</p></div>
           </a>
         </li>
         <li>
           <a class="game-row" href="/games/es/la-belle-lucie/">
-            <img src="/games/media/la-belle-lucie.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/la-belle-lucie.webp" srcset="/games/media/preview/b0179e076895-160.webp 160w, /games/media/la-belle-lucie.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack La Belle Lucie</h3><p>Abre paso a los ases moviendo las cartas de arriba de los abanicos.</p></div>
           </a>
         </li>
         <li>
           <a class="game-row" href="/games/es/freecell/">
-            <img src="/games/media/freecell.webp" alt="" width="72" height="72" loading="lazy">
+            <img src="/games/media/freecell.webp" srcset="/games/media/preview/4f57be95a7f9-160.webp 160w, /games/media/freecell.webp 320w" sizes="64px" alt="" width="72" height="72" loading="lazy">
             <div><h3>Quack FreeCell</h3><p>Resuelve un reparto con todas las cartas a la vista y cuatro celdas de apoyo.</p></div>
           </a>
         </li>
       </ul>
+      <a class="choose-link" href="/games/es/#choose">¿Qué solitario elegir?</a>
     </section>
   </main>
   <footer class="site-footer">
